@@ -1,0 +1,3199 @@
+{
+ "ranAt": "2026-12-13T22:31:50.399Z",
+ "results": [
+  {
+   "id": "surs-root",
+   "url": "https://pxweb.stat.si/SiStatData/api/v1/en/",
+   "finalUrl": "https://pxweb.stat.si/SiStatData/api/v1/en/",
+   "status": 200,
+   "contentType": "application/json; charset=utf-8",
+   "bytes": 101,
+   "ms": 1195,
+   "snippet": "[{\"dbid\":\"Data\",\"text\":\"Data\"},{\"dbid\":\"Piramida\",\"text\":\"Piramida\"},{\"dbid\":\"PxWin\",\"text\":\"PxWin\"}]",
+   "json": [
+    {
+     "dbid": "Data",
+     "text": "Data"
+    },
+    {
+     "dbid": "Piramida",
+     "text": "Piramida"
+    },
+    {
+     "dbid": "PxWin",
+     "text": "PxWin"
+    }
+   ]
+  },
+  {
+   "id": "surs-tree",
+   "count": 1,
+   "tree": [
+    {
+     "path": "",
+     "status": 400,
+     "snippet": "Bad Request"
+    }
+   ]
+  },
+  {
+   "id": "opsi-search",
+   "q": "turizem",
+   "status": 200,
+   "total": 159,
+   "packages": [
+    {
+     "name": "adp-covtur20",
+     "title": "COVID-19 in turizem, 2020",
+     "org": "UNIVERZA V LJUBLJANI, FAKULTETA ZA DRUŽBENE VEDE",
+     "license": null,
+     "modified": "2025-02-17T00:35:42.243095",
+     "resources": [
+      {
+       "format": "txt",
+       "url": "https://www.adp.fdv.uni-lj.si/opisi/dostop/"
+      },
+      {
+       "format": "pdf",
+       "url": "http://www.adp.fdv.uni-lj.si/podatki/covtur20/covtur20_vp1_sl_v1_r1.pdf"
+      },
+      {
+       "format": "html",
+       "url": "https://academica.turistica.si/index.php/AT-TIJ/article/view/232"
+      },
+      {
+       "name": "",
+       "format": "HTML",
+       "url": "https://www.adp.fdv.uni-lj.si/uporabi/kako"
+      },
+      {
+       "name": "",
+       "format": "HTML",
+       "url": "https://www.adp.fdv.uni-lj.si/opisi/covtur20"
+      }
+     ]
+    },
+    {
+     "name": "sektorska-ocena-podnebne-ranljivosti-in-tveganj-za-gospodarstvo-in-turizem",
+     "title": "SEKTORSKA OCENA PODNEBNE RANLJIVOSTI IN TVEGANJ ZA GOSPODARSTVO IN TURIZEM",
+     "org": "MINISTRSTVO ZA GOSPODARSTVO, DELO IN ŠPORT",
+     "license": "",
+     "modified": "2026-01-08T10:18:42.244660",
+     "resources": [
+      {
+       "name": "MGTŠ",
+       "format": "html",
+       "url": "https://www.gov.si/drzavni-organi/ministrstva/ministrstvo-za-gospodarstvo-turizem-in-sport/"
+      },
+      {
+       "name": "Ocena ranljivosti gospodarstva in turizma",
+       "format": "pdf",
+       "url": "https://podatki.gov.si/dataset/de1e215c-14f3-423e-9da6-f18f192cd301/resource/e4c2f388-a1f9-428d-9359-646b0287b47f/download/ocenaranljivostigospodarstvainturizma.pdf"
+      }
+     ]
+    },
+    {
+     "name": "adp-umaos20",
+     "title": "Uporaba mobilnih aplikacij za oglede spomenikov kulturne dediščine, 2020",
+     "org": "UNIVERZA V LJUBLJANI, FAKULTETA ZA DRUŽBENE VEDE",
+     "license": null,
+     "modified": "2025-02-17T00:03:37.106771",
+     "resources": [
+      {
+       "format": "txt",
+       "url": "http://www.adp.fdv.uni-lj.si/podatki/umaos20/umaos20_p1_sl_v2_r2.txt"
+      },
+      {
+       "format": "pdf",
+       "url": "https://www.adp.fdv.uni-lj.si/opisi/dostop/"
+      },
+      {
+       "format": "pdf",
+       "url": "https://www.adp.fdv.uni-lj.si/opisi/dostop/"
+      },
+      {
+       "format": "pdf",
+       "url": "https://www.adp.fdv.uni-lj.si/opisi/dostop/"
+      },
+      {
+       "format": "pdf",
+       "url": "https://www.adp.fdv.uni-lj.si/opisi/dostop/"
+      },
+      {
+       "format": "html",
+       "url": "https://www.adp.fdv.uni-lj.si/opisi/dostop/"
+      },
+      {
+       "format": "pdf",
+       "url": "http://www.adp.fdv.uni-lj.si/podatki/umaos20/umaos20_vp1_sl_v2_r1.pdf"
+      },
+      {
+       "format": "pdf",
+       "url": "http://www.adp.fdv.uni-lj.si/podatki/umaos20/umaos20_vp2_sl_v1_r1.pdf"
+      }
+     ]
+    },
+    {
+     "name": "register-turisticnih-vodnikov-na-obmocju-mo-novo-mesto",
+     "title": "Register turističnih vodnikov na območju Mestne občine Novo mesto",
+     "org": "MESTNA OBČINA NOVO MESTO",
+     "license": "",
+     "modified": "2021-12-01T17:23:46.037713",
+     "resources": [
+      {
+       "format": "html",
+       "url": "http://www.novomesto.si"
+      },
+      {
+       "name": "Turistični vodniki 2021.xlsx",
+       "format": "xlsx",
+       "url": "https://podatki.gov.si/dataset/1d32bd26-6953-4edb-a196-a0a8dbe8decc/resource/a6b2a039-49f0-447a-a917-08f01e767a44/download/turistinivodniki2021.xlsx"
+      }
+     ]
+    },
+    {
+     "name": "sektorska-analiza-predvidenih-posledic-trgovinskih-sporazumov-eu-mercosur-in-eu-japonska-studija",
+     "title": "Sektorska analiza predvidenih posledic trgovinskih sporazumov EU-Mercosur in EU-Japonska (ŠTUDIJA)",
+     "org": "MINISTRSTVO ZA GOSPODARSTVO, DELO IN ŠPORT",
+     "license": "",
+     "modified": "2025-10-24T12:17:06.478208",
+     "resources": [
+      {
+       "name": "MGTŠ",
+       "format": "html",
+       "url": "https://www.gov.si/drzavni-organi/ministrstva/ministrstvo-za-gospodarstvo-turizem-in-sport/"
+      },
+      {
+       "name": "Japonska in Mercosur",
+       "format": "PDF",
+       "url": "https://podatki.gov.si/dataset/1fd5d130-c10c-4a24-a286-d5068ff5261e/resource/2d4109cb-216b-47aa-9330-582bd64ba5b8/download/japonskainmercosur.pdf"
+      },
+      {
+       "name": "Japonska in Mercosur",
+       "format": "PDF",
+       "url": "https://www.izvoznookno.si/Dokumenti/mednarodno%20trgovanje/Japonska%20in%20Mercosur.pdf"
+      }
+     ]
+    },
+    {
+     "name": "obcina-makole-namestitvene-zmogljivosti",
+     "title": "Občina Makole - namestitvene zmogljivosti",
+     "org": "OBČINA MAKOLE",
+     "license": "",
+     "modified": "2021-04-01T13:46:20.202277",
+     "resources": [
+      {
+       "format": "html",
+       "url": "https://www.obcina-makole.si/"
+      },
+      {
+       "name": "namestitveni_objekti.csv",
+       "format": "csv",
+       "url": "https://podatki.gov.si/dataset/dfc66797-57b6-45ec-8aba-42e0a0454e39/resource/1b3e3737-4a61-4448-91d4-70012ec7a6d5/download/namestitveniobjekti.csv"
+      },
+      {
+       "name": "meta_namestitveni_zmogljivosti.xlsx",
+       "format": "xlsx",
+       "url": "https://podatki.gov.si/dataset/dfc66797-57b6-45ec-8aba-42e0a0454e39/resource/2b5976da-1a31-4fb0-a374-d49937270d4f/download/metanamestitvenizmogljivosti.xlsx"
+      }
+     ]
+    },
+    {
+     "name": "obcina-makole-pohodniske-poti",
+     "title": "Občina Makole - pohodniške poti",
+     "org": "OBČINA MAKOLE",
+     "license": "",
+     "modified": "2021-04-01T13:46:59.448513",
+     "resources": [
+      {
+       "format": "HTML",
+       "url": "https://www.obcina-makole.si/"
+      },
+      {
+       "name": "pohodniske_poti.csv",
+       "format": "csv",
+       "url": "https://podatki.gov.si/dataset/d902d84c-c064-49b5-a3c5-18c38a37b458/resource/cd8d88de-fbc0-4391-9e9e-d2db5e6776a1/download/pohodniskepoti.csv"
+      },
+      {
+       "name": "meta_pohodniske_poti.xlsx",
+       "format": "xlsx",
+       "url": "https://podatki.gov.si/dataset/d902d84c-c064-49b5-a3c5-18c38a37b458/resource/ff40aa8e-4287-4828-a48c-537c71ab3bfa/download/metapohodniskepoti.xlsx"
+      }
+     ]
+    },
+    {
+     "name": "evidenca-prijaviteljev-turisticne-takse-v-obcini-sv-jurij-v-slov-goricah",
+     "title": "Evidenca prijaviteljev turistične takse v Občini Sv. Jurij v Slov. goricah",
+     "org": "OBČINA SVETI JURIJ V SLOVENSKIH GORICAH",
+     "license": "",
+     "modified": "2022-06-27T12:26:57.745499",
+     "resources": []
+    },
+    {
+     "name": "seznam-prenocisc-v-obcini-kostel",
+     "title": "Seznam prenočišč v Občini Kostel",
+     "org": "OBČINA KOSTEL",
+     "license": "",
+     "modified": "2022-01-25T10:46:15.141416",
+     "resources": [
+      {
+       "format": "HTML",
+       "url": "http://www.kostel.si"
+      },
+      {
+       "format": "html",
+       "url": "https://spot.gov.si/sl/dejavnosti-in-poklici/dejavnosti/prenocisce/"
+      },
+      {
+       "format": "HTML",
+       "url": "https://kostel.e-obcina.si/objave/95"
+      }
+     ]
+    },
+    {
+     "name": "spisek-turisticnih-tock-v-obcini-sentrupert",
+     "title": "Spisek turističnih točk v občini Šentrupert",
+     "org": "OBČINA ŠENTRUPERT",
+     "license": "",
+     "modified": "2021-05-04T05:24:30.309725",
+     "resources": [
+      {
+       "name": "Spisek turističnih točk.xlsx",
+       "format": "xlsx",
+       "url": "https://podatki.gov.si/dataset/c7159ed4-ab7c-4eaa-b576-f9a5f964fd1d/resource/9549d098-5830-4354-bcce-a3ab47519787/download/spisekturistinihtok.xlsx"
+      },
+      {
+       "name": "Spisek turističnih točk.csv",
+       "format": "csv",
+       "url": "https://podatki.gov.si/dataset/c7159ed4-ab7c-4eaa-b576-f9a5f964fd1d/resource/f6b1ca1d-a8a9-4d0e-9aa9-0bfc285d91b9/download/spisekturistinihtok.csv"
+      }
+     ]
+    },
+    {
+     "name": "kulturne-znamenitosti-v-obcini-ivancna-gorica",
+     "title": "KULTURNE ZNAMENITOSTI V OBČINI IVANČNA GORICA",
+     "org": "OBČINA IVANČNA GORICA",
+     "license": "",
+     "modified": "2021-04-06T12:02:26.830928",
+     "resources": [
+      {
+       "name": "Kulturne_znamenitosti.CSV",
+       "format": "CSV",
+       "url": "https://podatki.gov.si/dataset/e59c82af-e868-42e2-b826-22b66e558d13/resource/7074e265-ac76-4f3e-9fe2-5b397ffd5e28/download/kulturneznamenitosti.csv"
+      },
+      {
+       "name": "Kulturne_znamenitosti_navodila.CSV",
+       "format": "CSV",
+       "url": "https://podatki.gov.si/dataset/e59c82af-e868-42e2-b826-22b66e558d13/resource/1d2aaa48-8be1-4b82-94fc-a3a71a0c6c5c/download/kulturneznamenitostinavodila.csv"
+      },
+      {
+       "name": "KULTURNE ZNAMENITOSTI.xlsx",
+       "format": "xlsx",
+       "url": "https://podatki.gov.si/dataset/e59c82af-e868-42e2-b826-22b66e558d13/resource/65d688bf-7249-44a3-a8b4-152a9c989fef/download/kulturneznamenitosti.xlsx"
+      },
+      {
+       "name": "KULTURNE ZNAMENITOSTI_NAVODILA.xlsx",
+       "format": "xlsx",
+       "url": "https://podatki.gov.si/dataset/e59c82af-e868-42e2-b826-22b66e558d13/resource/8d40f674-8c74-419a-86cb-00592cf266ea/download/kulturneznamenitostinavodila.xlsx"
+      }
+     ]
+    },
+    {
+     "name": "obcina_trzin_turisticne_tocke",
+     "title": "Turistične točke v Občini Trzin",
+     "org": "OBČINA TRZIN",
+     "license": "",
+     "modified": "2021-04-06T17:50:30.944281",
+     "resources": [
+      {
+       "format": "HTML",
+       "url": "https://odmestadovasi.si/trzin"
+      },
+      {
+       "format": "ASPX",
+       "url": "http://www.gremonapot.si/kolesarstvo/podrobnosti-trase.aspx?routeID=66"
+      },
+      {
+       "name": "06_obcina_trzin_turisticne_tocke.csv",
+       "format": "csv",
+       "url": "https://podatki.gov.si/dataset/6c539675-30b0-4a55-9ece-5e81f18429ec/resource/a316e35b-a1a0-4881-8927-15b9da787555/download/06obcinatrzinturisticnetocke.csv"
+      }
+     ]
+    },
+    {
+     "name": "turisticne-tocke-v-obcini-smartno-pri-litiji",
+     "title": "Turistične točke v Občini Šmartno pri Litiji",
+     "org": "OBČINA ŠMARTNO PRI LITIJI",
+     "license": "",
+     "modified": "2021-05-13T11:53:39.147881",
+     "resources": [
+      {
+       "name": "Najbolj obiskane javne toške turističnega interesa.csv",
+       "format": "csv",
+       "url": "https://podatki.gov.si/dataset/9fbd7ea8-f4fc-464d-b41f-e9493332c4c2/resource/d1f94e87-ee1e-4191-8722-b3d7f1f8f301/download/najboljobiskanejavnetoketuristinegainteresa.csv"
+      }
+     ]
+    },
+    {
+     "name": "seznam-turisticnih-drustev-v-obcini-sentrupert",
+     "title": "Seznam turističnih društev v občini Šentrupert",
+     "org": "OBČINA ŠENTRUPERT",
+     "license": "",
+     "modified": "2021-05-03T11:48:49.064157",
+     "resources": [
+      {
+       "name": "Seznam turističnih društev.xlsx",
+       "format": "xlsx",
+       "url": "https://podatki.gov.si/dataset/88b1c6d1-1c63-46ac-8285-94d82e3eb936/resource/8bd17bc8-e54e-4666-8e07-816405890181/download/seznamturistinihdrutev.xlsx"
+      },
+      {
+       "name": "Seznam turističnih društev.csv",
+       "format": "csv",
+       "url": "https://podatki.gov.si/dataset/88b1c6d1-1c63-46ac-8285-94d82e3eb936/resource/11b0937f-f7f0-45d9-a323-729b0f3a9863/download/seznamturistinihdrutev.csv"
+      }
+     ]
+    },
+    {
+     "name": "turisticne-atraktivnosti-v-obcini-brda",
+     "title": "Turistične atraktivnosti v občini BRDA",
+     "org": "OBČINA BRDA",
+     "license": "",
+     "modified": "2021-05-13T15:27:49.308171",
+     "resources": [
+      {
+       "format": "csv",
+       "url": "http://Turistične atraktivnosti v občini Brda.csv"
+      }
+     ]
+    },
+    {
+     "name": "07_obcina_trzin_turisticne_informacije",
+     "title": "Turistične informacije v Občini Trzin",
+     "org": "OBČINA TRZIN",
+     "license": "",
+     "modified": "2021-04-06T17:47:43.701605",
+     "resources": [
+      {
+       "format": "HTML",
+       "url": "http://www.td-trzin.si/"
+      },
+      {
+       "name": "07_obcina_trzin_turisticne_informacije.csv",
+       "format": "csv",
+       "url": "https://podatki.gov.si/dataset/a5c74601-49fa-4cf8-a660-0d82b05c9cb5/resource/127a7b0d-cd28-417b-bb8d-28743b14e973/download/07obcinatrzinturisticneinformacije.csv"
+      }
+     ]
+    },
+    {
+     "name": "evidenca-turisticnih-vodnikov-destinacija-kocevsko",
+     "title": "Evidenca turističnih vodnikov - \"DESTINACIJA KOČEVSKO\"",
+     "org": "OBČINA KOČEVJE",
+     "license": "",
+     "modified": "2022-01-25T12:08:57.334037",
+     "resources": [
+      {
+       "format": "HTML",
+       "url": "http://www.kocevsko.com"
+      },
+      {
+       "format": "HTML",
+       "url": "https://www.kocevsko.com/sl/nacrtujte-obisk/seznam-vodnikov/"
+      }
+     ]
+    },
+    {
+     "name": "turisticne-informacije-v-obcini-moravce",
+     "title": "Turistične informacije v Občini Moravče",
+     "org": "OBČINA MORAVČE",
+     "license": "",
+     "modified": "2021-05-10T12:58:50.385557",
+     "resources": [
+      {
+       "format": "HTML",
+       "url": "https://turisticnodrustvo-moravce.org/"
+      },
+      {
+       "name": "5 Občina Moravče - Turistične informacije.csv",
+       "format": "csv",
+       "url": "https://podatki.gov.si/dataset/3fa4832f-97bf-48c6-a668-3646d0547673/resource/b92b720e-d17c-44c1-9444-a3ec1689b7c2/download/5obinamoraveturistineinformacije.csv"
+      }
+     ]
+    },
+    {
+     "name": "seznam-turisticnih-vodnikov-destinacija-kocevsko",
+     "title": "Seznam turističnih vodnikov - \"destinacija Kočevsko\"",
+     "org": "OBČINA KOSTEL",
+     "license": "",
+     "modified": "2021-12-23T12:35:41.740640",
+     "resources": [
+      {
+       "format": "HTML",
+       "url": "http://www.kocevsko.com"
+      },
+      {
+       "format": "HTML",
+       "url": "https://www.kocevsko.com/sl/nacrtujte-obisk/seznam-vodnikov/"
+      }
+     ]
+    },
+    {
+     "name": "turisticne-atraktivnosti-v-obcini-ajdovscina",
+     "title": "Turistične atraktivnosti v občini AJDOVŠČINA",
+     "org": "OBČINA AJDOVŠČINA",
+     "license": "",
+     "modified": "2021-05-13T09:32:13.765812",
+     "resources": [
+      {
+       "format": "csv",
+       "url": "http://Turistične atraktivnosti v občini Ajdovščina.csv"
+      }
+     ]
+    },
+    {
+     "name": "turisticne-atraktivnosti-v-obcini-rence-vogrsko",
+     "title": "Turistične atraktivnosti v občini RENČE-VOGRSKO",
+     "org": "OBČINA RENČE - VOGRSKO",
+     "license": "",
+     "modified": "2021-05-13T13:42:10.429150",
+     "resources": [
+      {
+       "format": "csv",
+       "url": "http://Turistične atraktivnosti v občini Renče-Vogrsko.csv"
+      }
+     ]
+    },
+    {
+     "name": "turisticne-atraktivnosti-v-obcini-sempeter-vrtojba",
+     "title": "Turistične atraktivnosti v občini ŠEMPETER-VRTOJBA",
+     "org": "OBČINA ŠEMPETER - VRTOJBA",
+     "license": "",
+     "modified": "2021-05-13T13:07:42.476903",
+     "resources": [
+      {
+       "format": "csv",
+       "url": "http://Turistične atraktivnosti v občini Šempeter-Vrtojba.csv"
+      }
+     ]
+    },
+    {
+     "name": "evidenca-turisticnih-vodnikov-kocevsko",
+     "title": "Evidenca turističnih vodnikov - \"DESTINACIJA KOČEVSKO\"",
+     "org": "OBČINA OSILNICA",
+     "license": "",
+     "modified": "2022-01-26T07:49:31.242503",
+     "resources": [
+      {
+       "format": "HTML",
+       "url": "http://www.kocevsko.com"
+      },
+      {
+       "format": "HTML",
+       "url": "https://www.kocevsko.com/sl/nacrtujte-obisk/seznam-vodnikov/"
+      }
+     ]
+    },
+    {
+     "name": "turisticne-atraktivnosti-v-obcini-skofja-loka",
+     "title": "Turistične atraktivnosti v občini ŠKOFJA LOKA",
+     "org": "OBČINA ŠKOFJA LOKA",
+     "license": "",
+     "modified": "2021-05-13T16:03:21.512676",
+     "resources": [
+      {
+       "format": "csv",
+       "url": "http://Turistične atraktivnosti v občini Škofja Loka.csv"
+      }
+     ]
+    },
+    {
+     "name": "ostala-drustva-v-obcini-horjul",
+     "title": "Ostala društva v občini Horjul",
+     "org": "OBČINA HORJUL",
+     "license": "",
+     "modified": "2025-01-09T14:44:56.079628",
+     "resources": [
+      {
+       "name": "HorjulOstalaDrustva.csv",
+       "format": "csv",
+       "url": "https://podatki.gov.si/dataset/fb0941aa-2a52-4cda-a2b6-6cbb089ad8e0/resource/fba72aa9-0894-4468-bc09-39444228f35f/download/horjulostaladrustva.csv"
+      }
+     ]
+    },
+    {
+     "name": "upravicenost-odprtja-gospodarskega-predstavnistva-v-vietnamu-2023-analiza",
+     "title": "Upravičenost odprtja gospodarskega predstavništva v Vietnamu (2023) - analiza",
+     "org": "MINISTRSTVO ZA GOSPODARSTVO, DELO IN ŠPORT",
+     "license": "",
+     "modified": "2025-10-24T12:18:57.886788",
+     "resources": [
+      {
+       "name": "MGTŠ",
+       "format": "html",
+       "url": "https://www.gov.si/drzavni-organi/ministrstva/ministrstvo-za-gospodarstvo-turizem-in-sport/"
+      },
+      {
+       "name": "Upravičenost odprtja gospodarskega predstavništva v Vietnamu",
+       "format": "pdf",
+       "url": "https://podatki.gov.si/dataset/2e92d77e-03c4-4eba-840f-cd9c5967876f/resource/97426600-e786-475a-999e-9ad09d51e279/download/upravienostodprtjagospodarskegapredstavnitvavvietnamu.pdf"
+      }
+     ]
+    },
+    {
+     "name": "seznam-organov-za-slovenska-tehnicna-soglasja",
+     "title": "Seznam organov za slovenska tehnična soglasja",
+     "org": "MINISTRSTVO ZA GOSPODARSTVO, DELO IN ŠPORT",
+     "license": "",
+     "modified": "2025-11-04T15:17:05.730615",
+     "resources": [
+      {
+       "name": "Ministrstvo za gospodarstvo, turizem in šport",
+       "format": "html",
+       "url": "https://www.gov.si/drzavni-organi/ministrstva/ministrstvo-za-gospodarstvo-turizem-in-sport/"
+      },
+      {
+       "name": "Seznam organov za postopke ocenjevanja",
+       "format": "XML",
+       "url": "https://www.gov.si/teme/gradbeni-proizvodi/"
+      }
+     ]
+    },
+    {
+     "name": "seznam-gostinskih-ponudnikov-vinarjev-rokodelcev-turisticnih-kmetij-muzejev-in-ponudnikov-namestitev",
+     "title": "Seznam gostinskih ponudnikov, vinarjev, rokodelcev, turističnih kmetij, muzejev in ponudnikov namestitev v Občini Ormož in Destinaciji Jeruzalem Slovenija",
+     "org": "OBČINA ORMOŽ",
+     "license": "",
+     "modified": "2026-02-03T09:22:29.508818",
+     "resources": [
+      {
+       "name": "Spletna stran Občine Ormož",
+       "format": "HTML",
+       "url": "https://www.ormoz.si/"
+      },
+      {
+       "name": "SEZNAM PONUDNIKOV DESTINACIJA JERUZALEM SLOVENIJA 2026",
+       "format": "xlsx",
+       "url": "https://podatki.gov.si/dataset/ef80eaba-184d-413b-93fd-68c1339596ec/resource/3c4813fa-15e2-4ca7-8d22-63c0bb3e2070/download/seznamponudnikovdestinacijajeruzalemslovenija2026.xlsx"
+      }
+     ]
+    },
+    {
+     "name": "register-turisticnih-vodnikov-za-turisticno-obmocje-obcine-sevnica",
+     "title": "Register lokalnih turističnih vodnikov za turistično območje občine Sevnica",
+     "org": "OBČINA SEVNICA",
+     "license": "",
+     "modified": "2022-01-26T08:26:37.838105",
+     "resources": [
+      {
+       "format": "html",
+       "url": "https://www.obcina-sevnica.si/"
+      },
+      {
+       "name": "Register turističnih vodnikov za turistično območje občine Sevnica.xlsx",
+       "format": "xlsx",
+       "url": "https://podatki.gov.si/dataset/196b22c4-d4f4-4c86-bf91-b0b7a9f8b8cf/resource/f867a917-0031-41b6-ac79-5cf8ccf30c43/download/registerturistinihvodnikovzaturistinoobmojeobinesevnica.xlsx"
+      },
+      {
+       "name": "Register turističnih vodnikov za turistično območje občine Sevnica.csv",
+       "format": "csv",
+       "url": "https://podatki.gov.si/dataset/196b22c4-d4f4-4c86-bf91-b0b7a9f8b8cf/resource/080fcf2a-5914-4b19-ae50-03d3db5208a9/download/registerturistinihvodnikovzaturistinoobmojeobinesevnica.csv"
+      }
+     ]
+    },
+    {
+     "name": "adp-dopust01",
+     "title": "Dopustovanja",
+     "org": "UNIVERZA V LJUBLJANI, FAKULTETA ZA DRUŽBENE VEDE",
+     "license": null,
+     "modified": "2025-02-17T00:34:55.207576",
+     "resources": [
+      {
+       "format": "htm",
+       "url": "http://teletekst.rtvslo.si/odziv/06082001.htm"
+      },
+      {
+       "name": "",
+       "format": "HTML",
+       "url": "https://www.adp.fdv.uni-lj.si/uporabi/kako"
+      },
+      {
+       "name": "",
+       "format": "HTML",
+       "url": "https://www.adp.fdv.uni-lj.si/opisi/dopust01"
+      }
+     ]
+    },
+    {
+     "name": "strategija-slovenskega-turizma-2022-2028",
+     "title": "Strategija slovenskega turizma 2022–2028",
+     "org": "MINISTRSTVO ZA GOSPODARSTVO, DELO IN ŠPORT",
+     "license": "",
+     "modified": "2025-10-24T12:18:08.007535",
+     "resources": [
+      {
+       "name": "Novica o sprejetju nove sedemletne Strategije slovenskega turizma 2022–2028",
+       "format": "PDF",
+       "url": "https://www.gov.si/novice/2022-05-10-vlada-sprejela-novo-sedemletno-strategijo-slovenskega-turizma-20222028/"
+      },
+      {
+       "name": "MGTŠ",
+       "format": "HTML",
+       "url": "https://www.gov.si/drzavni-organi/ministrstva/ministrstvo-za-gospodarstvo-turizem-in-sport/"
+      },
+      {
+       "name": "Strategija slovenskega turizma 2022-2028 ",
+       "format": "pdf",
+       "url": "https://podatki.gov.si/dataset/a7aadc20-2e4d-4002-8761-c579bfd4193e/resource/aa30b953-9f6e-4c07-a91e-c3b5feca7e1a/download/konna2804strategijaslovenskegaturizma20222028medresorskousklajenpredloglektoriran.pdf"
+      }
+     ]
+    },
+    {
+     "name": "studija-podnebnega-sveznja-fit-for-55-studija",
+     "title": "Študija podnebnega svežnja \"Fit for 55\" (ŠTUDIJA)",
+     "org": "MINISTRSTVO ZA GOSPODARSTVO, DELO IN ŠPORT",
+     "license": "",
+     "modified": "2025-11-05T07:16:05.262281",
+     "resources": [
+      {
+       "name": "Ministrstvo za gospodarstvo, turizem in šport",
+       "format": "html",
+       "url": "https://www.gov.si/drzavni-organi/ministrstva/ministrstvo-za-gospodarstvo-turizem-in-sport/"
+      },
+      {
+       "name": "Študija podnebnega svežnja »Fit for 55«",
+       "format": "pdf",
+       "url": "https://podatki.gov.si/dataset/ccdddff9-ae78-428a-89ae-c3fa3229bdd7/resource/0de2974e-eb75-453d-9c53-5383f73df583/download/fitfor55finalreportclean.pdf.pdf"
+      }
+     ]
+    },
+    {
+     "name": "pohodniske-poti-obcina-grosuplje",
+     "title": "POHODNIŠKE POTI OBČINA GROSUPLJE",
+     "org": "OBČINA GROSUPLJE",
+     "license": "",
+     "modified": "2021-04-22T14:20:16.648874",
+     "resources": [
+      {
+       "format": "html",
+       "url": "https://grosuplje.si/"
+      },
+      {
+       "format": "html",
+       "url": "https://visitgrosuplje.si/"
+      },
+      {
+       "name": "Pohodniske_poti_obcina_Grosuplje.csv",
+       "format": "csv",
+       "url": "https://podatki.gov.si/dataset/02b66289-3956-4f1a-ba8a-482bbe6afb27/resource/9fce2a30-21a9-49f9-a76a-fa8c4a65f46f/download/pohodniskepotiobcinagrosuplje.csv"
+      },
+      {
+       "name": "Pohodniške_poti_navodila.xlsx",
+       "format": "xlsx",
+       "url": "https://podatki.gov.si/dataset/02b66289-3956-4f1a-ba8a-482bbe6afb27/resource/1210c1b9-5424-4f0a-bef6-b95932c587fa/download/pohodnikepotinavodila.xlsx"
+      }
+     ]
+    },
+    {
+     "name": "pohodniske-poti-v-obcini-kamnik",
+     "title": "Pohodniške poti v občini Kamnik",
+     "org": "OBČINA KAMNIK",
+     "license": "",
+     "modified": "2023-02-24T11:15:25.438887",
+     "resources": [
+      {
+       "format": "HTML",
+       "url": "https://poti.pzs.si/"
+      },
+      {
+       "format": "ASP",
+       "url": "http://www.geoprostor.net/piso/ewmap.asp?obcina=kamnik&cx=492151.5&cy=118768.5&CS=D96&scale=64&catprj=piso.kamnik_hribi&bckcat=piso.base_tile_hv&ovllys=000000000000&defaultuser=true"
+      },
+      {
+       "format": "HTML",
+       "url": "http://www.kamnik.si/objava/710724"
+      }
+     ]
+    },
+    {
+     "name": "obcina-rogaska-slatina-pohodniske-poti",
+     "title": "Občina Rogaška Slatina - pohodniške poti",
+     "org": "OBČINA ROGAŠKA SLATINA",
+     "license": "",
+     "modified": "2021-04-22T06:33:50.011241",
+     "resources": [
+      {
+       "format": "html",
+       "url": "https://www.rogaska-slatina.si/si/"
+      },
+      {
+       "format": "CSV",
+       "url": "https://www.rogaska-slatina.si/media/2723/8-pohodniske-poti.csv"
+      },
+      {
+       "format": "XLS",
+       "url": "https://www.rogaska-slatina.si/media/2756/metapodatki-pohodniske-poti.xlsx"
+      }
+     ]
+    },
+    {
+     "name": "register-kulturne-dediscine-v-obcini-zalec3",
+     "title": "Register kulturne dediščine v Občini Žalec",
+     "org": "OBČINA ŽALEC",
+     "license": "",
+     "modified": "2021-05-11T08:17:28.489898",
+     "resources": [
+      {
+       "name": "Register_kulturne_dediscine.csv",
+       "format": "csv",
+       "url": "https://podatki.gov.si/dataset/d46e7e60-82e7-42df-b20a-51bdd84f36be/resource/adf6f0b5-949e-4581-8e8e-fa5bd63fc0e6/download/registerkulturnedediscine.csv"
+      }
+     ]
+    },
+    {
+     "name": "register-o-udelezbi-delavcev-pri-dobicku",
+     "title": "Register o udeležbi delavcev pri dobičku",
+     "org": "MINISTRSTVO ZA GOSPODARSTVO, DELO IN ŠPORT",
+     "license": "",
+     "modified": "2023-09-22T12:06:38.203362",
+     "resources": [
+      {
+       "format": "HTML",
+       "url": "https://www.gov.si/teme/udelezba-delavcev-pri-dobicku/"
+      },
+      {
+       "format": "DOCX",
+       "url": "https://www.gov.si/assets/ministrstva/MGTS/Dokumenti/DNT/gospodarsko-pravo/Register-pogodb-o-udelezbi-delavcev-pri-dobicku_2021.docx"
+      }
+     ]
+    },
+    {
+     "name": "evidenca-kulturnih-drustev-v-mestni-obcini-celje",
+     "title": "Evidenca kulturnih društev v Mestni občini Celje",
+     "org": "MESTNA OBČINA CELJE",
+     "license": "",
+     "modified": "2021-05-10T12:38:39.039753",
+     "resources": [
+      {
+       "name": "Evidenca kulturnih društev v Mestni občini Celje.xls",
+       "format": "xls",
+       "url": "https://podatki.gov.si/dataset/2d57a671-c446-4df5-be58-2266d37948bd/resource/99b3bf17-f5f3-4257-ac67-f4e18fc497ea/download/evidencakulturnihdrutevvmestniobinicelje.xls"
+      }
+     ]
+    },
+    {
+     "name": "nastanitvene-zmogljivosti",
+     "title": "Nastanitvene zmogljivosti v občini Vodice",
+     "org": "OBČINA VODICE",
+     "license": "",
+     "modified": "2021-04-14T19:14:26.342063",
+     "resources": [
+      {
+       "format": "HTML",
+       "url": "https://vodice.si/objave/276"
+      },
+      {
+       "name": "Namestitvene zmogljivosti.csv",
+       "format": "csv",
+       "url": "https://podatki.gov.si/dataset/0b60d80d-3ae0-453a-ba5d-99a2bccfa3ff/resource/5f50d14f-ff12-409c-a629-d453fcdabb8f/download/namestitvenezmogljivosti.csv"
+      },
+      {
+       "name": "Strukturni metapodatki - namestitvene zmogljivosti.csv",
+       "format": "csv",
+       "url": "https://podatki.gov.si/dataset/0b60d80d-3ae0-453a-ba5d-99a2bccfa3ff/resource/d1f1a8cf-d7dc-44b1-a468-0745790d2ed0/download/strukturnimetapodatkinamestitvenezmogljivosti.csv"
+      }
+     ]
+    },
+    {
+     "name": "evidenca-izvajalcev-gostinske-dejavnosti-v-mestni-obcini-celje",
+     "title": "Evidenca izvajalcev gostinske dejavnosti v Mestni občini Celje",
+     "org": "MESTNA OBČINA CELJE",
+     "license": "",
+     "modified": "2021-05-10T12:36:49.798044",
+     "resources": [
+      {
+       "name": "Evidenca izvajalcev gostinske dejavnosti v Mestni občini Celje.csv",
+       "format": "csv",
+       "url": "https://podatki.gov.si/dataset/c22cff67-ef12-4409-b380-571dae607181/resource/0c6aa25d-e83e-4e4e-b0a4-e3da0472dcff/download/evidencaizvajalcevgostinskedejavnostivmestniobinicelje.csv"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "opsi-search",
+   "q": "turisti prenočitve",
+   "status": 200,
+   "total": 2,
+   "packages": [
+    {
+     "name": "surs2108101s",
+     "title": "Domači turisti in njihove prenočitve, ki so jih organizirale slovenske potovalne agencije, po državi potovanja, Slovenija, letno",
+     "org": "VLADA REPUBLIKE SLOVENIJE STATISTIČNI URAD REPUBLIKE SLOVENIJE",
+     "license": "",
+     "modified": "2026-09-21T23:31:01.358787",
+     "resources": [
+      {
+       "name": "",
+       "format": "PCAXIS",
+       "url": "https://pxweb.stat.si/SiStatData/Resources/PX/Databases/Data/2108101S.PX"
+      },
+      {
+       "name": "",
+       "format": "HTML",
+       "url": "https://pxweb.stat.si/SiStatData/pxweb/sl/Data/-/2108101S.PX"
+      },
+      {
+       "name": "",
+       "format": "HTML",
+       "url": "https://www.stat.si/StatWeb/File/DocSysFile/8191"
+      },
+      {
+       "name": "",
+       "format": "HTML",
+       "url": "https://www.stat.si/doc/px/pxwin.rar"
+      }
+     ]
+    },
+    {
+     "name": "surs2108102s",
+     "title": "Tuji turisti in njihove prenočitve, ki so jih organizirale slovenske potovalne agencije, po državah iz katerih so pripotovali, Slovenija, letno",
+     "org": "VLADA REPUBLIKE SLOVENIJE STATISTIČNI URAD REPUBLIKE SLOVENIJE",
+     "license": "",
+     "modified": "2026-09-21T23:31:37.995124",
+     "resources": [
+      {
+       "name": "",
+       "format": "PCAXIS",
+       "url": "https://pxweb.stat.si/SiStatData/Resources/PX/Databases/Data/2108102S.PX"
+      },
+      {
+       "name": "",
+       "format": "HTML",
+       "url": "https://pxweb.stat.si/SiStatData/pxweb/sl/Data/-/2108102S.PX"
+      },
+      {
+       "name": "",
+       "format": "HTML",
+       "url": "https://www.stat.si/StatWeb/File/DocSysFile/8191"
+      },
+      {
+       "name": "",
+       "format": "HTML",
+       "url": "https://www.stat.si/doc/px/pxwin.rar"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "opsi-search",
+   "q": "promet števci",
+   "status": 200,
+   "total": 1,
+   "packages": [
+    {
+     "name": "poraba-in-prevzem-ee-v-omrezju-elektra-ljubljana-po-odjemnih-skupinah",
+     "title": "Poraba in prevzem EE v omrežju Elektra Ljubljana po odjemnih skupinah in Razdelilni Transformatorskih Postajah - 2024",
+     "org": "ELEKTRO LJUBLJANA, podjetje za distribucijo električne energije, d.d.",
+     "license": "",
+     "modified": "2025-10-15T12:13:19.256841",
+     "resources": [
+      {
+       "name": "All resource data",
+       "format": "ZIP",
+       "url": "https://podatki.gov.si/dataset/a5618ff9-429b-44c8-8a31-b439437ca7b4/resource/99f2dfb3-63fd-4d58-8fed-08d5a277d5bf/download/tmpporabainprevzemeevomrezjuelektraljubljanapoodjemnihskupinahmisnxe.zip"
+      },
+      {
+       "name": "Elektro Ljubljana",
+       "format": "HTML",
+       "url": "https://www.elektro-ljubljana.si/"
+      },
+      {
+       "name": "Prevzem EE iz prenosa _RTP_2024_OPSI",
+       "format": "csv",
+       "url": "https://podatki.gov.si/dataset/a5618ff9-429b-44c8-8a31-b439437ca7b4/resource/068e9ee6-7e28-4749-83d9-7f424953e38e/download/prevzemeeizprenosartp2024opsi.csv"
+      },
+      {
+       "name": "Poraba EE na MM po skupinah odjema_2024_OPSI",
+       "format": "csv",
+       "url": "https://podatki.gov.si/dataset/a5618ff9-429b-44c8-8a31-b439437ca7b4/resource/7a3e00a6-c505-48dc-af18-1f057a6492b8/download/porabaeenammposkupinahodjema2024opsi.csv"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "opsi-search",
+   "q": "parkirišča",
+   "status": 200,
+   "total": 32,
+   "packages": [
+    {
+     "name": "parkirisca-v-obcini-mirna",
+     "title": "Parkirišča v občini Mirna",
+     "org": "OBČINA MIRNA",
+     "license": "",
+     "modified": "2021-05-12T12:53:55.388912",
+     "resources": [
+      {
+       "name": "Mirna_parkirišča.csv",
+       "format": "csv",
+       "url": "https://podatki.gov.si/dataset/cde691ef-1dc0-4432-8a7e-c90146ef6f0a/resource/83bb45f3-7e66-41e1-a456-2b8b0cddbdc6/download/mirnaparkiria.csv"
+      }
+     ]
+    },
+    {
+     "name": "javna-parkirisca-v-obcini-domzale",
+     "title": "Javna parkirišča v Občini Domžale",
+     "org": "OBČINA DOMŽALE",
+     "license": "",
+     "modified": "2021-04-23T12:00:26.480619",
+     "resources": [
+      {
+       "name": "Parkirna_mesta_občina_Domžale.zip",
+       "format": "SHP",
+       "url": "https://podatki.gov.si/dataset/ddf0db82-ed84-488a-881c-368d11c4ec10/resource/05d36f4b-1442-4b04-aaaa-182f9585dc28/download/parkirnamestaobinadomale.zip"
+      },
+      {
+       "name": "PM_šifrant.csv",
+       "format": "csv",
+       "url": "https://podatki.gov.si/dataset/ddf0db82-ed84-488a-881c-368d11c4ec10/resource/014864e4-556e-4447-89ea-dc70e3a11127/download/pmifrant.csv"
+      }
+     ]
+    },
+    {
+     "name": "javna-parkirisca-v-obcini-radece",
+     "title": "Javna parkirišča v občini Radeče",
+     "org": "OBČINA RADEČE",
+     "license": "",
+     "modified": "2021-05-11T11:42:28.258774",
+     "resources": [
+      {
+       "name": "OPSI-Radece-javna parkirisca.csv",
+       "format": "csv",
+       "url": "https://podatki.gov.si/dataset/a43bf285-835b-4ab3-bc7a-1ea47e564dfa/resource/f7cb69e8-a6df-4e75-8f55-8d6a5fee9b20/download/opsiradecejavnaparkirisca.csv"
+      }
+     ]
+    },
+    {
+     "name": "javna-parkirisca-v-obcini-ajdovscina",
+     "title": "Javna parkirišča v občini AJDOVŠČINA",
+     "org": "OBČINA AJDOVŠČINA",
+     "license": "",
+     "modified": "2021-05-13T09:30:30.433686",
+     "resources": [
+      {
+       "format": "csv",
+       "url": "http://Javna parkirišča v občini Ajdovščina .csv"
+      }
+     ]
+    },
+    {
+     "name": "javna-parkirisca-v-obcini-idrija",
+     "title": "Javna parkirišča v občini Idrija",
+     "org": "OBČINA IDRIJA",
+     "license": "",
+     "modified": "2021-05-12T10:04:00.577819",
+     "resources": [
+      {
+       "format": "html",
+       "url": "https://www.google.com/maps/d/u/1/edit?mid=1FO7fwQOM2IEYNgYL7IAq7yfA3qeZdeyf&usp=sharing"
+      },
+      {
+       "name": "Javna parkirišča v Idriji.csv",
+       "format": "csv",
+       "url": "https://podatki.gov.si/dataset/d6180ecd-fe7f-4330-b4fd-bee7925e68ab/resource/8ec264a8-db77-4584-97ff-3b322a87c3ff/download/javnaparkiriavidriji.csv"
+      },
+      {
+       "format": "kmz",
+       "url": "https://podatki.gov.si/dataset/d6180ecd-fe7f-4330-b4fd-bee7925e68ab/resource/020a53a1-b793-43fe-97a3-1ca05ae67041/download/parkiriavidriji.kmz"
+      }
+     ]
+    },
+    {
+     "name": "parkirisca-v-mestni-obcini-ljubljana",
+     "title": "Parkirišča v Mestni občini Ljubljana",
+     "org": "MESTNA OBČINA LJUBLJANA",
+     "license": "",
+     "modified": "2021-05-10T11:11:06.843209",
+     "resources": [
+      {
+       "name": "MOL_Parkirisca.zip",
+       "format": "zip",
+       "url": "https://podatki.gov.si/dataset/80fad156-61cb-4c86-838c-96ec5204b595/resource/ddd8c3a6-8e83-43d9-a5f0-cfedeae7a00e/download/molparkirisca.zip"
+      }
+     ]
+    },
+    {
+     "name": "javna-parkirisca-v-obcini-medvode",
+     "title": "Javna parkirišča v občini Medvode",
+     "org": "OBČINA MEDVODE",
+     "license": "",
+     "modified": "2021-04-22T14:16:49.114239",
+     "resources": [
+      {
+       "format": "HTML",
+       "url": "https://www.medvode.si/"
+      },
+      {
+       "format": "HTML",
+       "url": "https://www.visitmedvode.si/medvode/predstavitev"
+      },
+      {
+       "name": "parkirisca.zip",
+       "format": "ZIP",
+       "url": "https://podatki.gov.si/dataset/ad9f7667-f77c-4a7d-bc2d-6e868dbab02a/resource/140cc0d3-b368-402a-974f-c247ccc7a99f/download/parkirisca.zip"
+      },
+      {
+       "name": "parkirisca.csv",
+       "format": "csv",
+       "url": "https://podatki.gov.si/dataset/ad9f7667-f77c-4a7d-bc2d-6e868dbab02a/resource/73ec3596-5a7a-47fc-b2bc-ffb6a45bc1d7/download/parkirisca.csv"
+      }
+     ]
+    },
+    {
+     "name": "javna-parkirisca-v-obcini-brezovica",
+     "title": "Javna parkirišča v občini Brezovica",
+     "org": "OBČINA BREZOVICA",
+     "license": "",
+     "modified": "2021-05-09T09:20:37.598297",
+     "resources": [
+      {
+       "format": "HTML",
+       "url": "https://www.brezovica.si/"
+      },
+      {
+       "name": "https://podatki.gov.si/dataset/9df379b7-ecce-47aa-bcc6-01b6b4b410e0/resource/faf5ebc2-ffa8-42f3-915b-04f6c1ec3c2b/download/parkiriavobinibrezovica.csv",
+       "format": "ZIP",
+       "url": "https://podatki.gov.si/dataset/9df379b7-ecce-47aa-bcc6-01b6b4b410e0/resource/faf5ebc2-ffa8-42f3-915b-04f6c1ec3c2b/download/javnaparkiriscaobcinabrezovica.zip"
+      }
+     ]
+    },
+    {
+     "name": "javna-parkirisca-v-obcini-ankaran",
+     "title": "Javna parkirišča v občini Ankaran",
+     "org": "OBČINA ANKARAN",
+     "license": "",
+     "modified": "2021-05-12T14:38:34.366424",
+     "resources": [
+      {
+       "format": "html",
+       "url": "https://obcina-ankaran.si"
+      },
+      {
+       "name": "parkirisca_OA.geojson",
+       "format": "geojson",
+       "url": "https://podatki.gov.si/dataset/9e8d638e-925c-4c90-8cca-6028db585410/resource/ecd8c53c-c737-4f00-900c-72d18c9813d8/download/parkiriscaoa.geojson"
+      },
+      {
+       "name": "parkiriscamok.csv",
+       "format": "csv",
+       "url": "https://podatki.gov.si/dataset/9e8d638e-925c-4c90-8cca-6028db585410/resource/46989384-e837-4620-acf6-3603925eb349/download/parkiriscamok.csv"
+      }
+     ]
+    },
+    {
+     "name": "javna-parkirisca-v-obcini-izola",
+     "title": "Javna parkirišča v občini Izola",
+     "org": "OBČINA IZOLA",
+     "license": "",
+     "modified": "2021-05-12T15:09:16.289344",
+     "resources": [
+      {
+       "format": "html",
+       "url": "https://izola.si/"
+      },
+      {
+       "name": "Struktura_podatkov_in_sifranti.pdf",
+       "format": "pdf",
+       "url": "https://podatki.gov.si/dataset/09ba86b7-2400-4957-bf2c-833750ae0954/resource/67603a53-5d6c-4f91-8858-4441d370229b/download/strukturapodatkovinsifranti.pdf"
+      },
+      {
+       "name": "Javna_placljiva_in_casovno_omejena_parkirisca_v_Izoli.geojson",
+       "format": "geojson",
+       "url": "https://podatki.gov.si/dataset/09ba86b7-2400-4957-bf2c-833750ae0954/resource/5a591e05-0ce1-4405-ab6f-405e4e4d124b/download/javnaplacljivaincasovnoomejenaparkiriscavizoli.geojson"
+      }
+     ]
+    },
+    {
+     "name": "javna-parkirisca-v-obcini-logatec",
+     "title": "Javna parkirišča v Občini Logatec",
+     "org": "OBČINA LOGATEC",
+     "license": "",
+     "modified": "2021-05-10T17:12:12.768671",
+     "resources": [
+      {
+       "name": "parkirisca.shp",
+       "format": "shp",
+       "url": "https://podatki.gov.si/dataset/dd31ed65-2b1d-45dd-91b7-a1186a291fad/resource/dd42ab68-5ee4-4538-976a-62698ff582b8/download/parkirisca.shp"
+      }
+     ]
+    },
+    {
+     "name": "javna-parkirisca-v-obcini-piran",
+     "title": "Javna parkirišča v Občini Piran",
+     "org": "OBČINA PIRAN",
+     "license": "",
+     "modified": "2021-04-23T12:00:52.868167",
+     "resources": [
+      {
+       "format": "HTML",
+       "url": "https://okoljepiran.si/dejavnosti/sektor-turisticne-infrastrukture-2/promet/"
+      },
+      {
+       "name": "parkirno_mesto(2021).zip",
+       "format": "zip",
+       "url": "https://podatki.gov.si/dataset/761a12b9-ad63-4340-be34-a1136dc86464/resource/bba6f56c-5b44-4073-af90-f18a466c53c5/download/parkirnomesto2021.zip"
+      }
+     ]
+    },
+    {
+     "name": "parkirisca-v-obcini-kostanjevica-na-krki",
+     "title": "Parkirišča v občini Kostanjevica na Krki",
+     "org": "OBČINA KOSTANJEVICA NA KRKI",
+     "license": "",
+     "modified": "2021-05-12T08:00:45.871972",
+     "resources": [
+      {
+       "name": "Parkirišča.csv",
+       "format": "csv",
+       "url": "https://podatki.gov.si/dataset/57fb6039-4fc7-4b8d-a244-63c247d490f9/resource/cfd9b893-ecfd-4c1b-850d-d7b92fe44c53/download/parkiria.csv"
+      }
+     ]
+    },
+    {
+     "name": "piso-parkirisca-v-obcini-dobrova-polhov-gradec",
+     "title": "Parkirišča v občini Dobrova-Polhov Gradec",
+     "org": "OBČINA DOBROVA-POLHOV GRADEC",
+     "license": "",
+     "modified": "2021-05-05T23:25:26.448414",
+     "resources": [
+      {
+       "name": "",
+       "format": "HTML",
+       "url": "https://www.geoprostor.net/piso/ewmap.asp?obcina=dobrova&cx=447381&cy=101956&scale=32&catprj=piso.dobrova_opsi&bckcat=piso.base_tile_hv&ovllys=000000000000&defaultuser=true"
+      },
+      {
+       "name": "",
+       "format": "HTML",
+       "url": "https://dobrova-polhovgradec.si/"
+      }
+     ]
+    },
+    {
+     "name": "javna-parkirisca-v-obcini-nova-gorica",
+     "title": "Javna parkirišča v občini NOVA GORICA",
+     "org": "MESTNA OBČINA NOVA GORICA",
+     "license": "",
+     "modified": "2021-05-13T12:10:19.144713",
+     "resources": [
+      {
+       "format": "csv",
+       "url": "http://Javna parkirišča v občini Nova Gorica.csv"
+      }
+     ]
+    },
+    {
+     "name": "javna-parkirisca-v-obcini-skofja-loka",
+     "title": "Javna parkirišča v občini ŠKOFJA LOKA",
+     "org": "OBČINA ŠKOFJA LOKA",
+     "license": "",
+     "modified": "2021-05-13T15:55:48.091089",
+     "resources": [
+      {
+       "format": "csv",
+       "url": "http://Javna parkirišča v občini Škofja Loka.csv"
+      }
+     ]
+    },
+    {
+     "name": "javna-parkirisca-v-obcini-kanal-ob-soci",
+     "title": "Javna parkirišča v občini KANAL OB SOČI",
+     "org": "OBČINA KANAL OB SOČI",
+     "license": "",
+     "modified": "2021-05-13T14:51:20.149159",
+     "resources": [
+      {
+       "format": "csv",
+       "url": "http://Javna parkirišča v občini Kanal ob Soči.csv"
+      }
+     ]
+    },
+    {
+     "name": "javna-parkirisca-v-mestni-obcini-koper",
+     "title": "Javna parkirišča v Mestni občini Koper",
+     "org": "MESTNA OBČINA KOPER",
+     "license": "",
+     "modified": "2021-03-30T10:36:17.201834",
+     "resources": [
+      {
+       "name": "parkirisca_MOK.geojson",
+       "format": "geojson",
+       "url": "https://podatki.gov.si/dataset/46313d8c-6aea-466a-b330-49239306fa1b/resource/a11a94f1-f82b-46ad-a3e3-6446c98cf85d/download/parkiriscamok.geojson"
+      },
+      {
+       "name": "parkirisca_MOK.csv",
+       "format": "csv",
+       "url": "https://podatki.gov.si/dataset/46313d8c-6aea-466a-b330-49239306fa1b/resource/9aa5300d-7c8a-4d04-a1dc-ff45bd4e2419/download/parkiriscamok.csv"
+      }
+     ]
+    },
+    {
+     "name": "seznam-parkirisc-v-obcini-sostanj",
+     "title": "Seznam parkirišč v Občini Šoštanj",
+     "org": "OBČINA ŠOŠTANJ",
+     "license": "",
+     "modified": "2021-05-12T06:07:53.513921",
+     "resources": [
+      {
+       "name": "Sostanj - OPSI - Parkirisca.csv",
+       "format": "csv",
+       "url": "https://podatki.gov.si/dataset/5c8ffae5-3ed0-45b5-b42a-9ec91deb8011/resource/1a336c1f-7501-4502-a5eb-9543a926aab3/download/sostanjopsiparkirisca.csv"
+      },
+      {
+       "name": "Sostanj - OPSI - Parkirisca.xlsx",
+       "format": "xlsx",
+       "url": "https://podatki.gov.si/dataset/5c8ffae5-3ed0-45b5-b42a-9ec91deb8011/resource/bdafc734-83c8-43b4-8a78-8256d48be012/download/sostanjopsiparkirisca.xlsx"
+      }
+     ]
+    },
+    {
+     "name": "seznam-parkirisc-v-obcini-straza",
+     "title": "Seznam parkirišč v Občini Straža",
+     "org": "OBČINA STRAŽA",
+     "license": "",
+     "modified": "2021-05-10T12:28:04.653357",
+     "resources": [
+      {
+       "name": "Straza - OPSI - Parkirisca.csv",
+       "format": "csv",
+       "url": "https://podatki.gov.si/dataset/9ffefcf2-d7cd-4212-a2bf-8e5888c8ebed/resource/b9babd49-1594-45dc-9567-e9e2ecf50a94/download/strazaopsiparkirisca.csv"
+      },
+      {
+       "name": "Straza - OPSI - Parkirisca.xlsx",
+       "format": "xlsx",
+       "url": "https://podatki.gov.si/dataset/9ffefcf2-d7cd-4212-a2bf-8e5888c8ebed/resource/6648e35f-215d-40b8-b6ae-cab931569491/download/strazaopsiparkirisca.xlsx"
+      }
+     ]
+    },
+    {
+     "name": "seznam-parkirisc-v-obcini-mirna-pec",
+     "title": "Seznam parkirišč v Občini Mirna Peč",
+     "org": "OBČINA MIRNA PEČ",
+     "license": "",
+     "modified": "2021-05-11T06:24:11.901826",
+     "resources": [
+      {
+       "name": "Mirna Pec - OPSI - Parkirisca.csv",
+       "format": "csv",
+       "url": "https://podatki.gov.si/dataset/4084cfa9-6fe8-44f8-a1e9-9ff0589e1257/resource/d17e893c-23fb-41c8-b78e-6baf0b753027/download/mirnapecopsiparkirisca.csv"
+      },
+      {
+       "name": "Mirna Pec - OPSI - Parkirisca.xlsx",
+       "format": "xlsx",
+       "url": "https://podatki.gov.si/dataset/4084cfa9-6fe8-44f8-a1e9-9ff0589e1257/resource/dae20386-cd0f-474d-93bc-538516642145/download/mirnapecopsiparkirisca.xlsx"
+      }
+     ]
+    },
+    {
+     "name": "seznam-parkirisc-v-obcini-sentjernej",
+     "title": "Seznam parkirišč v Občini Šentjernej",
+     "org": "OBČINA ŠENTJERNEJ",
+     "license": "",
+     "modified": "2021-05-10T12:53:38.066795",
+     "resources": [
+      {
+       "name": "Straza - OPSI - Parkirisca.csv",
+       "format": "csv",
+       "url": "https://podatki.gov.si/dataset/71fa2614-da2a-4c62-a541-ad3179202619/resource/2c54203d-fafd-4677-ba0b-d16e8f98f76d/download/strazaopsiparkirisca.csv"
+      },
+      {
+       "name": "Straza - OPSI - Parkirisca.xlsx",
+       "format": "xlsx",
+       "url": "https://podatki.gov.si/dataset/71fa2614-da2a-4c62-a541-ad3179202619/resource/77397d63-e015-4a98-a296-a967ea30d46d/download/strazaopsiparkirisca.xlsx"
+      }
+     ]
+    },
+    {
+     "name": "seznam-parkirisc-v-obcini-trebnje",
+     "title": "Seznam parkirišč v Občini Trebnje",
+     "org": "OBČINA TREBNJE",
+     "license": "",
+     "modified": "2021-05-10T08:01:12.777740",
+     "resources": [
+      {
+       "name": "Trebnje - OPSI - Parkirisca.csv",
+       "format": "csv",
+       "url": "https://podatki.gov.si/dataset/1ce4c871-7a3c-4786-a993-ffaca219f347/resource/129c1c11-49e7-418c-bbcf-184978b5c145/download/trebnjeopsiparkirisca.csv"
+      },
+      {
+       "name": "Trebnje - OPSI - Parkirisca.xlsx",
+       "format": "xlsx",
+       "url": "https://podatki.gov.si/dataset/1ce4c871-7a3c-4786-a993-ffaca219f347/resource/bb0afca5-839f-4787-af2e-255536339c57/download/trebnjeopsiparkirisca.xlsx"
+      }
+     ]
+    },
+    {
+     "name": "lokacije-javnih-parkirisc-v-mestu-sevnica",
+     "title": "Lokacije javnih parkirišč v mestu Sevnica",
+     "org": "OBČINA SEVNICA",
+     "license": "",
+     "modified": "2021-12-24T12:25:10.172238",
+     "resources": [
+      {
+       "format": "HTML",
+       "url": "https://www.obcina-sevnica.si/sl/pametna-skupnost/parkirisca-v-sevnici/"
+      },
+      {
+       "name": "https://podatki.gov.si/dataset/03dc44b7-5e74-41ec-9f93-d5f1f71cbef4/resource/fe6b9083-9dea-4035-a64a-d90c6fe3d13d/download/parkiriavsevnici.xlsx",
+       "format": "xlsx",
+       "url": "https://podatki.gov.si/dataset/03dc44b7-5e74-41ec-9f93-d5f1f71cbef4/resource/fe6b9083-9dea-4035-a64a-d90c6fe3d13d/download/parkiriavsevnici.xlsx"
+      },
+      {
+       "name": "https://podatki.gov.si/dataset/03dc44b7-5e74-41ec-9f93-d5f1f71cbef4/resource/c9abe5ec-068c-41ae-ae7d-7978244dc8c1/download/parkiriavsevnici.csv",
+       "format": "csv",
+       "url": "https://podatki.gov.si/dataset/03dc44b7-5e74-41ec-9f93-d5f1f71cbef4/resource/c9abe5ec-068c-41ae-ae7d-7978244dc8c1/download/parkiriavsevnici.csv"
+      },
+      {
+       "name": "https://podatki.gov.si/dataset/03dc44b7-5e74-41ec-9f93-d5f1f71cbef4/resource/58c30470-9e55-4e15-9d27-e281a265ff6d/download/parkiriavsevnici.kml",
+       "format": "kml",
+       "url": "https://podatki.gov.si/dataset/03dc44b7-5e74-41ec-9f93-d5f1f71cbef4/resource/58c30470-9e55-4e15-9d27-e281a265ff6d/download/parkiriavsevnici.kml"
+      },
+      {
+       "name": "Parkirišča v Sevnici-metapodatki.xlsx",
+       "format": "xlsx",
+       "url": "https://podatki.gov.si/dataset/03dc44b7-5e74-41ec-9f93-d5f1f71cbef4/resource/a5a6e5a2-0652-45b6-add9-c1631f57b091/download/parkiriavsevnicimetapodatki.xlsx"
+      },
+      {
+       "format": "HTML",
+       "url": "https://www.google.com/maps/d/edit?mid=1Hb5L1Qfj66QSN2yW-9FX_eyRXDYTJagf&usp=sharing"
+      }
+     ]
+    },
+    {
+     "name": "adp-ljt11",
+     "title": "Javnomnenjska raziskava o možnostih izboljšanja prometne ureditve v Ljubljani, 2011",
+     "org": "UNIVERZA V LJUBLJANI, FAKULTETA ZA DRUŽBENE VEDE",
+     "license": "",
+     "modified": "2025-02-17T00:15:21.079901",
+     "resources": [
+      {
+       "format": "sav",
+       "url": "http://www.adp.fdv.uni-lj.si/podatki/civitas/ljt11_p1_sl_v1_r2.sav"
+      },
+      {
+       "format": "pdf",
+       "url": "http://www.adp.fdv.uni-lj.si/podatki/civitas/ljt11_vp1_sl_v1_r2.pdf"
+      },
+      {
+       "format": "pdf",
+       "url": "http://www.adp.fdv.uni-lj.si/podatki/civitas/ljt11_rm1_sl_v1_r2.pdf"
+      },
+      {
+       "name": "",
+       "format": "HTML",
+       "url": "https://www.adp.fdv.uni-lj.si/uporabi/kako"
+      },
+      {
+       "name": "",
+       "format": "HTML",
+       "url": "https://www.adp.fdv.uni-lj.si/opisi/ljt11"
+      }
+     ]
+    },
+    {
+     "name": "adp-ljpu12",
+     "title": "Spreminjanje ureditve javnega prometa v Ljubljani in Ljubljanski regiji, 2012",
+     "org": "UNIVERZA V LJUBLJANI, FAKULTETA ZA DRUŽBENE VEDE",
+     "license": "",
+     "modified": "2025-02-17T00:15:25.721213",
+     "resources": [
+      {
+       "format": "sav",
+       "url": "http://www.adp.fdv.uni-lj.si/podatki/civitas/ljpu12_p1_sl_v1_r2.sav"
+      },
+      {
+       "format": "pdf",
+       "url": "http://www.adp.fdv.uni-lj.si/podatki/civitas/ljpu12_rm1_sl_v1_r2.pdf"
+      },
+      {
+       "name": "",
+       "format": "HTML",
+       "url": "https://www.adp.fdv.uni-lj.si/uporabi/kako"
+      },
+      {
+       "name": "",
+       "format": "HTML",
+       "url": "https://www.adp.fdv.uni-lj.si/opisi/ljpu12"
+      }
+     ]
+    },
+    {
+     "name": "seznam-parkirisc-v-obcini-trbovlje",
+     "title": "Seznam parkirišč v Občini Trbovlje",
+     "org": "OBČINA TRBOVLJE",
+     "license": "",
+     "modified": "2022-01-10T10:03:12.187848",
+     "resources": [
+      {
+       "name": "Trbovlje - OPSI - Parkirisca.csv",
+       "format": "csv",
+       "url": "https://podatki.gov.si/dataset/7627d311-f8a2-43cd-abe6-ca63b7c9d8ba/resource/f233bc56-b13e-4e15-b257-c65b719732c7/download/trbovljeopsiparkirisca.csv"
+      },
+      {
+       "name": "Trbovlje - OPSI - Parkirisca.xlsx",
+       "format": "xlsx",
+       "url": "https://podatki.gov.si/dataset/7627d311-f8a2-43cd-abe6-ca63b7c9d8ba/resource/3476cd3a-5668-4efc-ba31-b969f2e9c54c/download/trbovljeopsiparkirisca.xlsx"
+      }
+     ]
+    },
+    {
+     "name": "seznam-parkirisc-v-mestni-obcini-velenje",
+     "title": "Seznam parkirišč v Mestni občini Velenje",
+     "org": "MESTNA OBČINA VELENJE",
+     "license": "",
+     "modified": "2021-05-07T13:08:40.163952",
+     "resources": [
+      {
+       "format": "html",
+       "url": "https://www.velenje.si/"
+      },
+      {
+       "name": "Velenje - OPSI - Parkirisca.csv",
+       "format": "csv",
+       "url": "https://podatki.gov.si/dataset/915582c8-ccb3-48b5-b8ad-3d7f32e3ae22/resource/cddb1e93-bd57-40e6-b971-5407f1db9481/download/velenjeopsiparkirisca.csv"
+      },
+      {
+       "name": "Velenje - OPSI - Parkirisca.xlsx",
+       "format": "xlsx",
+       "url": "https://podatki.gov.si/dataset/915582c8-ccb3-48b5-b8ad-3d7f32e3ae22/resource/9d9c6d36-eca1-4089-aa73-059b4041897d/download/velenjeopsiparkirisca.xlsx"
+      }
+     ]
+    },
+    {
+     "name": "evidenca-dovolilnic-skupne-obcinske-uprave-obcin-dolenjske",
+     "title": "Evidenca dovolilnic Skupne občinske uprave občin Dolenjske",
+     "org": "SKUPNA OBČINSKA UPRAVA OBČIN DOLENJSKE",
+     "license": "",
+     "modified": "2022-06-09T08:37:06.564037",
+     "resources": [
+      {
+       "format": "HTML",
+       "url": "https://novomesto.si/"
+      }
+     ]
+    },
+    {
+     "name": "evidenca-parkomatov-v-mestni-obcini-novo-mesto",
+     "title": "Evidenca parkomatov v Mestni občini Novo mesto",
+     "org": "SKUPNA OBČINSKA UPRAVA OBČIN DOLENJSKE",
+     "license": "",
+     "modified": "2025-10-29T14:08:34.052134",
+     "resources": [
+      {
+       "name": "Mestna občina Novo mesto",
+       "format": "HTML",
+       "url": "https://novomesto.si/"
+      },
+      {
+       "name": "Seznam parkomatov MONM",
+       "format": "xlsx",
+       "url": "https://podatki.gov.si/dataset/e923d4b5-957f-4ff1-9dbf-00d411ce50f0/resource/1cfcf495-e2b3-4b62-bbe7-b5030d984cef/download/seznamparkomatov29102025.xlsx"
+      }
+     ]
+    },
+    {
+     "name": "seznam-parkirisc-v-mestni-obcini-novo-mesto",
+     "title": "Seznam parkirišč v Mestni občini Novo mesto",
+     "org": "MESTNA OBČINA NOVO MESTO",
+     "license": "",
+     "modified": "2025-10-30T09:23:50.756293",
+     "resources": [
+      {
+       "name": "Mestna občina Novo mesto",
+       "format": "HTML",
+       "url": "https://novomesto.si/"
+      },
+      {
+       "name": "Seznam parkirišč Novo mesto",
+       "format": "XLS",
+       "url": "https://podatki.gov.si/dataset/42c332c8-9d9f-4acd-9fa1-c783d935a8ef/resource/04df0465-632f-4cd1-a398-e7d4d9ea9a38/download/popispm2025zamonm.xlsx"
+      },
+      {
+       "name": "Pregledna karta parkirišč za mobilno plačevanje parkirnine",
+       "format": "pdf",
+       "url": "https://www.novomesto.si/mma/-/2025022712520724/"
+      }
+     ]
+    },
+    {
+     "name": "elektro-polnilnice-v-obcini-sevnica",
+     "title": "Elektro polnilnice v občini Sevnica",
+     "org": "OBČINA SEVNICA",
+     "license": "",
+     "modified": "2021-12-24T12:23:43.015077",
+     "resources": [
+      {
+       "format": "HTML",
+       "url": "https://www.obcina-sevnica.si/sl/pametna-skupnost/parkirisca-v-sevnici/"
+      },
+      {
+       "name": "https://podatki.gov.si/dataset/eb7ea388-22e2-4126-937a-175b8d0ee4c8/resource/da1c9a96-8c9c-4fa5-8a85-42acfad5b2b3/download/elektropolnilnicevobinisevnica.xlsx",
+       "format": "xlsx",
+       "url": "https://podatki.gov.si/dataset/eb7ea388-22e2-4126-937a-175b8d0ee4c8/resource/da1c9a96-8c9c-4fa5-8a85-42acfad5b2b3/download/elektropolnilnicevobinisevnica.xlsx"
+      },
+      {
+       "name": "https://podatki.gov.si/dataset/eb7ea388-22e2-4126-937a-175b8d0ee4c8/resource/9f708fc6-56cf-407e-a4bb-b936c350f18a/download/elektropolnilnicevobinisevnica.csv",
+       "format": "csv",
+       "url": "https://podatki.gov.si/dataset/eb7ea388-22e2-4126-937a-175b8d0ee4c8/resource/9f708fc6-56cf-407e-a4bb-b936c350f18a/download/elektropolnilnicevobinisevnica.csv"
+      },
+      {
+       "name": "https://podatki.gov.si/dataset/eb7ea388-22e2-4126-937a-175b8d0ee4c8/resource/a587e0e2-0c5f-4675-8bf4-1856fc1084b9/download/elektropolnilnicevobinisevnica.kml",
+       "format": "kml",
+       "url": "https://podatki.gov.si/dataset/eb7ea388-22e2-4126-937a-175b8d0ee4c8/resource/a587e0e2-0c5f-4675-8bf4-1856fc1084b9/download/elektropolnilnicevobinisevnica.kml"
+      },
+      {
+       "name": "Elektro polnilnice v občini Sevnica-metapodatki.xlsx",
+       "format": "xlsx",
+       "url": "https://podatki.gov.si/dataset/eb7ea388-22e2-4126-937a-175b8d0ee4c8/resource/e41c3e4d-17f4-4e17-8bc8-11e5a3318f4a/download/elektropolnilnicevobinisevnicametapodatki.xlsx"
+      },
+      {
+       "format": "html",
+       "url": "https://www.google.com/maps/d/edit?mid=1pZ-vLM1l9k9pMAHzFPGzk3FjC0Wsl8fM&usp=sharing"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "opsi-search",
+   "q": "parkirisca zasedenost",
+   "status": 200,
+   "total": 0,
+   "packages": []
+  },
+  {
+   "id": "opsi-search",
+   "q": "obiskovalci",
+   "status": 200,
+   "total": 14,
+   "packages": [
+    {
+     "name": "surs1059413s",
+     "title": "Obiskovalci šolskih knjižnic, Slovenija, 2006, 2009, 2012",
+     "org": "VLADA REPUBLIKE SLOVENIJE STATISTIČNI URAD REPUBLIKE SLOVENIJE",
+     "license": "",
+     "modified": "2022-01-25T00:58:44.262731",
+     "resources": [
+      {
+       "name": "",
+       "format": "PCAXIS",
+       "url": "https://pxweb.stat.si/SiStatData/Resources/PX/Databases/Data/1059413S.PX"
+      },
+      {
+       "name": "",
+       "format": "HTML",
+       "url": "https://pxweb.stat.si/SiStatData/pxweb/sl/Data/-/1059413S.PX"
+      },
+      {
+       "name": "",
+       "format": "HTML",
+       "url": "https://www.stat.si/StatWeb/File/DocSysFile/8249"
+      },
+      {
+       "name": "",
+       "format": "HTML",
+       "url": "https://www.stat.si/doc/px/pxwin.rar"
+      }
+     ]
+    },
+    {
+     "name": "surs1079935s",
+     "title": "Obiskovalci v muzejih in galerijah ter vstopnice, Slovenija, letno",
+     "org": "VLADA REPUBLIKE SLOVENIJE STATISTIČNI URAD REPUBLIKE SLOVENIJE",
+     "license": "",
+     "modified": "2026-08-05T23:30:18.351130",
+     "resources": [
+      {
+       "name": "",
+       "format": "PCAXIS",
+       "url": "https://pxweb.stat.si/SiStatData/Resources/PX/Databases/Data/1079935S.PX"
+      },
+      {
+       "name": "",
+       "format": "HTML",
+       "url": "https://pxweb.stat.si/SiStatData/pxweb/sl/Data/-/1079935S.PX"
+      },
+      {
+       "name": "",
+       "format": "HTML",
+       "url": "https://www.stat.si/StatWeb/File/DocSysFile/9746"
+      },
+      {
+       "name": "",
+       "format": "HTML",
+       "url": "https://www.stat.si/doc/px/pxwin.rar"
+      }
+     ]
+    },
+    {
+     "name": "surs1079930s",
+     "title": "Obiskovalci razstav v muzejih in galerijah po vrsti obiska, Slovenija, letno",
+     "org": "VLADA REPUBLIKE SLOVENIJE STATISTIČNI URAD REPUBLIKE SLOVENIJE",
+     "license": "",
+     "modified": "2026-08-05T23:30:52.325363",
+     "resources": [
+      {
+       "name": "",
+       "format": "PCAXIS",
+       "url": "https://pxweb.stat.si/SiStatData/Resources/PX/Databases/Data/1079930S.PX"
+      },
+      {
+       "name": "",
+       "format": "HTML",
+       "url": "https://pxweb.stat.si/SiStatData/pxweb/sl/Data/-/1079930S.PX"
+      },
+      {
+       "name": "",
+       "format": "HTML",
+       "url": "https://www.stat.si/StatWeb/File/DocSysFile/9746"
+      },
+      {
+       "name": "",
+       "format": "HTML",
+       "url": "https://www.stat.si/doc/px/pxwin.rar"
+      }
+     ]
+    },
+    {
+     "name": "surs1080711s",
+     "title": "Prireditve in obiskovalci v ustanovah z odrsko dejavnostjo po vrstah prireditve, Slovenija, 2016 - 2024",
+     "org": "VLADA REPUBLIKE SLOVENIJE STATISTIČNI URAD REPUBLIKE SLOVENIJE",
+     "license": "",
+     "modified": "2026-10-06T23:31:17.074748",
+     "resources": [
+      {
+       "name": "",
+       "format": "PCAXIS",
+       "url": "https://pxweb.stat.si/SiStatData/Resources/PX/Databases/Data/1080711S.PX"
+      },
+      {
+       "name": "",
+       "format": "HTML",
+       "url": "https://pxweb.stat.si/SiStatData/pxweb/sl/Data/-/1080711S.PX"
+      },
+      {
+       "name": "",
+       "format": "HTML",
+       "url": "https://www.stat.si/StatWeb/File/DocSysFile/9748"
+      },
+      {
+       "name": "",
+       "format": "HTML",
+       "url": "https://www.stat.si/doc/px/pxwin.rar"
+      }
+     ]
+    },
+    {
+     "name": "surs1072940s",
+     "title": "Obiskovalci razstav v muzejih in razstaviščih [% glede na Slovenijo], statistične regije, Slovenija, 2007 - 2015",
+     "org": "VLADA REPUBLIKE SLOVENIJE STATISTIČNI URAD REPUBLIKE SLOVENIJE",
+     "license": "",
+     "modified": "2022-01-25T01:00:19.495344",
+     "resources": [
+      {
+       "name": "",
+       "format": "PCAXIS",
+       "url": "https://pxweb.stat.si/SiStatData/Resources/PX/Databases/Data/1072940S.PX"
+      },
+      {
+       "name": "",
+       "format": "HTML",
+       "url": "https://pxweb.stat.si/SiStatData/pxweb/sl/Data/-/1072940S.PX"
+      },
+      {
+       "name": "",
+       "format": "HTML",
+       "url": "https://www.stat.si/StatWeb/File/DocSysFile/8253"
+      },
+      {
+       "name": "",
+       "format": "HTML",
+       "url": "https://www.stat.si/doc/px/pxwin.rar"
+      }
+     ]
+    },
+    {
+     "name": "surs1059802s",
+     "title": "Izvedena dela, koncerti, prireditve in obiskovalci orkestrov oz. zborov, Slovenija, 2004 - 2015",
+     "org": "VLADA REPUBLIKE SLOVENIJE STATISTIČNI URAD REPUBLIKE SLOVENIJE",
+     "license": "",
+     "modified": "2022-01-25T00:59:47.762805",
+     "resources": [
+      {
+       "name": "",
+       "format": "PCAXIS",
+       "url": "https://pxweb.stat.si/SiStatData/Resources/PX/Databases/Data/1059802S.PX"
+      },
+      {
+       "name": "",
+       "format": "HTML",
+       "url": "https://pxweb.stat.si/SiStatData/pxweb/sl/Data/-/1059802S.PX"
+      },
+      {
+       "name": "",
+       "format": "HTML",
+       "url": "https://www.stat.si/StatWeb/File/DocSysFile/8247"
+      },
+      {
+       "name": "",
+       "format": "HTML",
+       "url": "https://www.stat.si/doc/px/pxwin.rar"
+      }
+     ]
+    },
+    {
+     "name": "surs1072945s",
+     "title": "Razstave in obiskovalci muzejev, muzejskih zbirk, galerij in likovnih razstavišč, statistične regije, Slovenija, 2004 - 2015",
+     "org": "VLADA REPUBLIKE SLOVENIJE STATISTIČNI URAD REPUBLIKE SLOVENIJE",
+     "license": "",
+     "modified": "2022-01-25T00:40:29.035553",
+     "resources": [
+      {
+       "name": "",
+       "format": "PCAXIS",
+       "url": "https://pxweb.stat.si/SiStatData/Resources/PX/Databases/Data/1072945S.PX"
+      },
+      {
+       "name": "",
+       "format": "HTML",
+       "url": "https://pxweb.stat.si/SiStatData/pxweb/sl/Data/-/1072945S.PX"
+      },
+      {
+       "name": "",
+       "format": "HTML",
+       "url": "https://www.stat.si/StatWeb/File/DocSysFile/8253"
+      },
+      {
+       "name": "",
+       "format": "HTML",
+       "url": "https://www.stat.si/doc/px/pxwin.rar"
+      }
+     ]
+    },
+    {
+     "name": "surs1080710s",
+     "title": "Prireditve in obiskovalci v ustanovah z odrsko dejavnostjo po vrstah ustanov, Slovenija, letno",
+     "org": "VLADA REPUBLIKE SLOVENIJE STATISTIČNI URAD REPUBLIKE SLOVENIJE",
+     "license": "",
+     "modified": "2026-10-06T23:30:29.787782",
+     "resources": [
+      {
+       "name": "",
+       "format": "PCAXIS",
+       "url": "https://pxweb.stat.si/SiStatData/Resources/PX/Databases/Data/1080710S.PX"
+      },
+      {
+       "name": "",
+       "format": "HTML",
+       "url": "https://pxweb.stat.si/SiStatData/pxweb/sl/Data/-/1080710S.PX"
+      },
+      {
+       "name": "",
+       "format": "HTML",
+       "url": "https://www.stat.si/StatWeb/File/DocSysFile/9748"
+      },
+      {
+       "name": "",
+       "format": "HTML",
+       "url": "https://www.stat.si/doc/px/pxwin.rar"
+      }
+     ]
+    },
+    {
+     "name": "surs1072950s",
+     "title": "Razstave in obiskovalci muzejev, muzejskih zbirk, galerij in likovnih razstavišč, kohezijski regiji, Slovenija, 2004 - 2015",
+     "org": "VLADA REPUBLIKE SLOVENIJE STATISTIČNI URAD REPUBLIKE SLOVENIJE",
+     "license": "",
+     "modified": "2022-01-25T00:34:18.556686",
+     "resources": [
+      {
+       "name": "",
+       "format": "PCAXIS",
+       "url": "https://pxweb.stat.si/SiStatData/Resources/PX/Databases/Data/1072950S.PX"
+      },
+      {
+       "name": "",
+       "format": "HTML",
+       "url": "https://pxweb.stat.si/SiStatData/pxweb/sl/Data/-/1072950S.PX"
+      },
+      {
+       "name": "",
+       "format": "HTML",
+       "url": "https://www.stat.si/StatWeb/File/DocSysFile/8253"
+      },
+      {
+       "name": "",
+       "format": "HTML",
+       "url": "https://www.stat.si/doc/px/pxwin.rar"
+      }
+     ]
+    },
+    {
+     "name": "surs1072935s",
+     "title": "Obiskovalci razstav v muzejih in razstaviščih [% glede na Slovenijo], kohezijski regiji, Slovenija, 2007 - 2015",
+     "org": "VLADA REPUBLIKE SLOVENIJE STATISTIČNI URAD REPUBLIKE SLOVENIJE",
+     "license": "",
+     "modified": "2022-01-25T00:49:07.267652",
+     "resources": [
+      {
+       "name": "",
+       "format": "PCAXIS",
+       "url": "https://pxweb.stat.si/SiStatData/Resources/PX/Databases/Data/1072935S.PX"
+      },
+      {
+       "name": "",
+       "format": "HTML",
+       "url": "https://pxweb.stat.si/SiStatData/pxweb/sl/Data/-/1072935S.PX"
+      },
+      {
+       "name": "",
+       "format": "HTML",
+       "url": "https://www.stat.si/StatWeb/File/DocSysFile/8253"
+      },
+      {
+       "name": "",
+       "format": "HTML",
+       "url": "https://www.stat.si/doc/px/pxwin.rar"
+      }
+     ]
+    },
+    {
+     "name": "surs1080712s",
+     "title": "Prireditve in obiskovalci v ustanovah z odrsko dejavnostjo po vrstah prireditve, Slovenija, annually",
+     "org": "VLADA REPUBLIKE SLOVENIJE STATISTIČNI URAD REPUBLIKE SLOVENIJE",
+     "license": "",
+     "modified": "2026-10-13T06:47:47.720235",
+     "resources": [
+      {
+       "name": "Izbor podatkov",
+       "format": "HTML",
+       "url": "https://pxweb.stat.si/SiStatData/pxweb/sl/Data/-/1080712S.PX"
+      },
+      {
+       "name": "Metodološka pojasnila",
+       "format": "HTML",
+       "url": "https://www.stat.si/StatWeb/File/DocSysFile/9748"
+      },
+      {
+       "name": "Program PX-Win za uporabo podatkov PC-Axis (v slovenščini)",
+       "format": "HTML",
+       "url": "https://www.stat.si/doc/px/pxwin.rar"
+      },
+      {
+       "name": "Prireditve in obiskovalci v ustanovah z odrsko dejavnostjo po vrstah prireditve, Slovenija, annually",
+       "format": "PCAXIS",
+       "url": "https://pxweb.stat.si/SiStatData/Resources/PX/Databases/Data/1080712S.PX"
+      }
+     ]
+    },
+    {
+     "name": "seznam-turisticnih-tock-v-obcini-litija",
+     "title": "Seznam turističnih točk v občini Litija",
+     "org": "OBČINA LITIJA",
+     "license": "",
+     "modified": "2021-05-11T07:09:48.424630",
+     "resources": [
+      {
+       "format": "HTML",
+       "url": "https://www.litija.si/"
+      },
+      {
+       "format": "HTML",
+       "url": "http://www.srce-slovenije.si/turizem/ponudniki/TIC-Litija"
+      },
+      {
+       "format": "CSV",
+       "url": "https://podatki.gov.si/sites/default/files/attachments/Spisek turističnih točk v občini Litija_0.csv"
+      }
+     ]
+    },
+    {
+     "name": "seznam-institucij-za-turisticne-informacije-v-obcini-hrastnik",
+     "title": "Seznam inštitucij za turistične informacije v Občini Hrastnik",
+     "org": "OBČINA HRASTNIK",
+     "license": "",
+     "modified": "2022-09-30T11:21:54.166500",
+     "resources": [
+      {
+       "format": "HTML",
+       "url": "https://www.hrastnik.si/"
+      },
+      {
+       "format": "HTML",
+       "url": "https://krc-hrastnik.si/"
+      },
+      {
+       "format": "HTML",
+       "url": "https://visithrastnik.si/"
+      },
+      {
+       "name": "Obmocja_invazivnih_tujerodnih_vrst_v_obcini_hrastnik.csv",
+       "format": "CSV",
+       "url": "https://podatki.gov.si/dataset/f1a7c605-061b-4140-9876-edb4197373a9/resource/96c18470-0ad6-4eb8-8998-cd2f7724e920/download/seznaminstitucijzaturistinfoobcinahrastnik.csv"
+      },
+      {
+       "name": "Seznam_institucij_za_turist_info_Obcina_Hrastnik.xlsx",
+       "format": "XLSX",
+       "url": "https://podatki.gov.si/dataset/f1a7c605-061b-4140-9876-edb4197373a9/resource/5b06de4f-53a2-472e-9cea-ae11b10b1607/download/seznaminstitucijzaturistinfoobcinahrastnik.xlsx"
+      }
+     ]
+    },
+    {
+     "name": "planinstvo-4-0",
+     "title": "Planinstvo 4.0",
+     "org": "PLANINSKA ZVEZA SLOVENIJE",
+     "license": "",
+     "modified": "2024-04-04T14:39:48.788781",
+     "resources": [
+      {
+       "name": "All resource data",
+       "format": "ZIP",
+       "url": "https://podatki.gov.si/dataset/5e2bf69f-deb9-46cc-a9a3-0bd3222484c9/resource/a523db90-7608-4fb6-b828-f2d2067f73d9/download/tmpplaninstvo40kbqwmo.zip"
+      },
+      {
+       "name": "https://podatki.gov.si/dataset/5e2bf69f-deb9-46cc-a9a3-0bd3222484c9/resource/e40b6ca9-2d1a-41c6-8ed8-ef5b7afe1511/download/planinci20240403.zip",
+       "format": "ZIP",
+       "url": "https://podatki.gov.si/dataset/5e2bf69f-deb9-46cc-a9a3-0bd3222484c9/resource/e40b6ca9-2d1a-41c6-8ed8-ef5b7afe1511/download/planinci20240403.zip"
+      },
+      {
+       "name": "Podatki Planinstvo 2022.zip",
+       "format": "ZIP",
+       "url": "https://podatki.gov.si/dataset/5e2bf69f-deb9-46cc-a9a3-0bd3222484c9/resource/e9293637-b148-4452-800b-41c6cb568ed9/download/podatkiplaninstvo2022.zip"
+      },
+      {
+       "name": "Podatki Planinstvo 2023.zip",
+       "format": "ZIP",
+       "url": "https://podatki.gov.si/dataset/5e2bf69f-deb9-46cc-a9a3-0bd3222484c9/resource/5979617b-41a6-4f73-b85f-9a7d0bbd90a9/download/podatkiplaninstvo2023.zip"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "opsi-search",
+   "q": "štetje prometa",
+   "status": 200,
+   "total": 4,
+   "packages": [
+    {
+     "name": "pldp-stevna-mesta-kolesarji",
+     "title": "Štetje kolesarjev na državnem kolesarskem omrežju od leta 2013 dalje",
+     "org": "MINISTRSTVO ZA INFRASTRUKTURO IN ENERGETIKO, DIREKCIJA REPUBLIKE SLOVENIJE ZA INFRASTRUKTURO",
+     "license": "",
+     "modified": "2026-03-11T07:42:44.566675",
+     "resources": [
+      {
+       "name": "Direkcija za infrastrukturo",
+       "format": "HTML",
+       "url": "https://www.gov.si/drzavni-organi/organi-v-sestavi/direkcija-za-infrastrukturo/"
+      },
+      {
+       "name": "Direkcija RS za infrastrukturo - Sektor za evidence o cestah, informatiko in arhiv",
+       "format": "HTML",
+       "url": "https://www.gov.si/drzavni-organi/organi-v-sestavi/direkcija-za-infrastrukturo/o-direkciji/sektor-za-evidence-o-cestah-informatiko-in-arhiv/"
+      },
+      {
+       "name": "Aplikacija za spremljanje podatkov iz kolesarskih števcev v realnem času",
+       "format": "HTML",
+       "url": "https://portal.drsc.si/StKolesarji/"
+      },
+      {
+       "name": "Kolesarji_letno_2013_2025",
+       "format": "xlsx",
+       "url": "https://podatki.gov.si/dataset/f4b49579-aa25-4183-8b3b-b2da1c95a46e/resource/e3e5fe78-c63d-4b71-a6fc-5f2642920b62/download/kolesarjiletno20132025.xlsx"
+      },
+      {
+       "name": "Kolesarji_letno_2013_2025",
+       "format": "csv",
+       "url": "https://podatki.gov.si/dataset/f4b49579-aa25-4183-8b3b-b2da1c95a46e/resource/aa301ac8-b54b-4b7c-b094-6824e0235e2e/download/kolesarjiletno20132025.csv"
+      }
+     ]
+    },
+    {
+     "name": "pldp-karte-prometnih-obremenitev",
+     "title": "Prometne obremenitve od leta 1997 dalje",
+     "org": "MINISTRSTVO ZA INFRASTRUKTURO IN ENERGETIKO, DIREKCIJA REPUBLIKE SLOVENIJE ZA INFRASTRUKTURO",
+     "license": "",
+     "modified": "2026-12-01T08:34:12.983954",
+     "resources": [
+      {
+       "name": "Direkcija za infrastrukturo",
+       "format": "html",
+       "url": "https://www.gov.si/drzavni-organi/organi-v-sestavi/direkcija-za-infrastrukturo/"
+      },
+      {
+       "name": "Direkcija RS za infrastrukturo - Sektor za evidence o cestah, informatiko in arhiv",
+       "format": "html",
+       "url": "https://www.gov.si/drzavni-organi/organi-v-sestavi/direkcija-za-infrastrukturo/o-direkciji/sektor-za-evidence-o-cestah-informatiko-in-arhiv/"
+      },
+      {
+       "name": "Naročilo e-publikacije Štetje prometa ali tiskane publikacije Promet",
+       "format": "html",
+       "url": "https://www.gov.si/zbirke/storitve/stetje-prometa/"
+      },
+      {
+       "name": "PLDP_1997",
+       "format": "xls",
+       "url": "https://podatki.gov.si/dataset/86c39f5b-4a57-4976-a6ac-987df32c84b1/resource/a24b4da8-c250-4d0f-bea7-aa108f8bbfd0/download/pldp1997.xls"
+      },
+      {
+       "name": "PLDP_1998",
+       "format": "xls",
+       "url": "https://podatki.gov.si/dataset/86c39f5b-4a57-4976-a6ac-987df32c84b1/resource/436e08ec-b668-4d74-b600-5e1e7bec2e4d/download/pldp1998.xls"
+      },
+      {
+       "name": "PLDP_1999",
+       "format": "xls",
+       "url": "https://podatki.gov.si/dataset/86c39f5b-4a57-4976-a6ac-987df32c84b1/resource/4b0f7ba7-ac12-488f-85e1-0d6d7bd3814b/download/pldp1999.xls"
+      },
+      {
+       "name": "PLDP_2000",
+       "format": "xls",
+       "url": "https://podatki.gov.si/dataset/86c39f5b-4a57-4976-a6ac-987df32c84b1/resource/d837363b-dc01-4a53-b458-4a0c58cc2b73/download/pldp2000.xls"
+      },
+      {
+       "name": "PLDP_2001",
+       "format": "xls",
+       "url": "https://podatki.gov.si/dataset/86c39f5b-4a57-4976-a6ac-987df32c84b1/resource/33c7bac7-e5f6-4fb9-972d-55e360f023ea/download/pldp2001.xls"
+      }
+     ]
+    },
+    {
+     "name": "dnevni-promet-kolesarjev-na-stevnih-mestih",
+     "title": "Dnevni promet kolesarjev na števnih mestih",
+     "org": "MINISTRSTVO ZA INFRASTRUKTURO IN ENERGETIKO, DIREKCIJA REPUBLIKE SLOVENIJE ZA INFRASTRUKTURO",
+     "license": "",
+     "modified": "2026-03-12T08:59:21.588056",
+     "resources": [
+      {
+       "name": "Direkcija za infrastrukturo",
+       "format": "HTML",
+       "url": "https://www.gov.si/drzavni-organi/organi-v-sestavi/direkcija-za-infrastrukturo/"
+      },
+      {
+       "name": "Direkcija RS za infrastrukturo - Sektor za evidence o cestah, informatiko in arhiv",
+       "format": "HTML",
+       "url": "https://www.gov.si/drzavni-organi/organi-v-sestavi/direkcija-za-infrastrukturo/o-direkciji/sektor-za-evidence-o-cestah-informatiko-in-arhiv/"
+      },
+      {
+       "name": "Aplikacija za spremljanje podatkov iz kolesarskih števcev v realnem času",
+       "format": "HTML",
+       "url": "https://portal.drsc.si/StKolesarji/"
+      },
+      {
+       "name": "kolesarjidnevneobremenitve2025",
+       "format": "PDF",
+       "url": "https://podatki.gov.si/dataset/74b72bad-6ca2-4722-b058-bc1054d6f628/resource/00c5e93c-98b4-4522-9e6a-3213b5631224/download/kolesarjidnevneobremenitve2025.pdf"
+      },
+      {
+       "name": "kolesarjidnevnipromet2025",
+       "format": "xlsx",
+       "url": "https://podatki.gov.si/dataset/74b72bad-6ca2-4722-b058-bc1054d6f628/resource/38fe32f0-2593-484c-9905-5cda5cb5bb6c/download/kolesarjidnevnipromet2025.xlsx"
+      },
+      {
+       "name": "kolesarjidnevnipromet2025",
+       "format": "csv",
+       "url": "https://podatki.gov.si/dataset/74b72bad-6ca2-4722-b058-bc1054d6f628/resource/70c761e1-85be-4c7f-90d2-f50af599a267/download/kolesarjidnevnipromet2025.csv"
+      }
+     ]
+    },
+    {
+     "name": "pldp-stevna-mesta",
+     "title": "Števna mesta na državnih cestah",
+     "org": "MINISTRSTVO ZA INFRASTRUKTURO IN ENERGETIKO, DIREKCIJA REPUBLIKE SLOVENIJE ZA INFRASTRUKTURO",
+     "license": "",
+     "modified": "2026-10-13T10:54:15.318465",
+     "resources": [
+      {
+       "name": "Direkcija za infrastrukturo",
+       "format": "html",
+       "url": "https://www.gov.si/drzavni-organi/organi-v-sestavi/direkcija-za-infrastrukturo/"
+      },
+      {
+       "name": "Direkcija RS za infrastrukturo - Sektor za evidence o cestah, informatiko in arhiv",
+       "format": "html",
+       "url": "https://www.gov.si/drzavni-organi/organi-v-sestavi/direkcija-za-infrastrukturo/o-direkciji/sektor-za-evidence-o-cestah-informatiko-in-arhiv/"
+      },
+      {
+       "name": "STM_2005",
+       "format": "pdf",
+       "url": "https://podatki.gov.si/dataset/7dba7372-d4a8-425a-99d5-c76559501039/resource/ab60ba1a-fec9-4b2c-a900-609f679670c9/download/stm2005.pdf"
+      },
+      {
+       "name": "Karta_STM_2005",
+       "format": "pdf",
+       "url": "https://podatki.gov.si/dataset/7dba7372-d4a8-425a-99d5-c76559501039/resource/bff474c3-5721-4963-b8c7-58b94689dd17/download/kartastm2005.pdf"
+      },
+      {
+       "name": "Karta_STM_2006",
+       "format": "pdf",
+       "url": "https://podatki.gov.si/dataset/7dba7372-d4a8-425a-99d5-c76559501039/resource/7ddebe7d-85d5-4142-8207-13817034f1f7/download/kartastm2006.pdf"
+      },
+      {
+       "name": "STM_2006",
+       "format": "pdf",
+       "url": "https://podatki.gov.si/dataset/7dba7372-d4a8-425a-99d5-c76559501039/resource/6b1aa546-cde6-48c5-a60f-e7bdd791a3c7/download/stm2006.pdf"
+      },
+      {
+       "name": "STM_2007",
+       "format": "pdf",
+       "url": "https://podatki.gov.si/dataset/7dba7372-d4a8-425a-99d5-c76559501039/resource/94b27011-c285-4312-bccf-f715034d4f72/download/stm2007.pdf"
+      },
+      {
+       "name": "STM_2008",
+       "format": "pdf",
+       "url": "https://podatki.gov.si/dataset/7dba7372-d4a8-425a-99d5-c76559501039/resource/ebb9b67c-f4c4-4132-8353-4de47b8ab58c/download/stm2008.pdf"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "opsi-search",
+   "q": "Ljubljana parkirišča",
+   "status": 200,
+   "total": 3,
+   "packages": [
+    {
+     "name": "parkirisca-v-mestni-obcini-ljubljana",
+     "title": "Parkirišča v Mestni občini Ljubljana",
+     "org": "MESTNA OBČINA LJUBLJANA",
+     "license": "",
+     "modified": "2021-05-10T11:11:06.843209",
+     "resources": [
+      {
+       "name": "MOL_Parkirisca.zip",
+       "format": "zip",
+       "url": "https://podatki.gov.si/dataset/80fad156-61cb-4c86-838c-96ec5204b595/resource/ddd8c3a6-8e83-43d9-a5f0-cfedeae7a00e/download/molparkirisca.zip"
+      }
+     ]
+    },
+    {
+     "name": "adp-ljt11",
+     "title": "Javnomnenjska raziskava o možnostih izboljšanja prometne ureditve v Ljubljani, 2011",
+     "org": "UNIVERZA V LJUBLJANI, FAKULTETA ZA DRUŽBENE VEDE",
+     "license": "",
+     "modified": "2025-02-17T00:15:21.079901",
+     "resources": [
+      {
+       "format": "sav",
+       "url": "http://www.adp.fdv.uni-lj.si/podatki/civitas/ljt11_p1_sl_v1_r2.sav"
+      },
+      {
+       "format": "pdf",
+       "url": "http://www.adp.fdv.uni-lj.si/podatki/civitas/ljt11_vp1_sl_v1_r2.pdf"
+      },
+      {
+       "format": "pdf",
+       "url": "http://www.adp.fdv.uni-lj.si/podatki/civitas/ljt11_rm1_sl_v1_r2.pdf"
+      },
+      {
+       "name": "",
+       "format": "HTML",
+       "url": "https://www.adp.fdv.uni-lj.si/uporabi/kako"
+      },
+      {
+       "name": "",
+       "format": "HTML",
+       "url": "https://www.adp.fdv.uni-lj.si/opisi/ljt11"
+      }
+     ]
+    },
+    {
+     "name": "adp-ljpu12",
+     "title": "Spreminjanje ureditve javnega prometa v Ljubljani in Ljubljanski regiji, 2012",
+     "org": "UNIVERZA V LJUBLJANI, FAKULTETA ZA DRUŽBENE VEDE",
+     "license": "",
+     "modified": "2025-02-17T00:15:25.721213",
+     "resources": [
+      {
+       "format": "sav",
+       "url": "http://www.adp.fdv.uni-lj.si/podatki/civitas/ljpu12_p1_sl_v1_r2.sav"
+      },
+      {
+       "format": "pdf",
+       "url": "http://www.adp.fdv.uni-lj.si/podatki/civitas/ljpu12_rm1_sl_v1_r2.pdf"
+      },
+      {
+       "name": "",
+       "format": "HTML",
+       "url": "https://www.adp.fdv.uni-lj.si/uporabi/kako"
+      },
+      {
+       "name": "",
+       "format": "HTML",
+       "url": "https://www.adp.fdv.uni-lj.si/opisi/ljpu12"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "opsi-search",
+   "q": "Bled",
+   "status": 200,
+   "total": 13,
+   "packages": [
+    {
+     "name": "obcinske-ceste-v-obcini-bled",
+     "title": "Občinske ceste v občini Bled",
+     "org": "OBČINA BLED",
+     "license": "",
+     "modified": "2021-05-03T12:20:01.814263",
+     "resources": [
+      {
+       "format": "HTML",
+       "url": "https://egp.gu.gov.si/egp/"
+      }
+     ]
+    },
+    {
+     "name": "lokacije-aed-v-obcini-bled",
+     "title": "Lokacije AED v občini Bled",
+     "org": "OBČINA BLED",
+     "license": "",
+     "modified": "2021-04-29T09:44:26.896675",
+     "resources": [
+      {
+       "name": "008-OB001-Bled-Lokacije_AED.csv",
+       "format": "csv",
+       "url": "https://podatki.gov.si/dataset/b4993312-55ea-4f9f-8f9d-9fd247db0301/resource/13de5413-0402-476c-a7ed-f5543504eb5d/download/008ob001bledlokacijeaed.csv"
+      }
+     ]
+    },
+    {
+     "name": "ekoloski-otoki-v-obcini-bled",
+     "title": "Ekološki otoki v občini Bled",
+     "org": "OBČINA BLED",
+     "license": "",
+     "modified": "2021-04-29T10:21:48.761755",
+     "resources": [
+      {
+       "name": "012-ON001-Bled-Seznam_ekoloτkih_otokov.csv",
+       "format": "csv",
+       "url": "https://podatki.gov.si/dataset/b818374d-9c90-4691-9555-af85898cbe32/resource/0a609700-b799-4539-b696-1eae5ae2f769/download/012on001bledseznamekolokihotokov.csv"
+      }
+     ]
+    },
+    {
+     "name": "lokalna-uprava-avtobusna-postajalisca-v-obcini-bled",
+     "title": "Avtobusna postajališča v občini Bled",
+     "org": "OBČINA BLED",
+     "license": "",
+     "modified": "2021-04-29T09:40:49.664861",
+     "resources": [
+      {
+       "name": "007-OB001-Bled-Avtobusna_postajalisca.csv",
+       "format": "csv",
+       "url": "https://podatki.gov.si/dataset/838cc0c0-768f-4852-a54d-b445518f0f7f/resource/528a3066-bb40-44a2-accb-9ba359675ef3/download/007ob001bledavtobusnapostajalisca.csv"
+      }
+     ]
+    },
+    {
+     "name": "gasilska-drustva-v-obcini-bled",
+     "title": "Gasilska društva v občini Bled",
+     "org": "OBČINA BLED",
+     "license": "",
+     "modified": "2021-04-29T10:14:21.898696",
+     "resources": [
+      {
+       "name": "010-OB001-Bled-Lokacije_in_kategorije_gasilskih_domov.csv",
+       "format": "csv",
+       "url": "https://podatki.gov.si/dataset/f139141f-b3fb-476b-ad26-06f8f8f4de46/resource/eb15740d-a95a-4c9c-a214-819bff9c457a/download/010ob001bledlokacijeinkategorijegasilskihdomov.csv"
+      }
+     ]
+    },
+    {
+     "name": "kulturna-dediscina-v-obcini-bled",
+     "title": "Kulturna dediščina v občini Bled",
+     "org": "OBČINA BLED",
+     "license": "",
+     "modified": "2021-09-27T07:12:07.886204",
+     "resources": [
+      {
+       "format": "HTML",
+       "url": "https://gisportal.gov.si/portal/apps/webappviewer/index.html?id=403a54629867466e940983d70a16ad9e"
+      }
+     ]
+    },
+    {
+     "name": "vzgojno-izobrazevalne-ustanove-v-obcini-bled",
+     "title": "Vzgojno izobraževalne ustanove v občini Bled",
+     "org": "OBČINA BLED",
+     "license": "",
+     "modified": "2021-04-29T09:36:00.467890",
+     "resources": [
+      {
+       "name": "007-OB001-Bled-Mreºa_vzgojno_izobraºevalnih_ustanov.csv",
+       "format": "csv",
+       "url": "https://podatki.gov.si/dataset/f0f3dfd7-4f17-4948-aae8-1c79dcabb211/resource/67205809-793a-40ba-b2a0-b4daee8bfc78/download/007ob001bledmreavzgojnoizobraevalnihustanov.csv"
+      }
+     ]
+    },
+    {
+     "name": "seznam-in-lokacije-obcinskih-stavb-obcine-bled",
+     "title": "Seznam in lokacije občinskih stavb občine Bled",
+     "org": "OBČINA BLED",
+     "license": "",
+     "modified": "2021-04-29T11:05:01.054688",
+     "resources": [
+      {
+       "name": "011-OB001-Bled-Obƒinske_stavbe.csv",
+       "format": "csv",
+       "url": "https://podatki.gov.si/dataset/adc63f5e-f3ec-4a8c-8385-779bceb38ed4/resource/58891ed9-01c3-42e2-a2ec-97d6029d8dab/download/011ob001bledobinskestavbe.csv"
+      }
+     ]
+    },
+    {
+     "name": "zdravstvene-ustanove-in-domovi-v-obcini-bled",
+     "title": "Zdravstvene ustanove in domovi v občini Bled",
+     "org": "OBČINA BLED",
+     "license": "",
+     "modified": "2021-04-29T09:29:49.779210",
+     "resources": [
+      {
+       "name": "006-OB001-Bled-Zdravstveni_domovi_in_ambulante.csv",
+       "format": "csv",
+       "url": "https://podatki.gov.si/dataset/81da9cc7-2687-4789-9e8c-f3fc73bed708/resource/616fbe17-1fe2-40ca-a445-b69553ff8303/download/006ob001bledzdravstvenidomoviinambulante.csv"
+      }
+     ]
+    },
+    {
+     "name": "razvid-sportnih-objektov-v-obcini-bled",
+     "title": "Razvid športnih objektov v občini Bled",
+     "org": "OBČINA BLED",
+     "license": "",
+     "modified": "2021-04-29T09:24:31.444848",
+     "resources": [
+      {
+       "name": "004-OB001-τportni objekti.csv",
+       "format": "csv",
+       "url": "https://podatki.gov.si/dataset/38704594-8002-46af-9f28-4230d68d8f5a/resource/3a46777a-46c3-42a8-8080-e340c8c75acf/download/004ob001portniobjekti.csv"
+      }
+     ]
+    },
+    {
+     "name": "adp-hebled04",
+     "title": "Stališča prebivalcev občine Bled o obnovi HE Moste",
+     "org": "UNIVERZA V LJUBLJANI, FAKULTETA ZA DRUŽBENE VEDE",
+     "license": null,
+     "modified": "2025-02-17T00:33:14.273530",
+     "resources": [
+      {
+       "format": "por",
+       "url": "http://www.adp.fdv.uni-lj.si/podatki/hebled04/hebled04.por"
+      },
+      {
+       "format": "pdf",
+       "url": "http://www.adp.fdv.uni-lj.si/podatki/hebled04/hebled04-vp.pdf"
+      },
+      {
+       "format": "pdf",
+       "url": "http://www.adp.fdv.uni-lj.si/podatki/hebled04/hebled04-o.pdf"
+      },
+      {
+       "name": "",
+       "format": "HTML",
+       "url": "https://www.adp.fdv.uni-lj.si/uporabi/kako"
+      },
+      {
+       "name": "",
+       "format": "HTML",
+       "url": "https://www.adp.fdv.uni-lj.si/opisi/hebled04"
+      }
+     ]
+    },
+    {
+     "name": "adp-szs99",
+     "title": "Spoznavni zemljevid Slovenije",
+     "org": "UNIVERZA V LJUBLJANI, FAKULTETA ZA DRUŽBENE VEDE",
+     "license": null,
+     "modified": "2025-02-17T00:37:21.431118",
+     "resources": [
+      {
+       "format": "por",
+       "url": "http://www.adp.fdv.uni-lj.si/podatki\\szs\\szs99.por"
+      },
+      {
+       "format": "doc",
+       "url": "http://www.adp.fdv.uni-lj.si/podatki\\szs\\povzetek.doc"
+      },
+      {
+       "name": "",
+       "format": "HTML",
+       "url": "https://www.adp.fdv.uni-lj.si/uporabi/kako"
+      },
+      {
+       "name": "",
+       "format": "HTML",
+       "url": "https://www.adp.fdv.uni-lj.si/opisi/szs99"
+      }
+     ]
+    },
+    {
+     "name": "spremljanje-covid-19-v-bolnisnicah-episari",
+     "title": "Spremljanje covid-19 v bolnišnicah - EPISARI",
+     "org": "NACIONALNI INŠTITUT ZA JAVNO ZDRAVJE",
+     "license": "",
+     "modified": "2025-01-29T07:03:06.744922",
+     "resources": [
+      {
+       "name": "https://podatki.gov.si/dataset/7d73b91a-b551-4783-bb2c-8e4c8953a974/resource/7716561d-3c4e-4522-be4c-493cce35510a/download/episaricsv.csv",
+       "format": "csv",
+       "url": "https://podatki.gov.si/dataset/7d73b91a-b551-4783-bb2c-8e4c8953a974/resource/7716561d-3c4e-4522-be4c-493cce35510a/download/episaricsv.csv"
+      },
+      {
+       "name": "https://podatki.gov.si/dataset/7d73b91a-b551-4783-bb2c-8e4c8953a974/resource/cd5ee72f-063f-49f0-959c-18d2d7fe23db/download/metodolokanavodilaverzija4final.docx",
+       "format": "pdf",
+       "url": "https://podatki.gov.si/dataset/7d73b91a-b551-4783-bb2c-8e4c8953a974/resource/cd5ee72f-063f-49f0-959c-18d2d7fe23db/download/metodolokanavodilaverzija5final.pdf"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "opsi-search",
+   "q": "Bohinj",
+   "status": 200,
+   "total": 12,
+   "packages": [
+    {
+     "name": "ekoloski-otoki-v-obcini-bohinj",
+     "title": "Ekološki otoki v občini Bohinj",
+     "org": "OBČINA BOHINJ",
+     "license": "",
+     "modified": "2021-04-29T11:55:30.818007",
+     "resources": [
+      {
+       "name": "012-OB02-Bohinj-seznam ekoloτkih otokov.csv",
+       "format": "csv",
+       "url": "https://podatki.gov.si/dataset/97c5a1cd-ff0e-491b-be71-5510a4ae249e/resource/3c7d2a23-0d93-49e9-abd2-09f240228241/download/012ob02bohinjseznamekolokihotokov.csv"
+      }
+     ]
+    },
+    {
+     "name": "lokacije-aed-v-obcini-bohinj",
+     "title": "Lokacije AED v občini Bohinj",
+     "org": "OBČINA BOHINJ",
+     "license": "",
+     "modified": "2021-04-29T11:40:35.028695",
+     "resources": [
+      {
+       "name": "008-OB02-Bohinj-Lokacije_AED.csv",
+       "format": "csv",
+       "url": "https://podatki.gov.si/dataset/9a93bc54-3514-4b9f-983c-31897edd828a/resource/36195dc2-230a-4a8b-9797-9855ea1be1ea/download/008ob02bohinjlokacijeaed.csv"
+      }
+     ]
+    },
+    {
+     "name": "avtobusna-postajalisca-v-obcini-bohinj",
+     "title": "Avtobusna postajališča v občini Bohinj",
+     "org": "OBČINA BOHINJ",
+     "license": "",
+     "modified": "2021-04-29T11:13:57.729421",
+     "resources": [
+      {
+       "name": "002-OB02-Bohinj-Avtobusne_postaje.csv",
+       "format": "csv",
+       "url": "https://podatki.gov.si/dataset/670dabc7-bd03-45e6-81d4-044b1c356027/resource/c5299213-4841-4bfc-ac71-6c8c98a7f8c5/download/002ob02bohinjavtobusnepostaje.csv"
+      }
+     ]
+    },
+    {
+     "name": "gasilska-drustva-v-obcini-bohinj",
+     "title": "Gasilska društva v občini Bohinj",
+     "org": "OBČINA BOHINJ",
+     "license": "",
+     "modified": "2021-05-03T09:59:10.131976",
+     "resources": [
+      {
+       "name": "010-OB02-Bohinj-Lokacije_in_kategorije_gasilskih_domov.csv",
+       "format": "csv",
+       "url": "https://podatki.gov.si/dataset/85a613e6-c556-4a98-8278-c51b0567241a/resource/2137781b-d382-401c-aa55-194838c3aac0/download/010ob02bohinjlokacijeinkategorijegasilskihdomov.csv"
+      }
+     ]
+    },
+    {
+     "name": "kulturna-dediscina-v-obcini-bohinj",
+     "title": "Kulturna dediščina v občini Bohinj",
+     "org": "OBČINA BOHINJ",
+     "license": null,
+     "modified": "2021-04-29T11:16:59.868469",
+     "resources": [
+      {
+       "format": "HTML",
+       "url": "https://gisportal.gov.si/portal/apps/webappviewer/index.html?id=403a54629867466e940983d70a16ad9e"
+      }
+     ]
+    },
+    {
+     "name": "obcinske-ceste-v-obcini-bohinj",
+     "title": "Občinske ceste v občini Bohinj",
+     "org": "OBČINA BOHINJ",
+     "license": "",
+     "modified": "2021-04-29T11:22:51.126610",
+     "resources": [
+      {
+       "format": "HTML",
+       "url": "https://egp.gu.gov.si/egp/"
+      }
+     ]
+    },
+    {
+     "name": "seznam-in-lokacije-obcinskih-stavb-obcine-bohinj",
+     "title": "Seznam in lokacije občinskih stavb občine Bohinj",
+     "org": "OBČINA BOHINJ",
+     "license": "",
+     "modified": "2021-04-29T11:49:20.661168",
+     "resources": [
+      {
+       "name": "011-OB02-Bohinj-Obƒinske_stavbe.csv",
+       "format": "csv",
+       "url": "https://podatki.gov.si/dataset/f46d915d-1e93-4a76-893e-23bccb5b5e66/resource/868debb1-12fe-4b0f-948a-8af10a7e4315/download/011ob02bohinjobinskestavbe.csv"
+      }
+     ]
+    },
+    {
+     "name": "vzgojno-izobrazevalne-ustanove-v-obcini-bohinj",
+     "title": "Vzgojno izobraževalne ustanove v občini Bohinj",
+     "org": "OBČINA BOHINJ",
+     "license": null,
+     "modified": "2021-04-29T11:36:52.592475",
+     "resources": [
+      {
+       "name": "007-OB02-Bohinj-Mreºa_vzgojno_izobraºevalnih_ustanov.csv",
+       "format": "csv",
+       "url": "https://podatki.gov.si/dataset/8a1c6501-f4dd-48a8-9dc8-64778b007055/resource/856f9b3e-db72-4c07-8a93-be8693fc988b/download/007ob02bohinjmreavzgojnoizobraevalnihustanov.csv"
+      }
+     ]
+    },
+    {
+     "name": "razvid-sportnih-objektov-v-obcini-bohinj",
+     "title": "Razvid športnih objektov v občini Bohinj",
+     "org": "OBČINA BOHINJ",
+     "license": "",
+     "modified": "2021-04-29T11:27:55.162841",
+     "resources": [
+      {
+       "name": "004-OB02-Bohinj-Razvid_τportnih_objektov.csv",
+       "format": "csv",
+       "url": "https://podatki.gov.si/dataset/870e7bf5-2aab-4e38-b0b5-62f649558a86/resource/96dec28a-51c7-4cf0-8d1a-1ed3dbdd739d/download/004ob02bohinjrazvidportnihobjektov.csv"
+      }
+     ]
+    },
+    {
+     "name": "zdravstvene-ustanove-in-domovi-v-obcini-bohinj",
+     "title": "Zdravstvene ustanove in domovi v občini Bohinj",
+     "org": "OBČINA BOHINJ",
+     "license": "",
+     "modified": "2021-04-29T11:32:35.657003",
+     "resources": [
+      {
+       "name": "006-OB02-Bohinj-Zdravstveni_domovi_in_ambulante.csv",
+       "format": "csv",
+       "url": "https://podatki.gov.si/dataset/9f6276cf-8d3d-4350-beb2-db75e2a4d680/resource/3a6dc8a2-e36d-4b03-9a5b-bce59d379c54/download/006ob02bohinjzdravstvenidomoviinambulante.csv"
+      }
+     ]
+    },
+    {
+     "name": "dobre-prakse-znizevanja-izpustov-toplogrednih-plinov",
+     "title": "Dobre prakse zniževanja izpustov toplogrednih plinov (ŠTUDIJA)",
+     "org": "MINISTRSTVO ZA OKOLJE IN PROSTOR",
+     "license": "",
+     "modified": "2025-10-24T11:39:40.094273",
+     "resources": [
+      {
+       "name": "MOPE",
+       "format": "HTML",
+       "url": "https://www.gov.si/drzavni-organi/ministrstva/ministrstvo-za-okolje-podnebje-in-energijo/"
+      },
+      {
+       "name": "Life IP Care4Climate",
+       "format": "HTML",
+       "url": "https://www.care4climate.si/sl"
+      },
+      {
+       "name": "Umanotera",
+       "format": "HTML",
+       "url": "https://www.umanotera.org/"
+      },
+      {
+       "name": "Dobre-prakse-znizevanja-izpustov-toplogrednih-plinov",
+       "format": "pdf",
+       "url": "https://podatki.gov.si/dataset/7fdc6aec-5138-4135-b419-2d8c1deff114/resource/2a7a442f-4593-4a0c-8c52-686af5d58481/download/dobreprakseznizevanjaizpustovtoplogrednihplinov.pdf"
+      }
+     ]
+    },
+    {
+     "name": "adp-szs99",
+     "title": "Spoznavni zemljevid Slovenije",
+     "org": "UNIVERZA V LJUBLJANI, FAKULTETA ZA DRUŽBENE VEDE",
+     "license": null,
+     "modified": "2025-02-17T00:37:21.431118",
+     "resources": [
+      {
+       "format": "por",
+       "url": "http://www.adp.fdv.uni-lj.si/podatki\\szs\\szs99.por"
+      },
+      {
+       "format": "doc",
+       "url": "http://www.adp.fdv.uni-lj.si/podatki\\szs\\povzetek.doc"
+      },
+      {
+       "name": "",
+       "format": "HTML",
+       "url": "https://www.adp.fdv.uni-lj.si/uporabi/kako"
+      },
+      {
+       "name": "",
+       "format": "HTML",
+       "url": "https://www.adp.fdv.uni-lj.si/opisi/szs99"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "eurostat-nim",
+   "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/tour_occ_nim?geo=SI&unit=NR&c_resid=TOTAL&nace_r2=I551-I553&sinceTimePeriod=2024-01",
+   "finalUrl": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/tour_occ_nim?geo=SI&unit=NR&c_resid=TOTAL&nace_r2=I551-I553&sinceTimePeriod=2024-01",
+   "status": 200,
+   "contentType": "application/json",
+   "bytes": 4342,
+   "ms": 912,
+   "snippet": "{\"version\":\"2.0\",\"class\":\"dataset\",\"label\":\"Nights spent at tourist accommodation establishments - monthly data\",\"source\":\"ESTAT\",\"updated\":\"2026-11-30T23:00:00+0100\",\"value\":{\"0\":748586,\"1\":828078,\"2\":840675,\"3\":936389,\"4\":1392699,\"5\":1646716,\"6\":2874130,\"7\":3261909,\"8\":1599540,\"9\":1121025,\"10\":756027,\"11\":829629,\"12\":784722,\"13\":794567,\"14\":768043,\"15\":1139719,\"16\":1434197,\"17\":1968176,\"18\":2985947,\"19\":3339236,\"20\":1773188,\"21\":1229738,\"22\":732857,\"23\":877408,\"24\":870130,\"25\":828922,\"26\":831932,\"27\":1161683,\"28\":1588495,\"29\":1998423,\"30\":3252724,\"31\":3534263,\"32\":1992903},\"id\":[\"freq\",\"c_resid\",\"unit\",\"nace_r2\",\"geo\",\"time\"],\"size\":[1,1,1,1,1,33],\"dimension\":{\"freq\":{\"label\":\"Time frequency\",\"category\":{\"index\":{\"M\":0},\"label\":{\"M\":\"Monthly\"}}},\"c_resid\":{\"label\":\"Country of residence\",\"category\":{\"index\":{\"TOTAL\":0},\"label\":{\"TOTAL\":\"Total\"}}},\"unit\":{\"label\":\"Unit of measure\",\"category\":{\"index\":{\"NR\":0},\"label\":{\"NR\":\"Number\"}}},\"nace_r2\":{\"label\":\"Statistical classification of economic activities in the European Community (NACE Rev. 2)\",\"category\":{\"index\":{\"I551-I553\":0},\"label\":{\"I551-I553\":\"Hotels; holiday and other short-stay accommodation; camping grounds, recreational vehicle parks and trailer parks\"}}},\"geo\":{\"label\":\"Geopolitical entity (reporting)\",\"category\":{\"index\":{\"SI\":0},\"label\":{\"SI\":\"Slovenia\"}}},\"time\":{\"label\":\"Time\",\"category\":{\"index\":{\"2024-01\":0,\"2024-02\":1,\"2024-03\":2,\"2024-04\":3,\"2024-05\":4,\"2024-06\":5,\"2024-07\":6,\"2024-08\":7,\"2024-09\":8,\"2024-"
+  },
+  {
+   "id": "eurostat-arm",
+   "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/tour_occ_arm?geo=SI&unit=NR&c_resid=TOTAL&nace_r2=I551-I553&sinceTimePeriod=2024-01",
+   "finalUrl": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/tour_occ_arm?geo=SI&unit=NR&c_resid=TOTAL&nace_r2=I551-I553&sinceTimePeriod=2024-01",
+   "status": 200,
+   "contentType": "application/json",
+   "bytes": 4360,
+   "ms": 310,
+   "snippet": "{\"version\":\"2.0\",\"class\":\"dataset\",\"label\":\"Arrivals at tourist accommodation establishments - monthly data\",\"source\":\"ESTAT\",\"updated\":\"2026-11-30T23:00:00+0100\",\"value\":{\"0\":269640,\"1\":301993,\"2\":337070,\"3\":399901,\"4\":595486,\"5\":676980,\"6\":1024665,\"7\":1180836,\"8\":659962,\"9\":471107,\"10\":311325,\"11\":346194,\"12\":294077,\"13\":297794,\"14\":305284,\"15\":489559,\"16\":616731,\"17\":793254,\"18\":1049852,\"19\":1210968,\"20\":736840,\"21\":512868,\"22\":301656,\"23\":376215,\"24\":317236,\"25\":307494,\"26\":334765,\"27\":490722,\"28\":678784,\"29\":808931,\"30\":1161759,\"31\":1283924,\"32\":820844},\"id\":[\"freq\",\"c_resid\",\"unit\",\"nace_r2\",\"geo\",\"time\"],\"size\":[1,1,1,1,1,34],\"dimension\":{\"freq\":{\"label\":\"Time frequency\",\"category\":{\"index\":{\"M\":0},\"label\":{\"M\":\"Monthly\"}}},\"c_resid\":{\"label\":\"Country of residence\",\"category\":{\"index\":{\"TOTAL\":0},\"label\":{\"TOTAL\":\"Total\"}}},\"unit\":{\"label\":\"Unit of measure\",\"category\":{\"index\":{\"NR\":0},\"label\":{\"NR\":\"Number\"}}},\"nace_r2\":{\"label\":\"Statistical classification of economic activities in the European Community (NACE Rev. 2)\",\"category\":{\"index\":{\"I551-I553\":0},\"label\":{\"I551-I553\":\"Hotels; holiday and other short-stay accommodation; camping grounds, recreational vehicle parks and trailer parks\"}}},\"geo\":{\"label\":\"Geopolitical entity (reporting)\",\"category\":{\"index\":{\"SI\":0},\"label\":{\"SI\":\"Slovenia\"}}},\"time\":{\"label\":\"Time\",\"category\":{\"index\":{\"2024-01\":0,\"2024-02\":1,\"2024-03\":2,\"2024-04\":3,\"2024-05\":4,\"2024-06\":5,\"2024-07\":6,\"2024-08\":7,\"2024-09\":8,\"2024-10\":9,\"2024-11\":1"
+  },
+  {
+   "id": "eurostat-nin2",
+   "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/tour_occ_nin2?geo=SI03&geo=SI04&unit=NR&c_resid=TOTAL&nace_r2=I551-I553&sinceTimePeriod=2020",
+   "finalUrl": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/tour_occ_nin2?geo=SI03&geo=SI04&unit=NR&c_resid=TOTAL&nace_r2=I551-I553&sinceTimePeriod=2020",
+   "status": 200,
+   "contentType": "application/json",
+   "bytes": 3193,
+   "ms": 122,
+   "snippet": "{\"version\":\"2.0\",\"class\":\"dataset\",\"label\":\"Nights spent at tourist accommodation establishments by NUTS 3 region\",\"source\":\"ESTAT\",\"updated\":\"2026-10-20T23:00:00+0200\",\"value\":{\"0\":3440889,\"1\":4025384,\"2\":5119828,\"3\":5120157,\"4\":5303999,\"5\":5503906,\"6\":5747414,\"7\":7206396,\"8\":10438837,\"9\":10982645,\"10\":11531404,\"11\":12323502},\"id\":[\"freq\",\"c_resid\",\"unit\",\"nace_r2\",\"geo\",\"time\"],\"size\":[1,1,1,1,2,6],\"dimension\":{\"freq\":{\"label\":\"Time frequency\",\"category\":{\"index\":{\"A\":0},\"label\":{\"A\":\"Annual\"}}},\"c_resid\":{\"label\":\"Country of residence\",\"category\":{\"index\":{\"TOTAL\":0},\"label\":{\"TOTAL\":\"Total\"}}},\"unit\":{\"label\":\"Unit of measure\",\"category\":{\"index\":{\"NR\":0},\"label\":{\"NR\":\"Number\"}}},\"nace_r2\":{\"label\":\"Statistical classification of economic activities in the European Community (NACE Rev. 2)\",\"category\":{\"index\":{\"I551-I553\":0},\"label\":{\"I551-I553\":\"Hotels; holiday and other short-stay accommodation; camping grounds, recreational vehicle parks and trailer parks\"}}},\"geo\":{\"label\":\"Geopolitical entity (reporting)\",\"category\":{\"index\":{\"SI03\":0,\"SI04\":1},\"label\":{\"SI03\":\"Vzhodna Slovenija\",\"SI04\":\"Zahodna Slovenija\"}}},\"time\":{\"label\":\"Time\",\"category\":{\"index\":{\"2020\":0,\"2021\":1,\"2022\":2,\"2023\":3,\"2024\":4,\"2025\":5},\"label\":{\"2020\":\"2020\",\"2021\":\"2021\",\"2022\":\"2022\",\"2023\":\"2023\",\"2024\":\"2024\",\"2025\":\"2025\"}}}},\"extension\":{\"lang\":\"EN\",\"id\":\"TOUR_OCC_NIN2\",\"agencyId\":\"ESTAT\",\"version\":\"1.0\",\"datastructure\":{\"id\":\"TOUR_OCC_NIN2\",\"agencyId\":\"ESTAT\",\"version\":\"109.0\"},\"annotation"
+  },
+  {
+   "id": "eurostat-nin2m",
+   "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/tour_occ_nin2m?geo=SI04&unit=NR&c_resid=TOTAL&nace_r2=I551-I553&sinceTimePeriod=2024-01",
+   "finalUrl": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/tour_occ_nin2m?geo=SI04&unit=NR&c_resid=TOTAL&nace_r2=I551-I553&sinceTimePeriod=2024-01",
+   "status": 200,
+   "contentType": "application/json",
+   "bytes": 4181,
+   "ms": 131,
+   "snippet": "{\"version\":\"2.0\",\"class\":\"dataset\",\"label\":\"Nights spent at tourist accommodation establishments by month and NUTS 2 region (from 2020 onwards)\",\"source\":\"ESTAT\",\"updated\":\"2026-10-20T23:00:00+0200\",\"value\":{\"2\":396557,\"3\":419297,\"4\":447519,\"5\":429474,\"6\":498341,\"7\":436981,\"8\":607732,\"9\":774479,\"10\":973362,\"11\":997689,\"12\":1200654,\"13\":1455851,\"14\":2178898,\"15\":2258330,\"16\":2437640,\"17\":2479463,\"18\":1184481,\"19\":1330749,\"20\":709690,\"21\":809596,\"22\":413506,\"23\":402569,\"24\":483024,\"25\":529024,\"0\":11531404,\"1\":12323502},\"id\":[\"freq\",\"c_resid\",\"nace_r2\",\"month\",\"unit\",\"geo\",\"time\"],\"size\":[1,1,1,13,1,1,2],\"dimension\":{\"freq\":{\"label\":\"Time frequency\",\"category\":{\"index\":{\"A\":0},\"label\":{\"A\":\"Annual\"}}},\"c_resid\":{\"label\":\"Country of residence\",\"category\":{\"index\":{\"TOTAL\":0},\"label\":{\"TOTAL\":\"Total\"}}},\"nace_r2\":{\"label\":\"Statistical classification of economic activities in the European Community (NACE Rev. 2)\",\"category\":{\"index\":{\"I551-I553\":0},\"label\":{\"I551-I553\":\"Hotels; holiday and other short-stay accommodation; camping grounds, recreational vehicle parks and trailer parks\"}}},\"month\":{\"label\":\"Month\",\"category\":{\"index\":{\"TOTAL\":0,\"M01\":1,\"M02\":2,\"M03\":3,\"M04\":4,\"M05\":5,\"M06\":6,\"M07\":7,\"M08\":8,\"M09\":9,\"M10\":10,\"M11\":11,\"M12\":12},\"label\":{\"TOTAL\":\"Total\",\"M01\":\"January\",\"M02\":\"February\",\"M03\":\"March\",\"M04\":\"April\",\"M05\":\"May\",\"M06\":\"June\",\"M07\":\"July\",\"M08\":\"August\",\"M09\":\"September\",\"M10\":\"October\",\"M11\":\"November\",\"M12\":\"December\"}}},\"unit\":{\"label\":\"Unit of measure\",\"ca"
+  },
+  {
+   "id": "eurostat-nin3",
+   "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/tour_occ_nin3?geo=SI042&unit=NR&nace_r2=I551-I553",
+   "finalUrl": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/tour_occ_nin3?geo=SI042&unit=NR&nace_r2=I551-I553",
+   "status": 200,
+   "contentType": "application/json",
+   "bytes": 3301,
+   "ms": 126,
+   "snippet": "{\"version\":\"2.0\",\"class\":\"dataset\",\"label\":\"Nights spent at tourist accommodation establishments by NUTS 3 region (from 2020 onwards)\",\"source\":\"ESTAT\",\"updated\":\"2026-10-20T23:00:00+0200\",\"value\":{\"0\":998260,\"1\":959052,\"2\":799492,\"3\":620290,\"4\":569363,\"5\":549314,\"6\":919831,\"7\":1376507,\"8\":2819386,\"9\":3207359,\"10\":3404038,\"11\":3684202,\"12\":1918091,\"13\":2335559,\"14\":3618878,\"15\":3827649,\"16\":3973401,\"17\":4233516},\"id\":[\"freq\",\"c_resid\",\"unit\",\"nace_r2\",\"geo\",\"time\"],\"size\":[1,3,1,1,1,6],\"dimension\":{\"freq\":{\"label\":\"Time frequency\",\"category\":{\"index\":{\"A\":0},\"label\":{\"A\":\"Annual\"}}},\"c_resid\":{\"label\":\"Country of residence\",\"category\":{\"index\":{\"DOM\":0,\"FOR\":1,\"TOTAL\":2},\"label\":{\"DOM\":\"Domestic country\",\"FOR\":\"Foreign country\",\"TOTAL\":\"Total\"}}},\"unit\":{\"label\":\"Unit of measure\",\"category\":{\"index\":{\"NR\":0},\"label\":{\"NR\":\"Number\"}}},\"nace_r2\":{\"label\":\"Statistical classification of economic activities in the European Community (NACE Rev. 2)\",\"category\":{\"index\":{\"I551-I553\":0},\"label\":{\"I551-I553\":\"Hotels; holiday and other short-stay accommodation; camping grounds, recreational vehicle parks and trailer parks\"}}},\"geo\":{\"label\":\"Geopolitical entity (reporting)\",\"category\":{\"index\":{\"SI042\":0},\"label\":{\"SI042\":\"Gorenjska\"}}},\"time\":{\"label\":\"Time\",\"category\":{\"index\":{\"2020\":0,\"2021\":1,\"2022\":2,\"2023\":3,\"2024\":4,\"2025\":5},\"label\":{\"2020\":\"2020\",\"2021\":\"2021\",\"2022\":\"2022\",\"2023\":\"2023\",\"2024\":\"2024\",\"2025\":\"2025\"}}}},\"extension\":{\"lang\":\"EN\",\"id\":\"TOUR_OCC_NIN3\",\"agencyId\":\""
+  },
+  {
+   "id": "openmeteo-forecast",
+   "url": "https://api.open-meteo.com/v1/forecast?latitude=46.3683&longitude=14.1146&current=temperature_2m,weather_code,precipitation,wind_speed_10m&timezone=Europe%2FLjubljana",
+   "finalUrl": "https://api.open-meteo.com/v1/forecast?latitude=46.3683&longitude=14.1146&current=temperature_2m,weather_code,precipitation,wind_speed_10m&timezone=Europe%2FLjubljana",
+   "status": 200,
+   "contentType": "application/json; charset=utf-8",
+   "bytes": 472,
+   "ms": 74,
+   "snippet": "{\"latitude\":46.37047,\"longitude\":14.117573,\"generationtime_ms\":0.09465217590332031,\"utc_offset_seconds\":3600,\"timezone\":\"Europe/Ljubljana\",\"timezone_abbreviation\":\"GMT+1\",\"elevation\":508.0,\"current_units\":{\"time\":\"iso8601\",\"interval\":\"seconds\",\"temperature_2m\":\"°C\",\"weather_code\":\"wmo code\",\"precipitation\":\"mm\",\"wind_speed_10m\":\"km/h\"},\"current\":{\"time\":\"2026-12-13T23:30\",\"interval\":900,\"temperature_2m\":-2.2,\"weather_code\":0,\"precipitation\":0.00,\"wind_speed_10m\":3.8}}"
+  },
+  {
+   "id": "openmeteo-archive",
+   "url": "https://archive-api.open-meteo.com/v1/archive?latitude=46.3683&longitude=14.1146&start_date=2024-01-01&end_date=2024-01-05&daily=temperature_2m_mean,precipitation_sum&timezone=Europe%2FLjubljana",
+   "finalUrl": "https://archive-api.open-meteo.com/v1/archive?latitude=46.3683&longitude=14.1146&start_date=2024-01-01&end_date=2024-01-05&daily=temperature_2m_mean,precipitation_sum&timezone=Europe%2FLjubljana",
+   "status": 200,
+   "contentType": "application/json; charset=utf-8",
+   "bytes": 452,
+   "ms": 408,
+   "snippet": "{\"latitude\":46.362038,\"longitude\":14.1119995,\"generationtime_ms\":0.09655952453613281,\"utc_offset_seconds\":3600,\"timezone\":\"Europe/Ljubljana\",\"timezone_abbreviation\":\"GMT+1\",\"elevation\":508.0,\"daily_units\":{\"time\":\"iso8601\",\"temperature_2m_mean\":\"°C\",\"precipitation_sum\":\"mm\"},\"daily\":{\"time\":[\"2024-01-01\",\"2024-01-02\",\"2024-01-03\",\"2024-01-04\",\"2024-01-05\"],\"temperature_2m_mean\":[4.5,2.8,5.5,5.8,5.5],\"precipitation_sum\":[19.40,0.40,0.90,0.00,3.20]}}"
+  },
+  {
+   "id": "arso-observ-xml",
+   "url": "https://meteo.arso.gov.si/uploads/probase/www/observ/surface/text/sl/observationAms_si_latest.xml",
+   "finalUrl": "https://meteo.arso.gov.si/uploads/probase/www/observ/surface/text/sl/observationAms_si_latest.xml",
+   "status": 200,
+   "contentType": "application/xml",
+   "bytes": 805826,
+   "ms": 1540,
+   "snippet": "<?xml version=\"1.0\" encoding=\"UTF-8\"?><data id=\"MeteoSI_WebMet_observationAms_xml\"><language>sl</language><credit>Agencija Republike Slovenije za okolje</credit><credit_url>https://meteo.arso.gov.si/</credit_url><image_url>https://meteo.arso.gov.si/uploads/meteo/style/img/logo/ARSO_vreme_blue_small.png</image_url><suggested_pickup>5 minutes after valid</suggested_pickup><suggested_pickup_period>10</suggested_pickup_period><webcam_url_base>https://meteo.arso.gov.si/uploads/probase/www/observ/webcam/</webcam_url_base><icon_url_base>https://meteo.arso.gov.si/uploads/meteo/style/img/weather/</icon_url_base><icon_format>png</icon_format><docs_url>https://meteo.arso.gov.si/uploads/meteo/help/sl/xml_service.html</docs_url><disclaimer_url>https://meteo.arso.gov.si/uploads/meteo/help/sl/disclaimer.html</disclaimer_url><copyright_url>https://meteo.arso.gov.si/uploads/meteo/help/sl/copyright.html</copyright_url><privacy_policy_url>https://meteo.arso.gov.si/uploads/meteo/help/sl/notice.html</privacy_policy_url><managing_editor>gp.arso@gov.si (Agencija Republike Slovenije za okolje)</managing_editor><web_master>gp.arso@gov.si (Agencija Republike Slovenije za okolje)</web_master><generator>AutoPro/ProCreator</generator><collection>si</collection><meteosi_url>https://meteo.arso.gov.si/uploads/probase/www/observ/surface/text/sl/observationAms_si_latest.html</meteosi_url><two_day_history_url/><metData><domain_title>BABNO POLJE</domain_title><domain_id/><domain_shortTitle>BABNO POLJE</domain_s"
+  },
+  {
+   "id": "arso-observ-xml-en",
+   "url": "https://meteo.arso.gov.si/uploads/probase/www/observ/surface/text/en/observation_si_latest.xml",
+   "finalUrl": "https://meteo.arso.gov.si/uploads/probase/www/observ/surface/text/en/observation_si_latest.xml",
+   "status": 200,
+   "contentType": "application/xml",
+   "bytes": 65755,
+   "ms": 111,
+   "snippet": "<?xml version=\"1.0\" encoding=\"UTF-8\"?><data id=\"MeteoSI_WebMet_observation_xml\"><language>en</language><credit>Slovenian Environment Agency</credit><credit_url>https://meteo.arso.gov.si/</credit_url><image_url>https://meteo.arso.gov.si/uploads/meteo/style/img/logo/ARSO_vreme_blue_small.png</image_url><suggested_pickup>25 minutes after hour</suggested_pickup><suggested_pickup_period>60</suggested_pickup_period><webcam_url_base>https://meteo.arso.gov.si/uploads/probase/www/observ/webcam/</webcam_url_base><icon_url_base>https://meteo.arso.gov.si/uploads/meteo/style/img/weather/</icon_url_base><icon_format>png</icon_format><docs_url>https://meteo.arso.gov.si/uploads/meteo/help/en/xml_service.html</docs_url><disclaimer_url>https://meteo.arso.gov.si/uploads/meteo/help/en/disclaimer.html</disclaimer_url><copyright_url>https://meteo.arso.gov.si/uploads/meteo/help/en/copyright.html</copyright_url><privacy_policy_url>https://meteo.arso.gov.si/uploads/meteo/help/en/notice.html</privacy_policy_url><managing_editor>gp.arso@gov.si (Slovenian Environment Agency)</managing_editor><web_master>gp.arso@gov.si (Slovenian Environment Agency)</web_master><generator>AutoPro/ProCreator</generator><collection>si</collection><meteosi_url>https://meteo.arso.gov.si/uploads/probase/www/observ/surface/text/en/observation_si_latest.html</meteosi_url><two_day_history_url/><metData><domain_meteosiId>CELJE_</domain_meteosiId><domain_id>64768320</domain_id><domain_parentId>SI_SAVINJSKA_</domain_parentId><domai"
+  },
+  {
+   "id": "overpass",
+   "url": "https://overpass-api.de/api/interpreter",
+   "finalUrl": "https://overpass-api.de/api/interpreter",
+   "status": 502,
+   "contentType": "text/plain",
+   "bytes": 534,
+   "ms": 403,
+   "snippet": "# 502 Gateway Timeout\n\nThis Overpass API server is currently at capacity. All query workers are busy\nand the request queue is full.\n\n## What to do\n\nRetry your request using exponential backoff: wait a short interval, then retry.\nIf the request fails again, double the wait time and retry again.\n\n## For heavy or automated use\n\nThis public endpoint is intended for browser-based and human-operated tools.\nFor automated or high-volume use, run a local Overpass API instance:\n\nhttps://github.com/b1tw153/Overpass-API/blob/main/README.md\n"
+  },
+  {
+   "id": "overpass-kumi",
+   "url": "https://overpass.kumi.systems/api/interpreter?data=%5Bout%3Ajson%5D%5Btimeout%3A25%5D%3Bnwr%5B%22amenity%22%3D%22parking%22%5D(around%3A3000%2C46.3683%2C14.1146)%3Bout%20center%20tags%205%3B",
+   "finalUrl": "https://overpass.kumi.systems/api/interpreter?data=%5Bout%3Ajson%5D%5Btimeout%3A25%5D%3Bnwr%5B%22amenity%22%3D%22parking%22%5D(around%3A3000%2C46.3683%2C14.1146)%3Bout%20center%20tags%205%3B",
+   "status": 200,
+   "contentType": "text/html; charset=utf-8",
+   "bytes": 634,
+   "ms": 888,
+   "keywordHits": {},
+   "dataLikeUrls": [],
+   "snippet": "<?xml version=\"1.0\" encoding=\"UTF-8\"?> <!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Strict//EN\" \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd\"> <html xmlns=\"http://www.w3.org/1999/xhtml\" xml:lang=\"en\" lang=\"en\"> <head> <meta http-equiv=\"content-type\" content=\"text/html; charset=utf-8\" lang=\"en\"/> <title>OSM3S Response</title> </head> <body> <p>The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.</p> <p><strong style=\"color:#FF0000\">Error</strong>: runtime error: open64: 2 No such file or directory /opt/osm/db//osm3s_osm_base Unix_Socket:"
+  },
+  {
+   "id": "osm-tile",
+   "url": "https://tile.openstreetmap.org/7/69/45.png",
+   "finalUrl": "https://tile.openstreetmap.org/7/69/45.png",
+   "status": 200,
+   "contentType": "image/png",
+   "bytes": 51223,
+   "ms": 30,
+   "snippet": "�PNG\r\n\u001a\n\u0000\u0000\u0000\rIHDR\u0000\u0000\u0001\u0000\u0000\u0000\u0001\u0000\b\u0003\u0000\u0000\u0000k�XT\u0000\u0000\u0003\u0000PLTE**)1..00/887=?@?@>>AA@A?HJHQJKNPMRTLNRSWOPWYVe>ddZ\\^b\\ab]]bcoLngienqkujlqrnlrtb}�]�wyv�k}x��h�~�{��|~���n��t��p��r��o�����x��������������������w�����������x�������������������������������ʈ��y����������������������������������������膚̕��Ȟ����Ǡ������鍡�ў�ҡ�ҟ�ȧ�Ӣ���¬�闧�Ӥ�ԣ�ң֨��ԥ�ӥ�գ��Ƶզ𜥶թ�٦�֧�Ŵ���ø��ة�ا裭�ˮի�񢧺֬ퟰ�٭����Ǻɺê��ֶ��ٱ멵����ۮ�ճ껦�ڲ�ڵ�ݲ�ڲ�ˬ�Ӻ�ܵ�᮷���Զ�۶�޲��������ź���ݶ�ۥ��Ƿ鶻�ܹ���Խ����ݶ���������������޼��ʷ����������������ݻ�������ȵ�����������������������������������������������������������������������������������������������������������������������������������������������������������������������������������������������������������������������������������������������������\u0015��\u0000\u0000�\u0000IDATx^4�l\u001bW~/�nn\u00117-�n\u001e�@s\u0001�?��n���R\u00107��\"�n���Uyԡ<�ĭL̥�Lޝ\u001cH�1fw�te�L|�l�[.�x��\u0014�xG��\u0019�\u0012�YƮ�=�$\u0013z��X�l����u8-�V��2U�0��\u0006�\u001f\u0014���������~Θ0��ɩ3q�\u0000 \u0001�O�:u!\u0011\u0007I\b\u0004\u0000��&B��q���Z��\u0019P[]�\u0001�\u0014.\t�&\b���K��'O�|\u0015.��A&;\u000f��2�eE���z��v\u001az��>��u��Ȱg�:�!���Ço\\��O���'�\u000f��\u0017{;\u001a֐!7u�$�5�uB\u0002�#�B:����F�q[\u0016u�GT�${\u001d\u0007\u0003�\u0018{�_�Z�<��2�]$�^��bkA4\u0011Y��LDo\u0011�ω\u0004���ݔC\u0003�\u0012\u0007�t�Z�t�m�i\u0013l������\u0019\b@b�I}��ɓ��'NDN��z�e\u0000\u0013 ì�WW���\u0002\u0007\u0012���*�\n�`f\u0006��K�Gg�@\u001e\u0016k�٩3�y��T��2Y![.*�z\u0005v6\u0014��\u0019^�x��̩=�D�7|��#�/���~�?\u0018\f�ͽ3��i��-Y�&\u001b]�i�\u001c}}�\u0004���Z��6,l�\u0015l��fЀ\u001a.�����h���?�z����{��d\r\u0019R.\u0007�ěx9\u001a�Ŗ}�ck��=�~]�\u0004�M�����8Ű�\u0015��|�2�&`\u0019�p�2��\fs\u0006f���3��f__�:�\u0012\u0000l�\\+זN��*׊�\f��\u0002\u0016��T���T��:.\u000eJ�pa�\u0002\u000bΧ��*B\u001ef!��;�����+%EoH��z`�͞m{��8r�ۇ��O�\u001a�F����wv��a\u0003�F�6P�ns����(�6Q�2��m�MW���eYV�>\n\u0006���{\u0013W\u0003�Ͽ��Df�3�����krД�P.�:\u001b[<u�r@)\t\u001e�u}�O\t��-�c�7�\u0012�[W�,f��\u0000�\t\b�R-+�0l\n��t\u0012�\u000bz<u�\u0015 ��0u2�&OL,M�<yzj\u0006�9q��ԅ\u000b\u0017.�}a�V�%i%�˕r���A�v�(\b��%��W˵*TZ\n,\n\\yA~p�3ms��_��{}o�0���l��>�O�[\u0007\u0007�/�>�^��\fSn\b:�W\u0004�c)F��m�\u0011jn#��Z��XHC\rL\u0002��=|!zk�ݾ������8\u001b9u�Uc��e�=s������Xl�s������}�ɶI�F#\u0007ĕFN�y�i\u0010�'c/\u000b��&����ϲB:;\u000f�\u0000�\f\u000b\u0016���W�<\u0000���\u0014(���+���ΟLM1�A\u0001\u0000�V�[�����tN�K���:\u0003�\u0010�@\u0010XXʗ�yA)�SJM��^�7�=��?����\u001c�~�|���٣Ǿqyt���x~��&�5MWu�r)\u0019`dX-�F��2۪�E��L\u000b��fw[�G��\"\u001d<���X�fa}\"\u0012�F'^���:\u0015�D�_�E��b�Yz��ހP\u000f����薚TK-^,�򹎳�\u0018���e�\u0002L�QTج���\b�\u0001�$��\t����⫑ȋS\u0010\u0000�����\u0007ߙ��*�\u0007��V���M��(��B��T��ɩ?�\u0001�K��<`SLm�����~��(FӴ����\u000f��'.|}p�ر��o|{4\u001a�G�#�a4�O\u001d��L��T����:Ұ�\u0007��R��B��Z�\u0013\u0010�6�y�d�6�u\u000b_=�\u0018����^�!ʑ��ǏG��|�x$\u0012�\u001c?\u001e���Dc\u000f��67�LLp�a�4\u001cGY_oqb�!V�C:�c�.�2�y\u0016��J1�M��,��K,�'�٥קN�|��w@�\b�r\u00160���&d�J\u001e�ኢl�7�r��P��2�sSS�O&!�PH/\u0000X������;�d�������\u0007_?qa���#c����X\u001e�G�\u000f�7�~տ���}�`���\u001b��\u001b&j�.�H��1j⦈-�t\f��l9v�\u0010��ѵ�b,��=���[�o�\u000f&��|��\u0013�g^��W�\u000ba\u0004\"�'�g�\u0016�\u001a�V}���*�tL��o\u0015�c�!mߩ+c\t\u0000ٕ�\b�e��U\u0017jE\u0018�\nY���Zm�T�\u0007�R�(P�\u0001��0\u0011\u0000�C�+f�y��z��ت����)J9�\u0016\u0012i8��\u0000�Ǎp^+i\u001fNڷ�/���\u001aj�?�/\u0017\u001f�\u000f��������������\u000f�}�`���\u000f<m�M\u000b!�V\rla\u000b\u0007�\u0011E����mif�+�9\u0013�����T�//�"
+  },
+  {
+   "id": "promet-home",
+   "url": "https://www.promet.si/sl",
+   "error": "UND_ERR_CONNECT_TIMEOUT",
+   "ms": 10072
+  },
+  {
+   "id": "promet-robots",
+   "url": "https://www.promet.si/robots.txt",
+   "error": "UND_ERR_CONNECT_TIMEOUT",
+   "ms": 10494
+  },
+  {
+   "id": "promet-dc-counters",
+   "url": "https://www.promet.si/dc/b2b.stevci.geojson.sl_SI",
+   "error": "UND_ERR_CONNECT_TIMEOUT",
+   "ms": 10494
+  },
+  {
+   "id": "promet-dc-events",
+   "url": "https://www.promet.si/dc/b2b.dogodki.geojson.sl_SI",
+   "error": "UND_ERR_CONNECT_TIMEOUT",
+   "ms": 10495
+  },
+  {
+   "id": "promet-api-counters",
+   "url": "https://www.promet.si/api/stevci",
+   "error": "UND_ERR_CONNECT_TIMEOUT",
+   "ms": 10496
+  },
+  {
+   "id": "promet-open-data",
+   "url": "https://www.promet.si/sl/odprti-podatki",
+   "error": "UND_ERR_CONNECT_TIMEOUT",
+   "ms": 10494
+  },
+  {
+   "id": "b2b-promet",
+   "url": "https://b2b.promet.si/",
+   "error": "ENOTFOUND",
+   "ms": 120
+  },
+  {
+   "id": "ncup",
+   "url": "https://www.ncup.si/",
+   "finalUrl": "https://www.ncup.si/en",
+   "status": 200,
+   "contentType": "text/html; charset=utf-8",
+   "bytes": 37491,
+   "ms": 1874,
+   "keywordHits": {
+    "api": 1,
+    ".json": 1,
+    "datex": 6
+   },
+   "dataLikeUrls": [
+    "https://datex2.eu/"
+   ],
+   "snippet": " <!DOCTYPE html> <html class=\"htmlclass\" lang=\"en\"> <head id=\"ctl00_Head1\"><meta charset=\"utf-8\" /><meta http-equiv=\"x-ua-compatible\" content=\"ie=edge\" /><meta name=\"viewport\" content=\"width=device-width, initial-scale=1\" /><meta name=\"SKYPE_TOOLBAR\" content=\"SKYPE_TOOLBAR_PARSER_COMPATIBLE\" /><link rel=\"apple-touch-icon\" sizes=\"57x57\" href=\"Data/Sites/3/skins/RealisSkin-B4/img/favicons/apple-touch-icon-57x57.png\" /><link rel=\"apple-touch-icon\" sizes=\"60x60\" href=\"Data/Sites/3/skins/RealisSkin-B4/img/favicons/apple-touch-icon-60x60.png\" /><link rel=\"apple-touch-icon\" sizes=\"72x72\" href=\"Data/S"
+  },
+  {
+   "id": "opendata-si-counters",
+   "url": "https://opendata.si/promet/counters/",
+   "error": "ENOTFOUND",
+   "ms": 122
+  },
+  {
+   "id": "opendata-si-events",
+   "url": "https://opendata.si/promet/events/",
+   "error": "ENOTFOUND",
+   "ms": 115
+  },
+  {
+   "id": "opendata-si-lpt",
+   "url": "https://opendata.si/promet/parkirisca/lpt/",
+   "error": "ENOTFOUND",
+   "ms": 27
+  },
+  {
+   "id": "drsi-counts-page",
+   "url": "https://www.gov.si/teme/promet-na-cestah/",
+   "finalUrl": "https://www.gov.si/teme/promet-na-cestah/",
+   "status": 404,
+   "contentType": "text/html; charset=utf-8",
+   "bytes": 4420,
+   "ms": 2894,
+   "keywordHits": {},
+   "dataLikeUrls": [],
+   "snippet": "<!DOCTYPE html> <html class=\"type-ErrorPage\" lang=\"sl\" dir=\"ltr\"> <head> <base href=\"https://www.gov.si/\"><!--[if lte IE 6]></base><![endif]--> <title>Vsebine ni bilo mogoče najti | GOV.SI</title> <meta charset=\"UTF-8\"> <meta http-equiv=\"x-ua-compatible\" content=\"ie=edge\"> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"> <link rel=\"alternate\" hreflang=\"de\" href=\"https://www.gov.si/de/404/\"> <link rel=\"alternate\" hreflang=\"en\" href=\"https://www.gov.si/en/404/\"> <link rel=\"alternate\" hreflang=\"es\" href=\"https://www.gov.si/es/404/\"> <link rel=\"alternate\" hreflang=\"fr\" href=\"ht"
+  },
+  {
+   "id": "bled-home",
+   "url": "https://www.bled.si/en/",
+   "finalUrl": "https://www.bled.si/en/",
+   "status": 200,
+   "contentType": "text/html; charset=UTF-8",
+   "bytes": 40779,
+   "ms": 1111,
+   "keywordHits": {
+    "api": 1,
+    ".json": 1
+   },
+   "dataLikeUrls": [
+    "https://www.recaptcha.net/recaptcha/api.js?onload=captchaCallback&render=explicit&hl=en"
+   ],
+   "snippet": "<!DOCTYPE html> <html lang=\"en\"> <head> <title>Bled, Slovenia - Offical Site</title> <meta name=\"description\" content=\"Bled Portal - Offical Site - Get to know Bled and plan your visit. How to get to Bled. A comprehensive overview of tourism Bled and...\"/> <meta property=\"og:type\" content=\"website\"/> <meta property=\"og:url\" content=\"https://www.bled.si/en/\"/> <meta property=\"og:title\" content=\"Bled, Slovenia - Offical Site\"/> <meta property=\"og:description\" content=\"Bled Portal - Offical Site - Get to know Bled and plan your visit. How to get to Bled. A comprehensive overview of tourism Bled a"
+  },
+  {
+   "id": "bled-robots",
+   "url": "https://www.bled.si/robots.txt",
+   "finalUrl": "https://www.bled.si/",
+   "status": 200,
+   "contentType": "text/html; charset=UTF-8",
+   "bytes": 40731,
+   "ms": 798,
+   "keywordHits": {
+    "obisko": 1,
+    "api": 1,
+    ".json": 1
+   },
+   "dataLikeUrls": [
+    "https://www.recaptcha.net/recaptcha/api.js?onload=captchaCallback&render=explicit&hl=sl"
+   ],
+   "snippet": "<!DOCTYPE html> <html lang=\"sl\"> <head> <title>Bled - Uradna spletna stran</title> <meta name=\"description\" content=\"Portal Bled - Uradna spletna stran - Spoznaj Bled in načrtuj tvoj obisk. Celovit pregled turistične ponudbe Bleda in okolice na enem mestu.\"/> <meta property=\"og:type\" content=\"website\"/> <meta property=\"og:url\" content=\"https://www.bled.si/\"/> <meta property=\"og:title\" content=\"Bled - Uradna spletna stran\"/> <meta property=\"og:description\" content=\"Portal Bled - Uradna spletna stran - Spoznaj Bled in načrtuj tvoj obisk. Celovit pregled turistične ponudbe Bleda in okolice na ene"
+  },
+  {
+   "id": "bled-obiskometer-1",
+   "url": "https://www.bled.si/obiskometer",
+   "finalUrl": "https://www.bled.si/obiskometer/",
+   "status": 200,
+   "contentType": "text/html",
+   "bytes": 21474,
+   "ms": 212,
+   "keywordHits": {
+    "obisko": 7,
+    "parkir": 1
+   },
+   "dataLikeUrls": [],
+   "snippet": "<!DOCTYPE html> <html lang=\"sl\"> <head> <!-- ObiskoMeter — Kazalnik obiska Blejskega jezera Copyright by Turizem Bled 2026 (Rok Lesjak) verzija: v1.101126w Vse pravice pridržane. Kopiranje, spreminjanje in ponovna uporaba te kode brez pisnega dovoljenja Turizma Bled ni dovoljena. All rights reserved. Copying, modifying or reusing this code without prior written permission of Bled Tourist Board is prohibited. --> <meta charset=\"UTF-8\"> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\"> <title>ObiskoMeter</title> <link rel=\"stylesheet\" href=\"assets/styles.css\"> </head> <body>"
+  },
+  {
+   "id": "bled-obiskometer-2",
+   "url": "https://www.bled.si/sl/obiskometer/",
+   "finalUrl": "https://www.bled.si/sl/",
+   "status": 200,
+   "contentType": "text/html; charset=UTF-8",
+   "bytes": 40740,
+   "ms": 247,
+   "keywordHits": {
+    "obisko": 1,
+    "api": 1,
+    ".json": 1
+   },
+   "dataLikeUrls": [
+    "https://www.recaptcha.net/recaptcha/api.js?onload=captchaCallback&render=explicit&hl=sl"
+   ],
+   "snippet": "<!DOCTYPE html> <html lang=\"sl\"> <head> <title>Bled - Uradna spletna stran</title> <meta name=\"description\" content=\"Portal Bled - Uradna spletna stran - Spoznaj Bled in načrtuj tvoj obisk. Celovit pregled turistične ponudbe Bleda in okolice na enem...\"/> <meta property=\"og:type\" content=\"website\"/> <meta property=\"og:url\" content=\"https://www.bled.si/sl/\"/> <meta property=\"og:title\" content=\"Bled - Uradna spletna stran\"/> <meta property=\"og:description\" content=\"Portal Bled - Uradna spletna stran - Spoznaj Bled in načrtuj tvoj obisk. Celovit pregled turistične ponudbe Bleda in okolice na enem"
+  },
+  {
+   "id": "bled-obiskometer-3",
+   "url": "https://obiskometer.bled.si/",
+   "error": "ENOTFOUND",
+   "ms": 224
+  },
+  {
+   "id": "bled-parking",
+   "url": "https://www.bled.si/en/plan-your-trip/getting-here-and-around/parking/",
+   "finalUrl": "https://www.bled.si/en/plan-your-trip/getting-here-and-around/parking/",
+   "status": 404,
+   "contentType": "text/html; charset=UTF-8",
+   "bytes": 28149,
+   "ms": 123,
+   "keywordHits": {
+    "api": 1,
+    ".json": 1
+   },
+   "dataLikeUrls": [
+    "https://www.recaptcha.net/recaptcha/api.js?onload=captchaCallback&render=explicit&hl=en"
+   ],
+   "snippet": "<!DOCTYPE html> <html lang=\"en\"> <head> <title>Bled, Slovenia - Offical Site</title> <meta name=\"description\" content=\"Bled Portal - Offical Site - Get to know Bled and plan your visit. How to get to Bled. A comprehensive overview of tourism Bled and...\"/> <meta property=\"og:type\" content=\"website\"/> <meta property=\"og:url\" content=\"https://www.bled.si/en/plan-your-trip/getting-here-and-around/parking/\"/> <meta property=\"og:title\" content=\"Bled, Slovenia - Offical Site\"/> <meta property=\"og:description\" content=\"Bled Portal - Offical Site - Get to know Bled and plan your visit. How to get to B"
+  },
+  {
+   "id": "obcina-bled",
+   "url": "https://www.e-bled.si/",
+   "finalUrl": "https://www.e-bled.si/",
+   "status": 200,
+   "contentType": "text/html; charset=UTF-8",
+   "bytes": 127520,
+   "ms": 1726,
+   "keywordHits": {
+    "api": 3,
+    "parkir": 4,
+    "prost": 20
+   },
+   "dataLikeUrls": [
+    "https://www.e-bled.si/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.e-bled.si%2F",
+    "https://www.e-bled.si/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fwww.e-bled.si%2F&#038;format=xml",
+    "https://api.w.org/",
+    "https://www.e-bled.si/wp-json/",
+    "https://www.e-bled.si/wp-json/wp/v2/pages/7243",
+    "https://www.e-bled.si/parkirisca-na-bledu/"
+   ],
+   "snippet": "<!DOCTYPE html> <html class=\"no-js\" lang=\"sl-SI\"> <head> <meta charset=\"UTF-8\"> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\"> <link rel=\"profile\" href=\"https://gmpg.org/xfn/11\" /> <link rel=\"pingback\" href=\"\"> <title>Občina Bled &#8211; Imago paradisi</title> <meta name='robots' content='max-image-preview:large' /> <script>document.documentElement.className = document.documentElement.className.replace(\"no-js\",\"js\");</script> <link id=\"hu-user-gfont\" href=\"//fonts.googleapis.com/css?family=Source+Sans+Pro:400,300italic,300,400italic,600&subset=latin,latin-ext\" rel=\"styl"
+  },
+  {
+   "id": "bohinj-parking",
+   "url": "https://www.bohinj.si/en/parking/",
+   "finalUrl": "https://www.bohinj.si/en/parking/",
+   "status": 403,
+   "contentType": "text/html; charset=UTF-8",
+   "bytes": 5328,
+   "ms": 160,
+   "keywordHits": {},
+   "dataLikeUrls": [],
+   "snippet": "<!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\"><meta http-equiv=\"X-UA-Compatible\" content=\"IE=Edge\"><meta name=\"robots\" content=\"noindex,nofollow\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><meta http-equiv=\"content-security-policy\" content=\"default-src &#39;none&#39;; script-src &#39;nonce-m1hAHQ7TnRH5C5WHvs5TOP&#39; &#39;unsafe-eval&#39; https://challenges.cloudflare.com; script-src-attr &#39;none&#39;; style-src &#39;unsafe-inline&#39;; img-src &#39;self&#39; https://challenges"
+  },
+  {
+   "id": "bohinj-home",
+   "url": "https://www.bohinj.si/en/",
+   "finalUrl": "https://www.bohinj.si/en/",
+   "status": 200,
+   "contentType": "text/html; charset=UTF-8",
+   "bytes": 338097,
+   "ms": 55,
+   "keywordHits": {
+    "api": 1,
+    ".json": 1,
+    "counter": 13
+   },
+   "dataLikeUrls": [
+    "https://www.bohinj.si/en/feed/",
+    "https://www.bohinj.si/en/comments/feed/",
+    "https://api.w.org/",
+    "https://www.bohinj.si/en/wp-json/",
+    "https://www.bohinj.si/en/wp-json/wp/v2/pages/152649",
+    "https://www.bohinj.si/xmlrpc.php?rsd"
+   ],
+   "snippet": "<!doctype html> <html lang=\"en-US\"> <head> <meta charset=\"UTF-8\"> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\"> <link rel=\"profile\" href=\"https://gmpg.org/xfn/11\"> <meta name='robots' content='index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1' /> <!-- Google Tag Manager for WordPress by gtm4wp.com --> <script data-cfasync=\"false\" data-pagespeed-no-defer> var gtm4wp_datalayer_name = \"dataLayer\"; var dataLayer = dataLayer || []; const gtm4wp_use_sku_instead = 0; const gtm4wp_currency = 'EUR'; const gtm4wp_product_per_impression = 10; const gtm4wp"
+  },
+  {
+   "id": "kranjska-gora-home",
+   "url": "https://www.kranjska-gora.si/en",
+   "finalUrl": "https://kranjska-gora.si/en",
+   "status": 200,
+   "contentType": "text/html; charset=UTF-8",
+   "bytes": 351632,
+   "ms": 2456,
+   "keywordHits": {
+    "api": 7,
+    ".json": 1,
+    "counter": 10
+   },
+   "dataLikeUrls": [
+    "https://kranjska-gora.si/wp-content/plugins/instagram-feed-pro/img/sbi-sprite.png);display:none}.sbi-divider{display:none}:root{--woocommerce:#7F54B3;--wc-green:#7ad03a;--wc-red:#a00;--wc-orange:#ffba00;--wc-blue:#2ea2cc;--wc-primary:#7F54B3;--wc-primary-text:white;--wc-secondary:#e9e6ed;--wc-secondary-text:#515151;--wc-highlight:#b3af54;--wc-highligh-text:white;--wc-content-bg:#fff;--wc-subtext:#767676}:root{--woocommerce:#7F54B3;--wc-green:#7ad03a;--wc-red:#a00;--wc-orange:#ffba00;--wc-blue:#2ea2cc;--wc-primary:#7F54B3;--wc-primary-text:white;--wc-secondary:#e9e6ed;--wc-secondary-text:#515151;--wc-highlight:#b3af54;--wc-highligh-text:white;--wc-content-bg:#fff;--wc-subtext:#767676}.d-none{display:none!important}.d-inline-block{display:inline-block!important}.d-flex{display:flex!important}.justify-content-between{justify-content:space-between!important}.align-items-center{align-items:center!important}.ml-2{margin-left:0.5rem!important}.mr-4{margin-right:1.5rem!important}*,*::before,*::after{box-sizing:border-box}html{font-family:sans-serif;line-height:1.15;-webkit-text-size-adjust:100%}header,main,nav,section{display:block}body{margin:0;font-family:-apple-system,BlinkMacSystemFont,",
+    "https://kranjska-gora.si/en/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fkranjska-gora.si%2Fen",
+    "https://kranjska-gora.si/en/wp-json/oembed/1.0/embed?url=https%3A%2F%2Fkranjska-gora.si%2Fen&#038;format=xml",
+    "https://kranjska-gora.si/wp-content/plugins/instagram-feed-pro/assets/tokens/sb-tokens-local.css?ver=6.14.0",
+    "https://kranjska-gora.si/wp-content/plugins/instagram-feed-pro/css/sbi-styles.min.css?ver=6.14.0",
+    "https://kranjska-gora.si/wp-content/plugins/instagram-feed-pro/vendor/smashballoon/framework/Packages/Blocks/css/sb-elementor.css?ver=1.0.0",
+    "https://kranjska-gora.si/wp-content/plugins/ski-resort-xml-track-info-reader/assets/css/ski-resort-xml-track-info-reader.css?ver=1.0",
+    "https://kranjska-gora.si/wp-content/plugins/instagram-feed-pro/css/sbi-quickscroll.css?ver=6.14.0",
+    "https://api.w.org/",
+    "https://kranjska-gora.si/en/wp-json/",
+    "https://kranjska-gora.si/en/wp-json/wp/v2/pages/94",
+    "https://kranjska-gora.si/xmlrpc.php?rsd",
+    "https://kranjska-gora.si/en/stories/how-dovski-krapi-became-a-world-famous-dish",
+    "https://kranjska-gora.si/wp-content/plugins/instagram-feed-pro/img/placeholder.png",
+    "https://kranjska-gora.si/wp-content/cache/min/1/wp-content/plugins/ski-resort-xml-track-info-reader/assets/js/ski-resort-xml-track-info-reader.js?ver=1795020994",
+    "https://kranjska-gora.si/wp-content/cache/min/1/wp-content/plugins/instagram-feed-pro/js/sbi-quickscroll.js?ver=1795020994",
+    "https://kranjska-gora.si/wp-content/uploads/sb-instagram-feed-images/",
+    "https://kranjska-gora.si/wp-admin/admin.php?page=sbi-feed-builder",
+    "https://kranjska-gora.si/wp-content/plugins/instagram-feed-pro/js/sbi-scripts.min.js?ver=6.14.0"
+   ],
+   "snippet": "<!doctype html> <html lang=\"en-US\"> <head><meta charset=\"utf-8\"><script>if(navigator.userAgent.match(/MSIE|Internet Explorer/i)||navigator.userAgent.match(/Trident\\/7\\..*?rv:11/i)){var href=document.location.href;if(!href.match(/[?&]nowprocket/)){if(href.indexOf(\"?\")==-1){if(href.indexOf(\"#\")==-1){document.location.href=href+\"?nowprocket=1\"}else{document.location.href=href.replace(\"#\",\"?nowprocket=1#\")}}else{if(href.indexOf(\"#\")==-1){document.location.href=href+\"&nowprocket=1\"}else{document.location.href=href.replace(\"#\",\"&nowprocket=1#\")}}}}</script><script>(()=>{class RocketLazyLoadScripts{c"
+  },
+  {
+   "id": "soca-valley-home",
+   "url": "https://www.soca-valley.com/en",
+   "finalUrl": "https://www.soca-valley.com/en",
+   "status": 200,
+   "contentType": "text/html; charset=UTF-8",
+   "bytes": 38349,
+   "ms": 630,
+   "keywordHits": {
+    "api": 1
+   },
+   "dataLikeUrls": [
+    "https://www.recaptcha.net/recaptcha/api.js?onload=captchaCallback&render=explicit&hl=en"
+   ],
+   "snippet": " <!DOCTYPE html> <html lang=\"en\"> <head> <title>Soča Valley Slovenia Official Site - Paradise for Active Vacation in Nature</title> <link rel=\"alternate\" hreflang=\"sl\" href=\"https://www.soca-valley.com/sl/\" /> <link rel=\"alternate\" hreflang=\"en\" href=\"https://www.soca-valley.com/en/\" /> <link rel=\"alternate\" hreflang=\"it\" href=\"https://www.soca-valley.com/it/\" /> <link rel=\"alternate\" hreflang=\"de\" href=\"https://www.soca-valley.com/de/\" /> <link rel=\"alternate\" hreflang=\"x-default\" href=\"https://www.soca-valley.com\" /> <meta charset=\"UTF-8\" /> <meta name=\"facebook-domain-verification\" content="
+  },
+  {
+   "id": "lpt-parking",
+   "url": "https://www.lpt.si/parkirisca",
+   "finalUrl": "https://www.lpt.si/parkirisca",
+   "status": 200,
+   "contentType": "text/html; charset=utf-8",
+   "bytes": 66236,
+   "ms": 1044,
+   "keywordHits": {
+    "parkir": 99,
+    "zasedenost": 4,
+    "prost": 5
+   },
+   "dataLikeUrls": [
+    "https://www.lpt.si/parkirisca",
+    "https://www.lpt.si/datoteke/odredba-o-dolocitvi-javnih-parkirnih-povrsin-kjer-se-placuje-parkirnina",
+    "https://www.lpt.si/datoteke/splosni-pogoji-parkiranja-in-hisni-red-na-javnih-parkirnih-povrsinah",
+    "https://www.lpt.si/datoteke/splosni-pogoji-za-najem-parkirnega-mesta-2025",
+    "https://www.lpt.si/parkirisca/informacije-za-parkiranje",
+    "https://www.lpt.si/parkirisca/lokacije-in-opis-parkirisc",
+    "https://www.lpt.si/parkirisca/odvoz-vozil"
+   ],
+   "snippet": "<!DOCTYPE html> <html lang=\"sl\"> <head> <meta charset=\"UTF-8\"> <meta name=\"viewport\" content=\"width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0\"> <meta http-equiv=\"X-UA-Compatible\" content=\"ie=edge\"> <link rel=\"preload\" as=\"style\" href=\"https://www.lpt.si/build/assets/app-uaZT60Dl.css\" /><link rel=\"modulepreload\" as=\"script\" href=\"https://www.lpt.si/build/assets/app-Cj1ys3qm.js\" /><link rel=\"stylesheet\" href=\"https://www.lpt.si/build/assets/app-uaZT60Dl.css\" data-navigate-track=\"reload\" /><script type=\"module\" src=\"https://www.lpt.si/build/assets/app"
+  },
+  {
+   "id": "ljubljana-opendata",
+   "url": "https://www.ljubljana.si/sl/moja-ljubljana/promet-in-mobilnost/",
+   "finalUrl": "https://www.ljubljana.si/sl/ljubljana/mobilna",
+   "status": 200,
+   "contentType": "text/html; charset=utf-8",
+   "bytes": 239239,
+   "ms": 1830,
+   "keywordHits": {
+    "obisko": 3,
+    "api": 4,
+    "parkir": 15,
+    "counter": 4,
+    "prost": 23
+   },
+   "dataLikeUrls": [
+    "https://fonts.googleapis.com",
+    "https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=DM+Serif+Display&family=Manrope:wght@200..800&display=swap"
+   ],
+   "snippet": "<!DOCTYPE html> <html class=\"SectionPage\" lang=\"sl\" dir=\"ltr\"> <head> <base href=\"https://www.ljubljana.si/\"><!--[if lte IE 6]></base><![endif]--> <title>Mobilna &vert; Mestna občina Ljubljana</title> <meta http-equiv=\"x-ua-compatible\" content=\"ie=edge\"> <meta name=\"viewport\" content=\"width=device-width, initial-scale=1, shrink-to-fit=no\"> <meta name=\"generator\" content=\"Silverstripe CMS 5.4\"> <meta http-equiv=\"Content-Type\" content=\"text/html; charset=utf-8\"><meta property=\"og:type\" content=\"website\"> <meta property=\"og:title\" content=\"Mobilna\"> <meta property=\"og:description\" content=\"V Mest"
+  },
+  {
+   "id": "ljubljana-parking-api",
+   "url": "https://www.lpt.si/api/parking",
+   "finalUrl": "https://www.lpt.si/api/parking",
+   "status": 404,
+   "contentType": "text/html; charset=utf-8",
+   "bytes": 57404,
+   "ms": 649,
+   "keywordHits": {
+    "api": 1,
+    "parkir": 60,
+    "zasedenost": 2,
+    "prost": 5
+   },
+   "dataLikeUrls": [
+    "https://www.lpt.si/api/parking",
+    "https://www.lpt.si/parkirisca"
+   ],
+   "snippet": "<!DOCTYPE html> <html lang=\"sl\"> <head> <meta charset=\"UTF-8\"> <meta name=\"viewport\" content=\"width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0\"> <meta http-equiv=\"X-UA-Compatible\" content=\"ie=edge\"> <link rel=\"preload\" as=\"style\" href=\"https://www.lpt.si/build/assets/app-uaZT60Dl.css\" /><link rel=\"modulepreload\" as=\"script\" href=\"https://www.lpt.si/build/assets/app-Cj1ys3qm.js\" /><link rel=\"stylesheet\" href=\"https://www.lpt.si/build/assets/app-uaZT60Dl.css\" data-navigate-track=\"reload\" /><script type=\"module\" src=\"https://www.lpt.si/build/assets/app"
+  },
+  {
+   "id": "postojna-cave",
+   "url": "https://www.postojnska-jama.eu/en/",
+   "finalUrl": "https://www.postojnska-jama.eu/en/",
+   "status": 200,
+   "contentType": "text/html; charset=utf-8",
+   "bytes": 52106,
+   "ms": 1277,
+   "keywordHits": {
+    "api": 1,
+    ".json": 1
+   },
+   "dataLikeUrls": [],
+   "snippet": "<!doctype html> <html class=\"no-js\" lang=\"en\" data-locale=\"en_US\"> <head> <base href=\"https://www.postojnska-jama.eu/\"><!--[if lte IE 6]></base><![endif]--> <title>Postojna Cave Park - Welcome to the official website</title> <link rel=\"apple-touch-icon\" sizes=\"57x57\" href=\"mysite/favicon/apple-icon-57x57.png\"> <link rel=\"apple-touch-icon\" sizes=\"60x60\" href=\"mysite/favicon/apple-icon-60x60.png\"> <link rel=\"apple-touch-icon\" sizes=\"72x72\" href=\"mysite/favicon/apple-icon-72x72.png\"> <link rel=\"apple-touch-icon\" sizes=\"76x76\" href=\"mysite/favicon/apple-icon-76x76.png\"> <link rel=\"apple-touch-icon"
+  },
+  {
+   "id": "tnp",
+   "url": "https://www.tnp.si/en/",
+   "finalUrl": "https://www.tnp.si/en/",
+   "status": 200,
+   "contentType": "text/html; charset=utf-8",
+   "bytes": 70129,
+   "ms": 1595,
+   "keywordHits": {
+    "api": 2,
+    "parkir": 2,
+    "occupan": 1,
+    "zasedenost": 1
+   },
+   "dataLikeUrls": [
+    "https://fonts.googleapis.com/css?family=Poppins:400,600,700&display=swap",
+    "https://fonts.googleapis.com/css?family=Merriweather:400,600,700&display=swap"
+   ],
+   "snippet": "<!DOCTYPE HTML> <html lang=\"en\" dir=\"ltr\"> <head> <base href=\"https://www.tnp.si/\"> <meta http-equiv=\"content-type\" content=\"text/html; charset=utf-8\"> <meta charset=\"utf-8\"> <title>Triglav National Park</title> <meta name=\"author\" content=\"mCMS by Lemon Squeeze\"> <meta name=\"format-detection\" content=\"telephone=no\"> <link rel=\"canonical\" href=\"https://www.tnp.si/en/\"> <meta name=\"robots\" content=\"index, follow\"> <meta property=\"og:site_name\" content=\"Triglav National Park\"> <meta property=\"og:type\" content=\"website\"> <meta property=\"og:image\" content=\"https://www.tnp.si/cache/7f53738d7f51bb41"
+  },
+  {
+   "id": "sto-research",
+   "url": "https://www.slovenia.info/en/business/research-and-analysis",
+   "finalUrl": "https://www.slovenia.info/en/business/research-and-analysis",
+   "status": 200,
+   "contentType": "text/html; charset=UTF-8",
+   "bytes": 326791,
+   "ms": 772,
+   "keywordHits": {
+    "api": 4,
+    ".json": 1
+   },
+   "dataLikeUrls": [
+    "https://maps.googleapis.com/maps/api/js?v=3.35&amp;libraries=places&amp;key=AIzaSyAmvSXqMrtbAnjkkAW-iVjf0W4wRDMFwSo",
+    "https://platform-api.sharethis.com/js/sharethis.js#property=64abab91df473b0019d1b244&product=sticky-share-buttons&source=platform",
+    "https://ajax.googleapis.com/ajax/libs/jquery/1.7.2/jquery.min.js"
+   ],
+   "snippet": "<!DOCTYPE html> <html lang=\"en\" class=\"\"> <head> <title>Research and analysis | I feel Slovenia</title> <meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\"> <meta name=\"description\" content=\"The Slovenian Tourist Board implements numerous research activities to support more efficient marketing of tourism at all levels.\"> <meta name=\"keywords\" content=\" \"> <meta name=\"author\" content=\"STO\"> <meta name=\"web_author\" content=\"Creatim\"> <meta name=\"robots\" content=\"all\"> <meta name=\"referrer\" content=\"unsafe-url\"> <meta name=\"google-site-verification\" content=\"q7WwGqh_hx0QVXjhI9bceDH"
+  }
+ ]
+}

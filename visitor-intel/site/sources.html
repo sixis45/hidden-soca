@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sources, reliability and limitations — Slovenia Visitor Intelligence</title>
+<meta name="description" content="Every data source investigated for the Slovenia Visitor Intelligence dashboard: URL, update frequency, access method, licence, coverage, verified accessibility and reliability.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='14' fill='%230f4a96'/%3E%3Ccircle cx='16' cy='16' r='6' fill='%2384b9f3'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+<div id="header"></div>
+<section class="band"><div class="band-inner">
+  <div class="eyebrow">Transparency</div>
+  <h1>Sources, reliability and limitations</h1>
+  <p class="lede">Every source investigated, what was actually reachable when the automated probes ran, how each is used, and what is still missing. Reliability grades combine the publisher, licence clarity, access method, timeliness and the result of the latest pipeline run.</p>
+  <div class="band-legend" id="prov"></div>
+</div></section>
+<main id="main" class="wrap lifted">
+  <h2 class="section-title">Pipeline status</h2>
+  <div class="card"><div id="status"></div></div>
+  <h2 class="section-title">Source catalogue</h2>
+  <div class="card" style="padding:0"><div class="table-scroll" style="max-height:none;border:0"><table id="cat"></table></div></div>
+  <h2 class="section-title">Missing data and limitations</h2>
+  <div class="two">
+    <div class="card"><h3>Not available as open data</h3><ul class="small" id="missing"></ul></div>
+    <div class="card"><h3>Limitations of what is shown</h3><ul class="small" id="limits"></ul></div>
+  </div>
+  <h2 class="section-title">How the reliability grade works</h2>
+  <div class="card small"><p>Score = 25% official publisher + 25% licence clarity + 20% access method (API 1.0, feed 0.85, download 0.75, public web page 0.4) + 10% timeliness + 20% success of the latest pipeline run. A ≥ 0.85, B ≥ 0.70, C ≥ 0.50, D below. Sources that are not integrated show "—". The grade rates how dependable a feed is for this dashboard, not the quality of the publisher's statistics.</p></div>
+  <div id="footer"></div>
+</main>
+<script type="module" src="js/sources.js"></script>
+</body>
+</html>

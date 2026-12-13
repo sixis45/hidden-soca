@@ -1,0 +1,49 @@
+name: Visitor Intel — data refresh
+
+on:
+  schedule:
+    - cron: '17 5 * * *'   # daily; statistical sources change monthly at most
+  workflow_dispatch:
+    inputs:
+      probe:
+        description: 'Also run the source-accessibility probe'
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: visitor-intel-data
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Probe sources
+        if: inputs.probe
+        run: node visitor-intel/pipeline/probe.mjs
+      - name: Fetch datasets
+        run: node visitor-intel/pipeline/fetch-all.mjs
+      - name: Traffic counts (PLDP spreadsheet)
+        continue-on-error: true
+        run: |
+          pip install --quiet openpyxl
+          python3 -I visitor-intel/pipeline/sources/pldp.py visitor-intel/site/data
+      - name: Commit refreshed data
+        run: |
+          git config user.name "visitor-intel-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for d in visitor-intel/data visitor-intel/site/data; do [ -e "$d" ] && git add "$d"; done; true
+          if git diff --cached --quiet; then echo "No data changes"; exit 0; fi
+          git commit -m "data: refresh visitor-intel datasets [skip ci]"
+          for i in 1 2 3; do git pull --rebase && git push && break; sleep 5; done

@@ -1,0 +1,84 @@
+{
+  "_note": "Destination definitions. 'municipalities' are SURS municipality codes (table 2164466S). 'dailyMunicipalities' must also exist in the experimental daily table 2186103S. Coordinates are WGS84 town/lake centres used for map markers, weather and the OSM parking search radius.",
+  "destinations": [
+    {
+      "id": "soca", "name": "Soča Valley", "short": "Soča",
+      "lat": 46.2600, "lon": 13.6300, "zoom": 10,
+      "municipalities": [{"code": "006", "name": "Bovec"}, {"code": "046", "name": "Kobarid"}, {"code": "128", "name": "Tolmin"}],
+      "dailyMunicipalities": ["006", "046", "128"],
+      "weatherPoint": {"lat": 46.3378, "lon": 13.5522, "label": "Bovec"},
+      "parkingSearch": [{"lat": 46.3378, "lon": 13.5522, "r": 3000}, {"lat": 46.2468, "lon": 13.5795, "r": 2500}, {"lat": 46.1830, "lon": 13.7330, "r": 2500}, {"lat": 46.4357, "lon": 13.6390, "r": 6000}],
+      "liveParking": ["tnp-mangrt", "tnp-lepena"],
+      "region": "11",
+      "blurb": "Alpine river valley on the Italian border: rafting, kayaking, hiking and WWI heritage around Bovec, Kobarid and Tolmin. Strongly summer-peaked."
+    },
+    {
+      "id": "postojna-karst", "name": "Postojna & Karst", "short": "Postojna",
+      "lat": 45.7300, "lon": 14.0900, "zoom": 10,
+      "municipalities": [{"code": "094", "name": "Postojna"}, {"code": "019", "name": "Divača"}, {"code": "111", "name": "Sežana"}],
+      "dailyMunicipalities": ["094", "111"],
+      "weatherPoint": {"lat": 45.7759, "lon": 14.2137, "label": "Postojna"},
+      "parkingSearch": [{"lat": 45.7826, "lon": 14.2033, "r": 2000}, {"lat": 45.6640, "lon": 13.9900, "r": 2000}, {"lat": 45.8138, "lon": 14.1715, "r": 1500}],
+      "liveParking": [],
+      "region": "10",
+      "blurb": "Karst caves (Postojna Cave, Škocjan Caves UNESCO site) and Predjama Castle. Many visitors are day-trippers who do not stay overnight, so accommodation statistics understate visits."
+    },
+    {
+      "id": "ljubljana", "name": "Ljubljana", "short": "Ljubljana",
+      "lat": 46.0511, "lon": 14.5051, "zoom": 12,
+      "municipalities": [{"code": "061", "name": "Ljubljana"}],
+      "dailyMunicipalities": ["061"],
+      "weatherPoint": {"lat": 46.0511, "lon": 14.5051, "label": "Ljubljana"},
+      "parkingSearch": [{"lat": 46.0511, "lon": 14.5051, "r": 2500}],
+      "liveParking": ["lpt"],
+      "region": "08",
+      "blurb": "Capital city; the largest year-round tourism volume in Slovenia, with a less extreme summer peak than the Alpine destinations."
+    },
+    {
+      "id": "bled", "name": "Bled", "short": "Bled",
+      "lat": 46.3640, "lon": 14.0940, "zoom": 13,
+      "municipalities": [{"code": "003", "name": "Bled"}],
+      "dailyMunicipalities": ["003"],
+      "weatherPoint": {"lat": 46.3683, "lon": 14.1146, "label": "Bled"},
+      "parkingSearch": [{"lat": 46.3640, "lon": 14.0990, "r": 2500}],
+      "liveParking": [],
+      "external": [{"label": "Bled ObiskoMeter (Turizem Bled) — official visitor-level indicator", "url": "https://www.bled.si/obiskometer/"}],
+      "region": "09",
+      "blurb": "Lake Bled is Slovenia's most-visited Alpine site. Turizem Bled runs its own visitor indicator (ObiskoMeter) with a stated carrying capacity of about 12,000 visitors."
+    },
+    {
+      "id": "bohinj", "name": "Bohinj", "short": "Bohinj",
+      "lat": 46.2785, "lon": 13.8866, "zoom": 12,
+      "municipalities": [{"code": "004", "name": "Bohinj"}],
+      "dailyMunicipalities": ["004"],
+      "weatherPoint": {"lat": 46.2785, "lon": 13.8866, "label": "Ribčev Laz"},
+      "parkingSearch": [{"lat": 46.2785, "lon": 13.8866, "r": 3000}, {"lat": 46.2760, "lon": 13.8320, "r": 2500}, {"lat": 46.2910, "lon": 13.9570, "r": 1500}],
+      "liveParking": [],
+      "region": "09",
+      "blurb": "Lake Bohinj and the Triglav National Park gateway (Ukanc, Vogel, Savica waterfall). Summer car traffic is managed with paid parking and shuttle buses."
+    },
+    {
+      "id": "kranjska-gora", "name": "Kranjska Gora", "short": "Kr. Gora",
+      "lat": 46.4845, "lon": 13.7856, "zoom": 12,
+      "municipalities": [{"code": "053", "name": "Kranjska Gora"}],
+      "dailyMunicipalities": ["053"],
+      "weatherPoint": {"lat": 46.4845, "lon": 13.7856, "label": "Kranjska Gora"},
+      "parkingSearch": [{"lat": 46.4845, "lon": 13.7856, "r": 2500}, {"lat": 46.4720, "lon": 13.6600, "r": 1500}, {"lat": 46.4320, "lon": 13.7540, "r": 3000}, {"lat": 46.4220, "lon": 13.8800, "r": 4000}],
+      "liveParking": ["tnp-vrata"],
+      "region": "09",
+      "blurb": "Ski resort in winter, hiking base (Vršič pass, Jasna, Planica, Vrata valley) in summer — one of the few destinations with two seasonal peaks."
+    },
+    {
+      "id": "gorenjska", "name": "Gorenjska region", "short": "Gorenjska",
+      "lat": 46.3300, "lon": 14.1500, "zoom": 9,
+      "regionLevel": true,
+      "municipalities": [],
+      "dailyMunicipalities": [],
+      "weatherPoint": {"lat": 46.2390, "lon": 14.3556, "label": "Kranj"},
+      "parkingSearch": [],
+      "liveParking": [],
+      "region": "09",
+      "blurb": "Gorenjska statistical region (NUTS 3 SI042): Bled, Bohinj, Kranjska Gora, Radovljica, Kranj, Jesenice and the rest of Upper Carniola. Figures are SURS regional totals, not a sum of the destinations above."
+    }
+  ]
+}
