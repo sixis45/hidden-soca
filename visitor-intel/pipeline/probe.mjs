@@ -80,6 +80,7 @@ await add('arso-observ-xml-en', 'https://meteo.arso.gov.si/uploads/probase/www/o
 
 // --- OpenStreetMap -----------------------------------------------------------------
 await add('overpass', 'https://overpass-api.de/api/interpreter', { init: { method: 'POST', body: 'data=' + encodeURIComponent('[out:json][timeout:25];nwr["amenity"="parking"](around:3000,46.3683,14.1146);out center tags 5;'), headers: { 'User-Agent': UA, 'Content-Type': 'application/x-www-form-urlencoded' } }, snippet: 2000 });
+await add('overpass-kumi', 'https://overpass.kumi.systems/api/interpreter?data=' + encodeURIComponent('[out:json][timeout:25];nwr["amenity"="parking"](around:3000,46.3683,14.1146);out center tags 5;'), { snippet: 2000 });
 await add('osm-tile', 'https://tile.openstreetmap.org/7/69/45.png');
 
 // --- Traffic ---------------------------------------------------------------------
