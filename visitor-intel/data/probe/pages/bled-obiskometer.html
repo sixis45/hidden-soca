@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="sl">
+
+<head>
+  <!--
+  ObiskoMeter — Kazalnik obiska Blejskega jezera
+  Copyright by Turizem Bled 2026 (Rok Lesjak)
+  verzija: v1.101126w
+  Vse pravice pridržane. Kopiranje, spreminjanje in ponovna uporaba te kode brez pisnega dovoljenja Turizma Bled ni dovoljena.
+  All rights reserved. Copying, modifying or reusing this code without prior written permission of Bled Tourist Board is prohibited.
+-->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ObiskoMeter</title>
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+
+<body>
+
+  <div class="om-widget">
+    <noscript><div class="om-loading-note" style="display:block">Za prikaz kazalnika obiska je potreben JavaScript. / JavaScript is required to display the visitor index.</div></noscript>
+    <div class="om-header">
+      <div class="om-title" id="om-title">Kazalnik obiska Blejskega jezera</div>
+      <div class="om-header-right">
+        <div class="om-updated" id="om-updated">—</div>
+        <div class="om-lang" role="group" aria-label="Jezik / Language">
+          <button type="button" data-lang="sl" class="is-active">SL</button>
+          <button type="button" data-lang="en">EN</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="om-tabs" id="om-tablist" role="tablist" aria-label="Glavni pogled">
+      <div class="om-tab active" data-tab="current" id="om-tab-current" role="tab" aria-selected="true" aria-controls="panel-current" tabindex="0">Trenutno stanje</div>
+      <div class="om-tab" data-tab="forecast" id="om-tab-forecast" role="tab" aria-selected="false" aria-controls="panel-forecast" tabindex="-1">Napoved</div>
+    </div>
+
+    <!-- Na sirokem zaslonu (glej styles.css - @media min-width:640px) se oba panela
+       prikazeta DRUG OB DRUGEM znotraj tega ovoja, brez zavihkov "Trenutno stanje"/
+       "Napoved" - na ozkem (telefon) ta ovoj nima ucinka, ostane obicajno zavihcno
+       preklapljanje (glej initTabs v app.js). -->
+    <div class="om-panels-row">
+      <!-- TRENUTNO STANJE -->
+      <div class="om-panel active" id="panel-current" role="tabpanel" aria-labelledby="om-tab-current">
+        <div class="om-loading-note" id="om-loading-note" hidden>Nalagam podatke …</div>
+        <div class="om-weather-today cond-cloud" id="om-weather-today">
+          <div class="om-hourly-head">
+            <span class="om-hourly-title" id="om-hourly-title">Temperatura (°C)</span>
+            <div class="om-hourly-modes" role="group" aria-label="Prikaz">
+              <button type="button" class="om-hourly-mode" data-mode="temp" aria-pressed="true" aria-label="Vreme"><svg
+                  viewBox="0 0 24 24" width="14" height="14" aria-hidden="true" focusable="false">
+                  <path d="M7 18h10a4 4 0 0 0 .6-7.95A5.5 5.5 0 0 0 7 9.5 4.2 4.2 0 0 0 7 18z" fill="none"
+                    stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" />
+                </svg></button>
+              <button type="button" class="om-hourly-mode" data-mode="rain" aria-pressed="false"
+                aria-label="Padavine"><svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"
+                  focusable="false">
+                  <path d="M12 3c3 4 6 7 6 11a6 6 0 0 1-12 0c0-4 3-7 6-11z" fill="currentColor" />
+                </svg></button>
+              <button type="button" class="om-hourly-mode" data-mode="wind" aria-pressed="false" aria-label="Veter"><svg
+                  viewBox="0 0 24 24" width="14" height="14" aria-hidden="true" focusable="false">
+                  <path d="M3 9h9.5a2.7 2.7 0 1 0-2.7-2.7M3 13h14.5a2.7 2.7 0 1 1-2.7 2.7M3 17h6" fill="none"
+                    stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+                </svg></button>
+              <button type="button" class="om-hourly-mode" data-mode="lake" aria-pressed="false" aria-label="Jezero"><svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true" focusable="false"><path d="M2 9c2.5-2.5 4.5-2.5 7 0s4.5 2.5 7 0 4.5-2.5 6 0M2 14c2.5-2.5 4.5-2.5 7 0s4.5 2.5 7 0 4.5-2.5 6 0M2 19c2.5-2.5 4.5-2.5 7 0s4.5 2.5 7 0 4.5-2.5 6 0" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></button>
+            </div>
+          </div>
+          <div class="om-hourly-row">
+            <button type="button" class="om-hour-nav" id="om-hour-prev" aria-label="Prejšnje ure" disabled>‹</button>
+            <div class="om-hourly" id="om-hourly" role="group" aria-label="Urna vremenska napoved"></div>
+            <button type="button" class="om-hour-nav" id="om-hour-next" aria-label="Naslednje ure" disabled>›</button>
+          </div>
+        </div>
+
+            <div class="om-gauge-wrap">
+          <svg class="om-gauge-svg" viewBox="0 0 400 220" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <clipPath id="lakeClip">
+                <path d="M12.0,133.5 L22.7,150.5 L47.1,145.8 L47.4,176.1 L55.8,196.7 L67.7,201.8 L108.6,207.6
+                     L122.1,201.6 L131.3,188.1 L151.5,178.3 L217.2,181.5 L220.6,179.2 L223.4,167.9 L221.9,156.4
+                     L216.2,144.7 L218.2,137.5 L244.5,123.4 L246.8,118.5 L255.4,119.6 L277.2,106.8 L288.2,104.9
+                     L305.5,92.8 L322.4,63.0 L332.0,33.0 L327.0,26.0 L305.2,12.0 L270.9,15.4 L241.7,28.8
+                     L176.3,39.3 L161.0,51.9 L135.9,52.9 L70.3,37.3 L59.2,48.1 L57.1,56.3 L61.4,68.2
+                     L37.5,109.5 L12.0,133.5 Z" />
+              </clipPath>
+              <!-- posevne crte za obmocje napovedanega vrha (enak vzorec kot "danes" stolpec v napovedi) -->
+              <pattern id="peakStripes" width="10" height="10" patternTransform="rotate(45)"
+                patternUnits="userSpaceOnUse">
+                <rect id="peakStripeBg" width="10" height="10" fill="#005038" />
+                <rect id="peakStripeFg" width="5" height="10" fill="#ffffff" opacity="0.45" />
+              </pattern>
+            </defs>
+
+            <!-- obris jezera: dejanski poligon Blejskega jezera iz OpenStreetMap (relation 646) -->
+            <path class="om-lake-outline" d="M12.0,133.5 L22.7,150.5 L47.1,145.8 L47.4,176.1 L55.8,196.7 L67.7,201.8 L108.6,207.6
+                 L122.1,201.6 L131.3,188.1 L151.5,178.3 L217.2,181.5 L220.6,179.2 L223.4,167.9 L221.9,156.4
+                 L216.2,144.7 L218.2,137.5 L244.5,123.4 L246.8,118.5 L255.4,119.6 L277.2,106.8 L288.2,104.9
+                 L305.5,92.8 L322.4,63.0 L332.0,33.0 L327.0,26.0 L305.2,12.0 L270.9,15.4 L241.7,28.8
+                 L176.3,39.3 L161.0,51.9 L135.9,52.9 L70.3,37.3 L59.2,48.1 L57.1,56.3 L61.4,68.2
+                 L37.5,109.5 L12.0,133.5 Z" fill="#d6e9f5" stroke="#a9cfe3" stroke-width="2" stroke-linejoin="round" />
+
+            <!-- napolnjenost, obrezana na obliko jezera -->
+            <g clip-path="url(#lakeClip)">
+              <rect class="om-level-fill" id="om-level-fill" x="0" y="220" width="400" height="0" fill="#005038" />
+              <rect class="om-peak-marker" id="om-peak-marker" x="0" width="400" y="207.6" height="0"
+                fill="url(#peakStripes)" />
+            </g>
+
+            <!-- otok (Blejski otok), dejanska oblika iz OSM -->
+            <path class="om-landmark-island"
+              d="M102.7,134.7 L106.9,124.3 L115.7,132.2 L116.1,138.3 L112.4,150.2 L109.0,151.7 L105.3,146.8 Z"
+              fill="#e8e0cf" stroke="#c3b795" stroke-width="1" />
+
+            <!-- cerkvica na otoku (Cerkev Marijinega vnebovzetja) - siluheta s streho in krizem -->
+            <g class="om-landmark-island" transform="translate(110,132)" fill="#000000">
+              <polygon points="-5,1 0,-5 5,1" />
+              <rect x="-3.5" y="1" width="7" height="4" />
+              <rect x="-0.6" y="-10" width="1.2" height="6" />
+              <rect x="-2.2" y="-8" width="4.4" height="1.2" />
+            </g>
+
+            <!-- Blejski grad (dejanska OSM lokacija) - stolp z zobcastim vrhom za orientacijo -->
+            <g class="om-landmark-castle" transform="translate(235,8)" fill="#000000">
+              <rect x="-6" y="-2" width="12" height="9" />
+              <rect x="-6" y="-5" width="3" height="3" />
+              <rect x="-1.5" y="-5" width="3" height="3" />
+              <rect x="3" y="-5" width="3" height="3" />
+            </g>
+
+            <!-- Fijaker (konjska vprega) - postanek na severovzhodnem koncu jezera, vzhodno od
+             Zdraviliskega parka, tik pred mestom Bled (glej referencni posnetek zemljevida -
+             blizu "Zipline"/parkirisc). Namenoma STRAN od same obale (na cesti okoli jezera,
+             ne v vodi) - tudi prihodnje krozenje (Promenada -> Mlino, glede na zive podatke
+             VisioPark, razred "horse") bo sledilo tej "cesti" rahlo odmaknjeni od obale, ne
+             cisto po robu jezera kot pletne. Pri tej velikosti je cel voz+konj nerazpoznaven,
+             zato samo (vecja) silhueta konja. -->
+            <g class="om-fijaker" id="om-fijaker" transform="translate(335,10)" fill="#000000">
+              <!-- konj + kocija - polna crna silhueta, BREZ okrogle "znackaste" podlage (glej
+               referencno sliko uporabnika). Konj obrnjen v levo, kocija/voznik desno. -->
+              <!-- telo -->
+              <ellipse cx="4.2" cy="0" rx="3.4" ry="1.9" />
+              <!-- rep (narisan PO telesu, da je nad njim, ne skrit pod njim) -->
+              <path d="M7.3,-1.1 C8.6,-0.8 8.9,0.5 7.9,1.5 L7.2,0.9 C7.9,0.3 7.8,-0.3 7.0,-0.5 Z" />
+              <!-- vrat (kapsula - linija z debelo, zaobljeno konico) + glava (vrtena elipsa,
+               podaljsana proti gobcu) + uho - KRAJSI in DEBELEJSI vrat kot prej (prejsnja
+               razlicica je bila predolga/pretanka - "kot zirafa"). -->
+              <line x1="1.9" y1="-1.6" x2="0.1" y2="-3.1" stroke="#000000" stroke-width="2.6" stroke-linecap="round" />
+              <ellipse cx="-1.3" cy="-3.5" rx="1.9" ry="1.15" transform="rotate(-35 -1.3 -3.5)" />
+              <path d="M-1.0,-4.5 L-0.5,-5.6 L0.0,-4.6 Z" />
+              <!-- 4 noge (v koraku) -->
+              <path d="M1.6,1.5 L1.1,4.3 L2.1,4.3 L2.4,1.7 Z" />
+              <path d="M2.9,1.7 L3.2,4.3 L4.2,4.3 L3.7,1.5 Z" />
+              <path d="M5.3,1.7 L4.9,4.3 L5.9,4.3 L6.2,1.5 Z" />
+              <path d="M6.6,1.4 L7.1,4.3 L8.1,4.3 L7.3,1.1 Z" />
+              <!-- oje (konj-kocija) -->
+              <rect x="8.2" y="-0.2" width="4.1" height="0.35" />
+              <!-- kocija: zadaj dvignjeno sedlo/streha + spodnji del -->
+              <path d="M12.0,-0.5 L12.0,-3.2 L13.6,-3.6 L15.4,-2.6 L15.4,-0.2 Z" />
+              <path d="M12.0,-0.2 L18.4,-0.2 L18.4,1.0 L12.0,1.6 Z" />
+              <!-- voznik -->
+              <circle cx="14.6" cy="-4.4" r="1.1" />
+              <rect x="13.8" y="-3.3" width="1.6" height="2.4" rx="0.5" />
+              <rect x="13.6" y="-5.9" width="2.0" height="0.5" />
+              <rect x="13.9" y="-6.6" width="1.4" height="0.9" />
+              <!-- vajeti (od gobca konja do voznikove roke) -->
+              <line x1="-1.5" y1="-2.1" x2="14.4" y2="-4.0" stroke="#000000" stroke-width="0.3" />
+              <!-- veliko kolo s precami -->
+              <circle cx="16.6" cy="3.6" r="3.1" fill="none" stroke="#000000" stroke-width="0.6" />
+              <circle cx="16.6" cy="3.6" r="0.5" />
+              <rect x="16.35" y="0.6" width="0.5" height="6" />
+              <rect x="13.6" y="3.35" width="6" height="0.5" />
+            </g>
+
+            <!-- pletne: 3 pristanisca, koordinate izracunane iz dejanskih OSM lat/lon (Velika
+             Zaka, Hotel Park/lakefront pri gradu, Mlino) s pretvorbo v isti koordinatni
+             sistem kot obris jezera (isti bounding box kot relation 646). Pristajajo na
+             juzni tocki otoka (109,152 - najnizja/najbolj juzna tocka otoske poti).
+             Cela flota (22 pletn: Mlino 10, Park 10, Velika Zaka 2) se generira
+             programsko v app.js (glej createPletnaFleet) - stevilo hkrati plujocih
+             uravnava renderPletne glede na dan/vreme IN obremenjenost jezera. -->
+            <!-- stalni (veliki) piktogrami pristanisc - vedno vidni, ne glede na stevilo pletn -->
+            <g class="om-pletna-pier" transform="translate(25,132)">
+              <circle r="8.5" fill="#005038" stroke="#ffffff" stroke-width="0.9" />
+              <rect x="-5.5" y="-1.0" width="11" height="2.7" rx="1" fill="#ffffff" />
+              <rect x="-3.0" y="-3.1" width="6" height="2.2" rx="0.5" fill="#ffffff" />
+            </g>
+            <g class="om-pletna-pier" transform="translate(325,50)">
+              <circle r="8.5" fill="#005038" stroke="#ffffff" stroke-width="0.9" />
+              <rect x="-5.5" y="-1.0" width="11" height="2.7" rx="1" fill="#ffffff" />
+              <rect x="-3.0" y="-3.1" width="6" height="2.2" rx="0.5" fill="#ffffff" />
+            </g>
+            <g class="om-pletna-pier" transform="translate(200,175)">
+              <circle r="8.5" fill="#005038" stroke="#ffffff" stroke-width="0.9" />
+              <rect x="-5.5" y="-1.0" width="11" height="2.7" rx="1" fill="#ffffff" />
+              <rect x="-3.0" y="-3.1" width="6" height="2.2" rx="0.5" fill="#ffffff" />
+            </g>
+
+            <!-- flota (do 22 pletn) - elementi se dodajo programsko ob zagonu (createPletnaFleet) -->
+            <g id="om-pletna-fleet"></g>
+          </svg>
+
+          <div class="om-gauge-label">
+            <div class="om-gauge-count-anchor">
+              <div class="om-gauge-count-row">
+                <span class="om-gauge-count" id="om-current-count">—&nbsp;%</span>
+                <div class="om-gauge-side">
+                <div class="om-gauge-btns">
+                <button type="button" class="om-info-btn" id="om-info-btn" aria-label="Kako merimo obisk?">i</button>
+                <button type="button" class="om-info-btn om-bike-btn" id="om-bike-btn" aria-label="Koliko koles?"><svg
+                    viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="#000" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <circle cx="6" cy="16" r="4" />
+                    <circle cx="18" cy="16" r="4" />
+                    <path d="M6 16l4-8h5l3 8M10 8l3 8M15 8h2" />
+                  </svg></button>
+                <!-- WCAG 2.2.2 (Premor, ustavitev, skrij) - samodejno premikajoca se vsebina
+                 (flota pletn, fijaker) mora imeti nacin, da jo obiskovalec ustavi. -->
+                <button type="button" class="om-info-btn om-pause-btn" id="om-pause-btn" aria-label="Ustavi animacijo"
+                  aria-pressed="false">⏸</button>
+                </div>
+                <div class="om-gauge-sub" id="om-gauge-sub">nosilne zmogljivosti</div>
+                </div>
+              </div>
+              <div class="om-info-popover" id="om-info-popover" hidden>
+                <div class="om-info-title" id="om-info-title">Kako merimo obisk?</div>
+                <div class="om-info-text" id="om-info-text"></div>
+                <div class="om-info-credit" id="om-info-credit">© 2026 Turizem Bled. Zasnova in razvoj: Turizem Bled.</div>
+              </div>
+              <div class="om-info-popover" id="om-bike-popover" hidden>
+                <div class="om-info-title" id="om-bike-title">Kolesarji</div>
+                <div class="om-info-text" id="om-bike-text">—</div>
+              </div>
+              <!-- Oblacek ob kliku na pletno/fijakerja/otok/grad na zemljevidu zgoraj (glej
+               initLandmarkPopovers v app.js) - vsebina se glede na kliknjeno oznako. -->
+              <div class="om-info-popover" id="om-landmark-popover" hidden>
+                <div class="om-info-title" id="om-landmark-title"></div>
+                <div class="om-info-text" id="om-landmark-text"></div>
+                <!-- odpre uradno stran bled.si za kliknjeno oznako (glej LANDMARK_URL_FOR v
+                 app.js) - v novem zavihku, da obiskovalec ne zapusti widgeta. stopPropagation
+                 je nujen, da klik na povezavo ne sprozi tudi "klik kamorkoli zapre oblacek". -->
+                <a class="om-landmark-link" id="om-landmark-link" href="#" target="_blank" rel="noopener"></a>
+              </div>
+            </div>
+            <div class="om-status-pill low" id="om-status-pill">Nalagam podatke …</div>
+        <div class="om-peak-legend" id="om-peak-legend">Pričakujemo okoli — obiskovalcev.
+              (ocenjena nosilna zmogljivost:&nbsp;12.000)</div>
+            <div class="om-now-legend" id="om-now-legend">V zadnji uri se je pri Blejskem jezeru nahajalo okoli —
+              obiskovalcev.
+              Od 0:00 do — danes skupaj — obiskovalcev.</div>
+            <div class="om-fill-legend">
+              <span class="om-fill-legend-item"><span class="om-fill-swatch om-fill-swatch-solid"
+                  id="om-swatch-solid"></span><span id="om-fill-legend-current">obisk do — ure</span></span>
+              <span class="om-fill-legend-item"><span class="om-fill-swatch om-fill-swatch-striped"
+                  id="om-swatch-striped"></span><span id="om-fill-legend-predicted">predviden obisk</span></span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- NAPOVED -->
+      <div class="om-panel" id="panel-forecast" role="tabpanel" aria-labelledby="om-tab-forecast">
+        <!-- Viden le na sirokem zaslonu (glej styles.css) - na ozkem to vlogo ze opravlja
+         zavihek "Napoved" sam, zato bi bil naslov tam odvecen. -->
+        <div class="om-forecast-title" id="om-forecast-title">Predviden obisk in zgodovina</div>
+        <div class="om-view-tabs" id="om-view-tabs" role="tablist" aria-label="Dnevni pregled">
+          <button type="button" role="tab" class="om-view-tab" data-view="month" aria-selected="false" aria-label="Mesečni pregled" tabindex="-1">
+            <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="16" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M3 10h18M8 3v4M16 3v4M8 14h2M14 14h2M8 18h2M14 18h2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+            <span class="om-view-tab-text">Mesečni</span></button>
+          <button type="button" role="tab" class="om-view-tab" data-view="day" aria-selected="true" aria-label="Dnevni pregled">
+            <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="16" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M3 10h18M8 3v4M16 3v4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+            <span class="om-view-tab-text">Dnevni</span></button>
+          <button type="button" role="tab" class="om-view-tab" data-view="hour" aria-selected="false" aria-label="Urni pregled" tabindex="-1">
+            <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 7v5l3 2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <span class="om-view-tab-text">Urni</span></button>
+        </div>
+        <div class="om-view" id="om-view-day">
+          <div class="om-hv-status" id="om-dv-status" hidden></div>
+          <div class="om-forecast-nav">
+            <button type="button" class="om-nav-btn" id="om-nav-prev" aria-label="Prejšnji dnevi">‹</button>
+            <span class="om-forecast-nav-label" id="om-forecast-nav-label">Zgodovina · Napoved</span>
+            <button type="button" class="om-nav-btn" id="om-nav-next" aria-label="Nazaj na danes" disabled>›</button>
+          </div>
+          <div class="om-forecast-chart" id="om-forecast-chart"></div>
+        </div>
+        <div class="om-view" id="om-view-hour" hidden>
+          <div class="om-forecast-nav">
+            <button type="button" class="om-nav-btn" id="om-hv-prev" aria-label="Prejšnji dan">‹</button>
+            <span class="om-hv-title" id="om-hv-title"></span>
+            <button type="button" class="om-nav-btn" id="om-hv-next" aria-label="Naslednji dan">›</button>
+          </div>
+          <div class="om-hv-readout" id="om-hv-readout" aria-live="polite"></div>
+          <div class="om-hv-status" id="om-hv-status" hidden></div>
+          <div class="om-hv-plot" id="om-hv-plot"></div>
+        </div>
+        <div class="om-view" id="om-view-month" hidden>
+          <div class="om-forecast-nav">
+            <button type="button" class="om-nav-btn" id="om-mv-prev" aria-label="Prejšnji meseci" disabled>‹</button>
+            <span class="om-forecast-nav-label" id="om-mv-label"></span>
+            <button type="button" class="om-nav-btn" id="om-mv-next" aria-label="Novejši meseci" disabled>›</button>
+          </div>
+          <div class="om-hv-status" id="om-mv-status" hidden></div>
+          <div class="om-forecast-chart" id="om-month-chart"></div>
+        </div>
+        <div class="om-forecast-summary" id="om-forecast-summary" aria-live="polite">&nbsp;</div>
+        <div class="om-forecast-note" id="om-forecast-note">
+          Napoved temelji na omejeni zgodovini podatkov in vremenski napovedi.
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="config.js?v=1.101126w"></script>
+  <script src="assets/app.js?v=1.101126w"></script>
+</body>
+
+</html>

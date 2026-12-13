@@ -1,0 +1,664 @@
+<!DOCTYPE html>
+<html lang="sl">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport"
+              content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+        <meta http-equiv="X-UA-Compatible" content="ie=edge">
+                <link rel="preload" as="style" href="https://www.lpt.si/build/assets/app-uaZT60Dl.css" /><link rel="modulepreload" as="script" href="https://www.lpt.si/build/assets/app-Cj1ys3qm.js" /><link rel="stylesheet" href="https://www.lpt.si/build/assets/app-uaZT60Dl.css" data-navigate-track="reload" /><script type="module" src="https://www.lpt.si/build/assets/app-Cj1ys3qm.js" data-navigate-track="reload"></script>        <script  data-navigate-once="true">window.livewireScriptConfig = {"csrf":"FHTLAvp83E70Vy68avM7RgtNAV35EFW4XgQcOIVZ","uri":"\/livewire\/update","progressBar":"","nonce":""};</script>
+        <title>Parkirišča | LPT</title>
+        <link rel="shortcut icon" href="https://www.lpt.si/favicon.png">
+        <meta property="og:title" content="Parkirišča | JP Ljubljanska parkirišča in tržnice">
+<meta name="description" content="Na tej strani najdete vse, kar vas zanima o parkiranju v Ljubljani za vse vrste vozil. Preverite zasedenost parkirišč, najemite parkirno mesto in se pozanimajte o odvozu vozil.">
+<meta property="og:description" content="Na tej strani najdete vse, kar vas zanima o parkiranju v Ljubljani za vse vrste vozil. Preverite zasedenost parkirišč, najemite parkirno mesto in se pozanimajte o odvozu vozil.">
+<meta property="og:image" content="https://www.lpt.si/images/meta_image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:url" content="https://www.lpt.si/parkirisca">
+        <!-- Global site tag (gtag.js) - Google Analytics -->
+        <script async src="https://www.googletagmanager.com/gtag/js?id=GTM-NJHHWDM"></script>
+        <script>
+            window.dataLayer = window.dataLayer || [];
+            function gtag(){dataLayer.push(arguments);}
+            gtag('js', new Date());
+
+            gtag('config', 'GTM-NJHHWDM');
+        </script>
+        <script>
+            /**
+             * GDPR cookie helper for Google Tag Manager
+             * Helper uses default dataLayer as GTM array
+             * @param name - name of cookie
+             * @param options - all possible options for cookies, used in addAll
+             * @constructor
+             */
+            function GdprCookie (name, options) {
+                this.name = name;
+                this.variables = [];
+                this.options = options || [];
+
+                /**
+                 * Adds variable(s) to int array, publishes event to GTM and writes cookie
+                 * @param variables {Array|String}
+                 * @returns {Array|*}
+                 */
+                this.add = function (variables) {
+                    if (typeof variables === 'string') variables = [variables];
+                    for (var i = 0; i < variables.length; i++) {
+                        var variable = variables[i];
+                        if (!this.check(variable)) {
+                            this.variables.push(variable);
+                            try {
+                                dataLayer.push({'event': variable});
+                            } catch (err) {
+                                console.log('dataLayer is not defined');
+                            }
+                        }
+                    }
+                    // check if all can be loaded and publish event
+                    if (this.variables.length >= this.options.length - 1) {
+                        if (this.variables.indexOf('all_cookies') === -1) {
+                            this.variables.push('all_cookies');
+                            try {
+                                dataLayer.push({'event': 'all_cookies'});
+                            } catch (err) {
+                                console.log('dataLayer is not defined');
+                            }
+                        }
+                    }
+                    this.write();
+                    return this.variables;
+                };
+
+                /**
+                 * Adds approve all cookies from options
+                 */
+                this.addAll = function () {
+                    for (let i = 0; i < this.options.length; i++) {
+                        this.add(this.options[i]);
+                    }
+                };
+
+                /**
+                 * Removes variable(s) from int array and writes cookie
+                 * @param variables {Array|String}
+                 * @returns {Array|*}
+                 */
+                this.remove = function (variables) {
+                    if (typeof variables === 'string') variables = [variables];
+                    for (var i = 0; i < variables.length; i++) {
+                        var variable = variables[i];
+                        var index = this.variables.indexOf(variables[i]);
+                        if (index !== -1) {
+                            this.variables.splice(index, 1);
+                            let i = this.variables.indexOf('all_cookies');
+                            if (i !== -1) {
+                                this.variables.splice(i, 1);
+                            }
+                            this.write();
+                        }
+                    }
+                    return this.variables;
+                };
+
+                /**
+                 * Check if variable is saved in cookie
+                 * @param variable {String}
+                 * @returns {boolean}
+                 */
+                this.check = function (variable) {
+                    return this.variables.indexOf(variable) !== -1;
+                };
+
+                /**
+                 * Writes cookie
+                 * @returns {Array|*}
+                 */
+                this.write = function () {
+                    document.cookie = this.name + "=" + this.variables.join('|') + ";path=/;domain="+location.host+"; expires=Fri, 31 Dec 9999 23:59:59 GMT";
+                    document.cookie = this.name + "=" + this.variables.join('|') + ";path=/; expires=Fri, 31 Dec 9999 23:59:59 GMT";
+                    return this.variables;
+                };
+
+                /**
+                 * Reads cookie
+                 * @returns {Array|*}
+                 */
+                this.read = function () {
+                    var cookie = document.cookie.split(';').filter(function (item) {
+                        return item.indexOf(this.name + '=') >= 0
+                    }.bind(this));
+                    if (cookie.length > 0) {
+                        this.variables = cookie[0].trim().replace(this.name + '=', '').split('|');
+                    }
+                    return this.variables;
+                };
+
+                // init
+                this.read();
+            }
+        </script>
+        <script>
+            window.gdpr = new GdprCookie('gdpr_cookie', ['other', 'functional', 'analytics', 'advertising', 'all_cookies']);
+            dataLayer = [{
+                'other': window.gdpr.check('other'), // true|false
+                'functional': window.gdpr.check('functional'), // true|false
+                'analytics': window.gdpr.check('analytics'), // true|false
+                'advertising': window.gdpr.check('advertising'), // true|false
+                'all_cookies': window.gdpr.check('all_cookies'), // true|false
+            }];
+        </script>
+        <!-- Google Tag Manager -->
+        <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+                    new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+                j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+                'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+            })(window,document,'script','dataLayer','GTM-NJHHWDM');</script>
+        <!-- End Google Tag Manager -->
+    </head>
+    <body class="text-grey-dark flex flex-col min-h-screen md:overflow-visible">
+                    <header class="md:hidden" x-data="menu()" aria-label="Mobilna navigacija">
+    <input type="checkbox" id="mobile-nav" class="hidden peer" onchange="document.toggle()">
+    
+    <div class="hidden peer-checked:block fixed h-screen w-screen top-0 left-0 bg-white z-40">
+        <template x-if="current === null">
+            <div class="p-4 pb-24 h-screen">
+                <nav class="border-b border-grey-light pb-5" aria-label="Zgornji meni">
+                    <ul class="space-y-1">
+                        <li><a href="https://www.lpt.si/en/parking-facilities" class="block uppercase text-sm tracking-wider mb-4" title="English">English</a>
+</li>
+                                                    <li><a href="https://www.lpt.si/novice" class="block uppercase text-sm tracking-wider" title="Novice">Novice</a>
+</li>
+                                                    <li><a href="https://zaposlitev.jhl.si/odprta-delovna-mesta/?job_category=lpt" class="block uppercase text-sm tracking-wider" title="Zaposlitev">Zaposlitev</a>
+</li>
+                                                    <li><a href="https://www.lpt.si/foto-galerije" class="block uppercase text-sm tracking-wider" title="Galerija">Galerija</a>
+</li>
+                                                    <li><a href="https://www.lpt.si/kontakt" class="block uppercase text-sm tracking-wider" title="Kontakt">Kontakt</a>
+</li>
+                                                    <li><a href="https://www.lpt.si/pomoc-uporabnikom" class="block uppercase text-sm tracking-wider" title="Pomoč uporabnikom">Pomoč uporabnikom</a>
+</li>
+                                            </ul>
+                </nav>
+                <nav aria-label="Glavni meni">
+                    <ul class="space-y-3">
+                        <template x-for="(level, index) in tree" :key="index">
+                            <li class="w-full">
+                                <a :href="level.url" class="flex justify-between items-center focus:outline-none w-full" @click="selectMobile(event, level)">
+                                    <span x-text="level.title"></span>
+                                    <img src="https://www.lpt.si/images/icons/arrow-small-right-black.svg" alt="Puščica desno">
+                                </a>
+                            </li>
+                        </template>
+                    </ul>
+                </nav>
+            </div>
+        </template>
+        <template x-if="current !== null">
+            <div class="flex flex-col p-4 pb-24 h-screen">
+                <div class="flex-none py-6 flex items-center">
+                    <button class="flex items-center focus:outline-none" @click="select(null)">
+                        <img src="https://www.lpt.si/images/icons/arrow-small-left-black.svg" alt="Puščica levo">
+                        <span class="mx-3">Meni</span>
+                    </button>
+                </div>
+                <a class="flex-none text-lg" :href="parent ? parent.url : null" x-text="parent ? parent.title : null"></a>
+                <ul class="flex-1 mt-3 space-y-3">
+                    <template x-for="(child, child_index) in children" :key="child_index">
+                        <li class="w-full">
+                            <a :href="child.url || null" @click="selectMobile(event, child)" class="flex justify-between items-center focus:outline-none w-full">
+                                <span x-text="child.title"></span>
+                                <img src="https://www.lpt.si/images/icons/arrow-small-right-black.svg" alt="Puščica desno">
+                            </a>
+                        </li>
+                    </template>
+                </ul>
+                <template x-if="current === 'rent.index'">
+                    <div class="mb-10">
+                        <p class="mb-3">Rezervacija površin</p>
+                        <a href="https://www.lpt.si/najem-povrsin/rezervacija-povrsin" title="Pošljite povpraševanje" class="inline-block relative bg-green text-white text-center py-4 rounded-full px-16 min-w-[160px] group w-full xs:w-auto">
+    <span class="group-hover:pr-3 transition-all duration-300">Pošljite povpraševanje</span>
+            <img class="absolute top-1/2 -translate-y-1/2 right-16 group-hover:right-8 opacity-0 group-hover:opacity-100 transition-all duration-300" src="https://www.lpt.si/images/icons/arrow-right-white.svg" alt="">
+    </a>
+                    </div>
+                </template>
+            </div>
+        </template>
+    </div>
+    
+    <div class="fixed w-full bottom-0 left-0 drop-shadow-up z-50">
+        <div class="py-2 px-4 w-full bg-white">
+            <a class="relative inline-block" href="https://www.lpt.si">
+                <img width="76" height="32" class="w-[76px]" src="https://www.lpt.si/images/logo.svg" alt="LPT logo">
+            </a>
+        </div>
+        <label for="mobile-nav" class="absolute block left-[50%] bottom-0 -translate-x-1/2 rounded-full bg-white w-16 h-16 flex items-center justify-center" @click="select(null)" onclick="this.firstElementChild.checked = !this.firstElementChild.checked;">
+            <input type="checkbox" class="hidden peer">
+            <img class="w-5 h-5 peer-checked:hidden" width="20" height="20" src="https://www.lpt.si/images/icons/menu-open.svg" alt="Odpri navigacijo">
+            <img class="w-5 h-5 hidden peer-checked:block" width="20" height="20" src="https://www.lpt.si/images/icons/menu-close.svg" alt="Zapri navigacijo">
+        </label>
+                    <a href="https://www.lpt.si/iskanje" class="text-center absolute block right-[16px] top-[50%] -translate-y-1/2">
+                <img src="https://www.lpt.si/images/icons/search.svg" width="16" alt="Iskanje" class="inline box-content px-3">
+                <span class="block text-center text-sm -mt-1">Iskanje</span>
+            </a>
+            </div>
+</header>
+
+<header class="hidden md:block" x-data="menu()" aria-label="Navigacija">
+    <div class="px-4 w-full max-w-[1216px] mx-auto" id="top">
+    <div class="flex justify-between pt-6 pb-4">
+            <a class="hidden lg:block flex-1" href="https://www.lpt.si">
+                <img src="https://www.lpt.si/images/logo.svg" alt="Javno podjetje Ljubljanska parkirišča in tržnice, d.o.o.">
+            </a>
+            <div class="w-full lg:w-auto flex flex-col justify-between">
+                <nav class="mb-4 lg:mb-0 flex items-end justify-between lg:justify-end" aria-label="Zgornji meni">
+                    <a class="lg:hidden" href="https://www.lpt.si">
+                        <img src="https://www.lpt.si/images/logo.svg" alt="Javno podjetje Ljubljanska parkirišča in tržnice, d.o.o.">
+                    </a>
+                    <ul class="justify-end flex">
+                                                    <li><a href="https://www.lpt.si/novice" class="uppercase text-sm tracking-wider px-3 ml-7 hover:underline" title="Novice">Novice</a>
+</li>
+                                                    <li><a href="https://zaposlitev.jhl.si/odprta-delovna-mesta/?job_category=lpt" class="uppercase text-sm tracking-wider px-3 ml-7 hover:underline" title="Zaposlitev">Zaposlitev</a>
+</li>
+                                                    <li><a href="https://www.lpt.si/foto-galerije" class="uppercase text-sm tracking-wider px-3 ml-7 hover:underline" title="Galerija">Galerija</a>
+</li>
+                                                    <li><a href="https://www.lpt.si/kontakt" class="uppercase text-sm tracking-wider px-3 ml-7 hover:underline" title="Kontakt">Kontakt</a>
+</li>
+                                                    <li><a href="https://www.lpt.si/pomoc-uporabnikom" class="uppercase text-sm tracking-wider px-3 ml-7 hover:underline" title="Pomoč uporabnikom">Pomoč uporabnikom</a>
+</li>
+                                                                            <li>
+                                <a href="https://www.lpt.si/iskanje" class="uppercase text-sm tracking-wider pl-3 ml-4 group" title="Iskanje"><svg class="inline box-content px-3" width="16" height="16" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                        <path class="group-hover:stroke-green transition-colors" stroke="black" d="M17.0001 17.0001L12.6953 12.6953" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                        <path class="group-hover:stroke-green transition-colors" stroke="black" fill-rule="evenodd" clip-rule="evenodd" d="M7.85712 1C11.6441 1 14.7142 4.07009 14.7142 7.85714C14.7142 11.6442 11.6441 14.7143 7.85712 14.7143C4.07008 14.7143 1 11.6442 1 7.85714C1 4.07009 4.07008 1 7.85712 1V1Z" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                    </svg>
+                                    <span class="group-hover:text-green transition-colors">Iskanje</span></a>
+                            </li>
+                                                
+                        <li><a href="https://www.lpt.si/en/parking-facilities" class="uppercase text-sm tracking-wider pl-6 ml-7" title="English">English</a>
+</li>
+                    </ul>
+                </nav>
+                <nav class="flex-end" aria-label="Glavni meni">
+                    <ul class="flex justify-between lg:justify-end">
+                        <template x-for="(level, index) in tree" :key="index">
+                            <li @mouseenter="select(level.route);" @mouseleave="close()" class="xl:first:-ml-4 last:-mr-2">
+                                <a :href="level.url" :aria-haspopup="level.children.length ? true : false" :aria-expanded="current === level.route" class="flex flex-col px-2 xl:ml-4" :title="level.title">
+                                    <span class="text-[15px] lg:text-base" x-text="level.title"></span>
+                                    <span :class="{'h-1 w-full mt-1' : true, 'bg-orange' : ((selected === level.route) || (selected === 'sailing.index' && level.route === 'traffic.index'))}"></span>
+                                </a>
+                                <template x-if="level.children.length">
+                                    <div x-show="current === level.route" class="absolute z-20 left-0 w-full border-t-[16px] border-white bg-white pt-16 pb-28" style="box-shadow:0 5px 9px -6px rgba(0, 0, 0, 0.4);">
+                                        <div class="relative px-4 w-full max-w-[1216px] mx-auto">
+    <ul class="flex flex-wrap">
+                                                <template x-if="level['alt'] === 'categories'">
+                                                    <template x-for="category in level.children">
+                                                        <li class="w-4/12">
+                                                            <ul>
+                                                                <li>
+                                                                    <a class="block text-lg font-bold mb-8" x-text="category.title" :title="category.title"></a>
+                                                                    <ul>
+                                                                        <template x-for="child in category.children">
+                                                                            <li class="mt-6"><a x-text="child.title" :href="child.url" class="hover:text-green hover:font-bold"></a></li>
+                                                                        </template>
+                                                                    </ul>
+                                                                </li>
+                                                            </ul>
+                                                        </li>
+                                                    </template>
+                                                </template>
+                                                <template x-if="level['alt'] === 'columns_2'">
+                                                    <li class="w-full flex">
+                                                        <ul class="w-4/12">
+                                                            <li>
+                                                                <a class="block text-lg font-bold mb-8" x-text="level['alt_data']['column_1']['title']" :title="level['alt_data']['column_1']['title']"></a>
+                                                                <ul>
+                                                                    <template x-for="item in level['alt_data']['column_1']['items']">
+                                                                        <li class="mt-6"><a x-text="item['title']" :href="item['url']" class="hover:text-green hover:font-bold"></a></li>
+                                                                    </template>
+                                                                </ul>
+                                                            </li>
+                                                        </ul>
+                                                        <ul class="w-8/12">
+                                                            <li>
+                                                                <a class="block text-lg font-bold mb-8" x-text="level['alt_data']['column_2']['title']" :title="level['alt_data']['column_2']['title']"></a>
+                                                                <ul>
+                                                                    <template x-for="item in level['alt_data']['column_2']['items']">
+                                                                        <li class="mt-6">
+                                                                            <a  class="inline-block relative bg-green text-white text-center py-4 rounded-full px-16 min-w-[160px] group px-16" title="" :title="item['title']" :href="item['url']">
+    <span class="group-hover:pr-3 transition-all duration-300"><span x-text="item['title']"></span></span>
+            <img class="absolute top-1/2 -translate-y-1/2 right-16 group-hover:right-8 opacity-0 group-hover:opacity-100 transition-all duration-300" src="https://www.lpt.si/images/icons/arrow-right-white.svg" alt="">
+    </a>
+                                                                        </li>
+                                                                    </template>
+                                                                </ul>
+                                                            </li>
+                                                        </ul>
+                                                    </li>
+                                                </template>
+                                                <template x-if="!level['alt']">
+                                                    <template x-for="(child, index) in level.children" :key="index">
+                                                        <li :class="{'w-full px-3': true, 'mt-6': index > 0}"><a x-text="child.title" :href="child.url" class="w-4/12 inline-block hover:text-green hover:font-bold"></a></li>
+                                                    </template>
+                                                </template>
+                                            </ul>
+</div>
+                                    </div>
+                                </template>
+                            </li>
+                        </template>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+</div>
+</header>
+
+                <main class="relative flex-grow">
+                                        <div class="relative px-4 w-full max-w-[1216px] mx-auto">
+    <div class="my-6 text-sm hidden md:block">
+                                    <a href="https://www.lpt.si" class="hover:underline hover:text-green transition-colors -m-1 p-1" title="LPT">LPT</a>
+<span>&gt;</span>
+                                                <span>Parkirišča</span>
+                        </div>
+</div>
+                        <div class="relative">
+                    <div class="relative px-4 w-full max-w-[1216px] mx-auto">
+    <h1 class="pt-8 md:pt-0 mb-4 sm:mb-6 md:mb-10">Parkirišča</h1>
+        <div class="flex mb-16">
+            <div class="hidden lg:block w-1/12"></div>
+            <div class="w-full lg:w-7/12">
+                <div class="prose"><p>Javno podjetje ljubljanska parkirišča in tržnice, d. o. o. (v nadaljevanju JP LPT, d. o. o.) upravlja s parkirnimi površinami, ki so namenjene parkiranju osebnih vozil, motornih koles, bivalnih vozil, avtobusov in tovornih vozil. Določila o pogojih parkiranja za navedena vozila na površinah, ki so v lasti Mestne občine Ljubljana, so določena v <a href="https://www.lpt.si/datoteke/odloku-o-urejanju-prometa-v-mestni-obcini-ljubljana-s-spremembami-in-dopolnitvami" rel="noopener noreferrer">Odloku o urejanju prometa v Mestni občini Ljubljana – s spremembami in dopolnitvami (v nadaljevanju Odlok)</a>, v <a href="https://www.lpt.si/datoteke/odredba-o-dolocitvi-javnih-parkirnih-povrsin-kjer-se-placuje-parkirnina" rel="noopener noreferrer">Odredbi o določitvi javnih parkirnih površin kjer se plačuje parkirnino – s spremembami in dopolnitvami (v nadaljevanju Odredba)</a>.</p><p>Na podlagi navedenega Odloka in Odredbe so določene višine parkirnin, ki so razvidne v <a href="/datoteke/cenik-za-parkiranje" rel="noopener noreferrer">Ceniku parkirnin.</a></p><p>Pogoje za parkiranje na preostalih površinah sprejme JP LPT, d. o. o. Višine parkirnin za ostale parkirne površine so razvidne v Ceniku storitev, materialov in najemov za drugo/tržno dejavnost, ki ga najdete <a href="/datoteke/cenik-storitev-materialov-in-najemov-za-drugo-trzno-dejavnost" rel="noopener noreferrer">tukaj.</a></p><p>Za vse parkirne površine veljajo <a href="https://www.lpt.si/datoteke/splosni-pogoji-parkiranja-in-hisni-red-na-javnih-parkirnih-povrsinah" rel="noopener noreferrer">Splošni pogoji parkiranja in hišni red na javnih površinah</a> in <a href="https://www.lpt.si/datoteke/splosni-pogoji-za-najem-parkirnega-mesta-2025" rel="noopener noreferrer">Splošni pogoji za najemnike parkirnih mest</a>.</p></div>
+            </div>
+        </div>
+        <div class="flex flex-wrap">
+                            <div class="w-full mr-10 sm:w-[calc(100%/12*3.3)] lg:w-[calc(100%/12*2.5)] sm:mr-[calc(100%/12*0.5)] group mb-16">
+                    <a class="block relative min-h-[248px] px-6 py-8 bg-white border border-green" href="https://www.lpt.si/parkirisca/informacije-za-parkiranje" title="Informacije za parkiranje"><span class="absolute w-full h-full left-0 top-0 opacity-0 group-hover:opacity-100 bg-gradient-to-r from-green via-green to-green-dark transition"></span>
+                        <span class="relative text-lg group-hover:text-white transition-colors">
+                            Informacije za parkiranje
+                        </span>
+                        <span class="flex flex-col items-center justify-center w-20 h-20 md:w-[6.5rem] md:h-[6.5rem] rounded-full border border-green bg-white  absolute right-[-40px] sm:right-[calc(100%/12*1.25*-1)] -bottom-9">
+    <span class="text-sm uppercase leading-8">Več</span>
+    <svg class="ml-3" width="32" height="20" viewBox="0 0 32 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <g clip-path="url(#clip0_162_3826)">
+            <path class="scale-x-[0.625] group-hover:scale-100 fill-green  transition duration-500" fill-rule="evenodd" clip-rule="evenodd" d="M0 9.85302C0 9.31232 0.43832 8.87402 0.979015 8.87402H31.0209C31.5616 8.87402 31.9998 9.31232 31.9998 9.85302C31.9998 10.3937 31.5616 10.832 31.0209 10.832H0.979015C0.43832 10.832 0 10.3937 0 9.85302Z"/>
+            <path class="translate-x-[-0.6rem] group-hover:translate-x-0 fill-green  transition duration-500" fill-rule="evenodd" clip-rule="evenodd" d="M24.4547 3.28674C24.837 2.90442 25.4569 2.90442 25.8392 3.28674L31.7133 9.16085C32.0956 9.54315 32.0956 10.163 31.7133 10.5453L25.8392 16.4195C25.4569 16.8018 24.837 16.8018 24.4547 16.4195C24.0724 16.0371 24.0724 15.4173 24.4547 15.0349L29.6365 9.8531L24.4547 4.67128C24.0724 4.28895 24.0724 3.66907 24.4547 3.28674Z"/>
+        </g>
+        <defs>
+            <clipPath id="clip0_162_3826">
+                <rect width="32" height="20" fill="white"/>
+            </clipPath>
+        </defs>
+    </svg>
+</span></a>
+                </div>
+                            <div class="w-full mr-10 sm:w-[calc(100%/12*3.3)] lg:w-[calc(100%/12*2.5)] sm:mr-[calc(100%/12*0.5)] group mb-16">
+                    <a class="block relative min-h-[248px] px-6 py-8 bg-white border border-green" href="https://www.lpt.si/parkirisca/lokacije-in-opis-parkirisc" title="Lokacije in opis parkirišč"><span class="absolute w-full h-full left-0 top-0 opacity-0 group-hover:opacity-100 bg-gradient-to-r from-green via-green to-green-dark transition"></span>
+                        <span class="relative text-lg group-hover:text-white transition-colors">
+                            Lokacije in opis parkirišč
+                        </span>
+                        <span class="flex flex-col items-center justify-center w-20 h-20 md:w-[6.5rem] md:h-[6.5rem] rounded-full border border-green bg-white  absolute right-[-40px] sm:right-[calc(100%/12*1.25*-1)] -bottom-9">
+    <span class="text-sm uppercase leading-8">Več</span>
+    <svg class="ml-3" width="32" height="20" viewBox="0 0 32 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <g clip-path="url(#clip0_162_3826)">
+            <path class="scale-x-[0.625] group-hover:scale-100 fill-green  transition duration-500" fill-rule="evenodd" clip-rule="evenodd" d="M0 9.85302C0 9.31232 0.43832 8.87402 0.979015 8.87402H31.0209C31.5616 8.87402 31.9998 9.31232 31.9998 9.85302C31.9998 10.3937 31.5616 10.832 31.0209 10.832H0.979015C0.43832 10.832 0 10.3937 0 9.85302Z"/>
+            <path class="translate-x-[-0.6rem] group-hover:translate-x-0 fill-green  transition duration-500" fill-rule="evenodd" clip-rule="evenodd" d="M24.4547 3.28674C24.837 2.90442 25.4569 2.90442 25.8392 3.28674L31.7133 9.16085C32.0956 9.54315 32.0956 10.163 31.7133 10.5453L25.8392 16.4195C25.4569 16.8018 24.837 16.8018 24.4547 16.4195C24.0724 16.0371 24.0724 15.4173 24.4547 15.0349L29.6365 9.8531L24.4547 4.67128C24.0724 4.28895 24.0724 3.66907 24.4547 3.28674Z"/>
+        </g>
+        <defs>
+            <clipPath id="clip0_162_3826">
+                <rect width="32" height="20" fill="white"/>
+            </clipPath>
+        </defs>
+    </svg>
+</span></a>
+                </div>
+                            <div class="w-full mr-10 sm:w-[calc(100%/12*3.3)] lg:w-[calc(100%/12*2.5)] sm:mr-[calc(100%/12*0.5)] group mb-16">
+                    <a class="block relative min-h-[248px] px-6 py-8 bg-white border border-green" href="https://www.lpt.si/parkirisca/odvoz-vozil" title="Odvoz vozil"><span class="absolute w-full h-full left-0 top-0 opacity-0 group-hover:opacity-100 bg-gradient-to-r from-green via-green to-green-dark transition"></span>
+                        <span class="relative text-lg group-hover:text-white transition-colors">
+                            Odvoz vozil
+                        </span>
+                        <span class="flex flex-col items-center justify-center w-20 h-20 md:w-[6.5rem] md:h-[6.5rem] rounded-full border border-green bg-white  absolute right-[-40px] sm:right-[calc(100%/12*1.25*-1)] -bottom-9">
+    <span class="text-sm uppercase leading-8">Več</span>
+    <svg class="ml-3" width="32" height="20" viewBox="0 0 32 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <g clip-path="url(#clip0_162_3826)">
+            <path class="scale-x-[0.625] group-hover:scale-100 fill-green  transition duration-500" fill-rule="evenodd" clip-rule="evenodd" d="M0 9.85302C0 9.31232 0.43832 8.87402 0.979015 8.87402H31.0209C31.5616 8.87402 31.9998 9.31232 31.9998 9.85302C31.9998 10.3937 31.5616 10.832 31.0209 10.832H0.979015C0.43832 10.832 0 10.3937 0 9.85302Z"/>
+            <path class="translate-x-[-0.6rem] group-hover:translate-x-0 fill-green  transition duration-500" fill-rule="evenodd" clip-rule="evenodd" d="M24.4547 3.28674C24.837 2.90442 25.4569 2.90442 25.8392 3.28674L31.7133 9.16085C32.0956 9.54315 32.0956 10.163 31.7133 10.5453L25.8392 16.4195C25.4569 16.8018 24.837 16.8018 24.4547 16.4195C24.0724 16.0371 24.0724 15.4173 24.4547 15.0349L29.6365 9.8531L24.4547 4.67128C24.0724 4.28895 24.0724 3.66907 24.4547 3.28674Z"/>
+        </g>
+        <defs>
+            <clipPath id="clip0_162_3826">
+                <rect width="32" height="20" fill="white"/>
+            </clipPath>
+        </defs>
+    </svg>
+</span></a>
+                </div>
+                    </div>
+</div>
+            </div>
+        </main>
+        <footer class="bg-black pb-16 md:pb-0 mt-16 sm:mt-20 md:mt-24 lg:mt-32" style="overflow-x: clip;">
+    <div class="relative px-4 w-full max-w-[1216px] mx-auto md:flex">
+    <a href="#top" data-scroll="data-scroll" class="absolute flex flex-col justify-center items-center w-20 h-20 md:w-[104px] md:h-[104px] z-10 top-0 -translate-y-1/2 rounded-full bg-gradient-green group" title="Na vrh"><img class="pb-2 group-hover:-translate-y-1/2 transition-transform" src="https://www.lpt.si/images/icons/arrow-up-white.svg" alt="Puščica navzgor" width="16">
+            <span class="text-sm text-white tracking-wider">Na vrh</span></a>
+        <div class="hidden md:block w-3/12 bg-black" style="direction: rtl;">
+            <div class="h-full absolute w-full xl:w-[calc((100vw-1216px)/2+1216/12*3px)] bg-left-top bg-cover" style="background-image: url(https://www.lpt.si/images/bg-footer.png);">
+                <div class="w-full h-full" style="background:linear-gradient(90deg, transparent 0%, #1D1D1D 100%);"></div>
+            </div>
+        </div>
+        <div class="md:w-9/12 text-grey-light">
+            <div class="md:pl-8">
+                <div class="flex justify-between pt-20 pb-6 md:pb-20">
+                    <img class="h-9 sm:h-20" src="https://www.lpt.si/images/logo-mol.png" alt="Mestna občina Ljubljana" height="80">
+                    <img class="h-9 sm:h-20" src="https://www.lpt.si/images/logo-zpe.svg" alt="Zelena prestolnica Evrope 2016 - Mestna občina Ljubljana" height="80">
+                    <img class="h-9 sm:h-20" src="https://www.lpt.si/images/logo-urbana.png" alt="Enotna mestna kartica Urbana" height="80">
+                    <a href="https://www.lpt.si/datoteke/tuv-certifikat" title="TÜV certifikat"><img class="h-9 sm:h-20" src="https://www.lpt.si/images/logo-tuv.png" alt="TÜV certifikat" height="80"></a>
+                </div>
+                <div class="font-bold text-green mb-8">Javno podjetje Ljubljanska parkirišča in tržnice, d.o.o.</div>
+                <div class="flex flex-wrap mb-6 md:mb-16">
+                    <div class="w-full mb-8 md:mb-0 md:w-4/12">
+                        Kopitarjeva ulica 2, Ljubljana<br>
+                        Telefon: <a class="hover:underline hover:text-green transition-colors" href="tel:+38613001200" title="01 300 12 00">01 300 12 00</a>
+<br>
+                        E-pošta: <a class="hover:underline hover:text-green transition-colors" href="mailto:info@lpt.si" title="info@lpt.si">info@lpt.si</a>
+<br>
+                        <br>
+                        <a class="hover:underline hover:text-green transition-colors" href="https://www.lpt.si/kontakt" title="Uradne ure">Uradne ure</a>
+                    </div>
+                    <div class="w-full sm:w-1/2 md:w-4/12">
+                                                                                    <a class="block hover:underline hover:text-green transition-colors" href="https://www.lpt.si/parkirisca" title="Parkirišča">Parkirišča</a>
+                                                                                                                <a class="block hover:underline hover:text-green transition-colors" href="https://www.lpt.si/trznice" title="Tržnice">Tržnice</a>
+                                                                                                                <a class="block hover:underline hover:text-green transition-colors" href="https://www.lpt.si/oprema-in-signalizacija" title="Oprema in signalizacija">Oprema in signalizacija</a>
+                                                                                                                <a class="block hover:underline hover:text-green transition-colors" href="https://www.lpt.si/plovba" title="Plovba">Plovba</a>
+                                                                                                                <a class="block hover:underline hover:text-green transition-colors" href="https://www.lpt.si/o-podjetju/vloge-ceniki-in-obrazci" title="Vse vloge in ceniki">Vse vloge in ceniki</a>
+                                                                        </div>
+                    <div class="w-full sm:w-1/2 md:w-4/12">
+                        <div class="sm:flex justify-between">
+                            <div>
+                                                                                                            <a class="block hover:underline hover:text-green transition-colors" href="https://www.lpt.si/najem-povrsin" title="Najem površin">Najem površin</a>
+                                                                                                                                                <a class="block hover:underline hover:text-green transition-colors" href="https://www.lpt.si/novice" title="Novice">Novice</a>
+                                                                                                                                                <a class="block hover:underline hover:text-green transition-colors" href="https://www.lpt.si/dogodki" title="Dogodki">Dogodki</a>
+                                                                                                                                                <a class="block hover:underline hover:text-green transition-colors" href="https://www.lpt.si/o-podjetju" title="O podjetju">O podjetju</a>
+                                                                                                                                                <a class="block hover:underline hover:text-green transition-colors" href="https://www.lpt.si/pomoc-uporabnikom" title="Pomoč uporabnikom">Pomoč uporabnikom</a>
+                                                                                                                                                <a class="block hover:underline hover:text-green transition-colors" href="https://www.lpt.si/foto-galerije" title="Galerija">Galerija</a>
+                                                                                                </div>
+                            <div class="mt-10 md:mt-0 flex space-x-6 sm:space-x-0 sm:block">
+                                <a class="block mb-8 group" href="https://www.instagram.com/jp_lpt/" target="_blank" title="Instagram @lang('content.profile') Javno podjetje Ljubljanska parkirišča in tržnice, d.o.o."><svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                        <path class="group-hover:fill-green transition-colors" fill="#949997" fill-rule="evenodd" clip-rule="evenodd" d="M30.1679 25.9191C30.1679 28.2619 28.2619 30.1678 25.9185 30.1678H6.08039C3.73766 30.1678 1.83173 28.2619 1.83173 25.9191V6.08057C1.83173 3.73788 3.73766 1.83197 6.08039 1.83197H25.9185C28.2619 1.83197 30.1679 3.73788 30.1679 6.08057V25.9191ZM31.5896 6.08053C31.5896 2.95403 29.0458 0.410156 25.9186 0.410156H6.08053C2.95403 0.410156 0.410156 2.95403 0.410156 6.08053V25.9193C0.410156 29.0458 2.95403 31.5896 6.08053 31.5896H25.9186C29.0458 31.5896 31.5896 29.0458 31.5896 25.9193V6.08053Z"/>
+                                        <path class="group-hover:fill-green transition-colors" fill="#949997" fill-rule="evenodd" clip-rule="evenodd" d="M0 6.08063C0 2.72755 2.72755 0 6.08063 0H25.9187C29.2724 0 32 2.72752 32 6.08063V25.9194C32 29.2725 29.2724 32 25.9187 32H6.08063C2.72755 32 0 29.2725 0 25.9194V6.08063ZM6.08063 0.820513C3.18071 0.820513 0.820513 3.18071 0.820513 6.08063V25.9194C0.820513 28.8193 3.18071 31.1795 6.08063 31.1795H25.9187C28.8193 31.1795 31.1795 28.8193 31.1795 25.9194V6.08063C31.1795 3.18074 28.8193 0.820513 25.9187 0.820513H6.08063ZM6.08049 2.24233C3.96434 2.24233 2.24209 3.96456 2.24209 6.08067V25.9192C2.24209 28.0354 3.96434 29.7576 6.08049 29.7576H25.9186C28.0355 29.7576 29.7577 28.0353 29.7577 25.9192V6.08067C29.7577 3.96461 28.0355 2.24233 25.9186 2.24233H6.08049ZM1.42157 6.08067C1.42157 3.5114 3.51119 1.42182 6.08049 1.42182H25.9186C28.4886 1.42182 30.5782 3.51135 30.5782 6.08067V25.9192C30.5782 28.4886 28.4886 30.5781 25.9186 30.5781H6.08049C3.51118 30.5781 1.42157 28.4885 1.42157 25.9192V6.08067Z"/>
+                                        <path class="group-hover:fill-green transition-colors" fill="#949997" fill-rule="evenodd" clip-rule="evenodd" d="M15.9999 21.5159C12.9585 21.5159 10.4834 19.0416 10.4834 15.9994C10.4834 12.9579 12.9585 10.4829 15.9999 10.4829C19.0414 10.4829 21.5158 12.9579 21.5158 15.9994C21.5158 19.0416 19.0414 21.5159 15.9999 21.5159ZM15.9999 8.9873C12.1334 8.9873 8.98669 12.1331 8.98669 15.9995C8.98669 19.866 12.1334 23.0125 15.9999 23.0125C19.8664 23.0125 23.0123 19.866 23.0123 15.9995C23.0123 12.1331 19.8664 8.9873 15.9999 8.9873Z"/>
+                                        <path class="group-hover:fill-green transition-colors" fill="#949997" fill-rule="evenodd" clip-rule="evenodd" d="M8.57654 15.9996C8.57654 11.9065 11.907 8.57715 16 8.57715C20.0931 8.57715 23.4227 11.9066 23.4227 15.9996C23.4227 20.0926 20.0932 23.4229 16 23.4229C11.9069 23.4229 8.57654 20.0927 8.57654 15.9996ZM16 9.39766C12.36 9.39766 9.39705 12.3598 9.39705 15.9996C9.39705 19.6395 12.36 22.6023 16 22.6023C19.6399 22.6023 22.6021 19.6396 22.6021 15.9996C22.6021 12.3598 19.64 9.39766 16 9.39766ZM16 10.8933C13.1851 10.8933 10.8937 13.1846 10.8937 15.9995C10.8937 18.8151 13.1851 21.1057 16 21.1057C18.8149 21.1057 21.1056 18.8152 21.1056 15.9995C21.1056 13.1845 18.8149 10.8933 16 10.8933ZM10.0732 15.9995C10.0732 12.7314 12.732 10.0728 16 10.0728C19.2682 10.0728 21.9261 12.7315 21.9261 15.9995C21.9261 19.2683 19.2681 21.9262 16 21.9262C12.732 21.9262 10.0732 19.2683 10.0732 15.9995Z"/>
+                                        <path class="group-hover:fill-green transition-colors group-hover:stroke-green" fill="#949997" stroke="#949997" fill-rule="evenodd" clip-rule="evenodd" d="M26.0859 5.91375C25.9052 5.73227 25.6534 5.62793 25.397 5.62793C25.1399 5.62793 24.8881 5.73227 24.7074 5.91375C24.5259 6.09447 24.4222 6.34626 24.4222 6.60258C24.4222 6.85967 24.5259 7.1107 24.7074 7.29218C24.8896 7.47365 25.1399 7.57724 25.397 7.57724C25.6534 7.57724 25.9044 7.47365 26.0859 7.29218C26.2674 7.10995 26.3718 6.85967 26.3718 6.60258C26.3718 6.34626 26.2674 6.09522 26.0859 5.91375Z" />
+                                        <path class="group-hover:fill-green transition-colors" fill="#949997" fill-rule="evenodd" clip-rule="evenodd" d="M26.0859 5.91375C25.9052 5.73227 25.6534 5.62793 25.397 5.62793C25.1399 5.62793 24.8881 5.73227 24.7074 5.91375C24.5259 6.09447 24.4222 6.34626 24.4222 6.60258C24.4222 6.85967 24.5259 7.1107 24.7074 7.29218C24.8896 7.47365 25.1399 7.57724 25.397 7.57724C25.6534 7.57724 25.9044 7.47365 26.0859 7.29218C26.2674 7.10995 26.3718 6.85967 26.3718 6.60258C26.3718 6.34626 26.2674 6.09522 26.0859 5.91375Z"/>
+                                        <path class="group-hover:fill-green transition-colors" fill="#949997" fill-rule="evenodd" clip-rule="evenodd" d="M24.4174 5.62373C24.6754 5.365 25.0317 5.21777 25.3971 5.21777C25.7621 5.21777 26.1185 5.36519 26.3764 5.62406C26.6343 5.88211 26.7821 6.23722 26.7821 6.60268C26.7821 6.96938 26.634 7.32344 26.3767 7.58179L26.3761 7.58239C26.1174 7.84103 25.762 7.98759 25.3971 7.98759C25.0313 7.98759 24.6769 7.84084 24.418 7.58298L24.4174 7.58239C24.1586 7.32364 24.0121 6.9681 24.0121 6.60268C24.0121 6.23863 24.1582 5.88216 24.4174 5.62373ZM25.3971 6.03829C25.2487 6.03829 25.1016 6.09952 24.9981 6.20337L24.9969 6.20457L24.9969 6.20457C24.8935 6.30752 24.8326 6.45436 24.8326 6.60268C24.8326 6.7513 24.8932 6.89769 24.9972 7.00187C25.1027 7.10676 25.2489 7.16708 25.3971 7.16708C25.5449 7.16708 25.6913 7.10658 25.7956 7.00244C25.9011 6.89636 25.9616 6.75001 25.9616 6.60268C25.9616 6.45565 25.9008 6.30883 25.7959 6.20396L25.7953 6.2033L25.7953 6.2033C25.6919 6.09943 25.5448 6.03829 25.3971 6.03829Z"/>
+                                    </svg></a>
+                                <a class="block group" href="https://www.facebook.com/lpt.jp" target="_blank" title="Facebook @lang('content.profile') Javno podjetje Ljubljanska parkirišča in tržnice, d.o.o."><svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                        <path class="group-hover:fill-green transition-colors" fill="#949997" fill-rule="evenodd" clip-rule="evenodd" d="M23.299 16.3037H17.3742V30.7151H12.7747L12.7739 30.6427V16.3037H8.60323V12.3982H12.7731V7.32328C12.7731 4.40387 14.7273 1.28418 20.2122 1.28418C21.5545 1.28418 22.6952 1.35435 23.4158 1.41282L23.4902 1.41941L23.4878 1.48738L23.391 5.04198H23.3127C22.6295 5.03687 21.5681 5.03175 20.4506 5.03175C17.7397 5.03175 17.3742 6.51485 17.3742 7.96578V12.3982H23.5014L23.299 16.3037ZM24.9778 11.1154H18.781V7.96729C18.781 6.66914 18.9881 6.31755 20.452 6.31755C22.2357 6.31755 23.886 6.3307 24.0691 6.33217L24.7642 6.33802L24.9282 0.281414L24.3011 0.207588C24.2835 0.205395 22.5549 0 20.2136 0C13.6856 0 11.3699 3.9449 11.3699 7.32333V11.114H7.20001V17.5873H11.3699V32H18.7826V17.5887H24.641L24.9778 11.1154Z"/>
+                                        <path class="group-hover:fill-green transition-colors" fill="#949997" fill-rule="evenodd" clip-rule="evenodd" d="M13.1801 2.45347C14.5996 0.989811 16.8193 0 20.0194 0C22.242 0 23.8935 0.195873 23.9704 0.205271C23.9716 0.205418 23.9724 0.205519 23.9728 0.205573L24.9193 0.319347L24.7431 6.96716L23.6999 6.9582C23.5252 6.95677 21.9498 6.94395 20.2472 6.94395C19.5365 6.94395 19.3052 7.0428 19.2075 7.14906C19.1612 7.19946 19.1149 7.28393 19.0827 7.45181C19.0496 7.62354 19.037 7.85137 19.037 8.16321V10.8443H24.9778L24.6163 17.9402H19.0385V32H11.1839V17.9388H7.20001V10.8429H11.1839V7.53495C11.1839 5.80231 11.7654 3.91219 13.1801 2.45347ZM13.7319 2.99971C12.4812 4.28934 11.9564 5.97158 11.9564 7.53495V11.6234H7.97253V17.1583H11.9564V31.2195H18.266V17.1597H23.8825L24.1645 11.6248H18.2644V8.16321C18.2644 7.8418 18.2765 7.55182 18.3243 7.30304C18.3728 7.0504 18.4634 6.81165 18.6414 6.61799C18.9924 6.23613 19.5593 6.16347 20.2472 6.16347C21.953 6.16347 23.5309 6.17631 23.7061 6.17774L23.9911 6.18019L24.1282 1.01024L23.879 0.980279L23.8764 0.979964C23.8737 0.979626 23.7711 0.967168 23.5841 0.948593C23.395 0.92981 23.1205 0.904861 22.7769 0.879947C22.0894 0.8301 21.1268 0.780488 20.0194 0.780488C16.9827 0.780488 14.9778 1.71502 13.7319 2.99971ZM14.7705 3.79888C13.7355 4.82935 13.2971 6.195 13.2971 7.53491V12.8763H9.31316V15.906H13.2978V29.966H16.9204V15.906H22.6003L22.754 12.8763H16.9204V8.16174C16.9204 7.4385 17.0052 6.60868 17.4991 5.9614C18.0097 5.29234 18.8822 4.90903 20.2459 4.90903C21.1606 4.90903 22.0361 4.91269 22.6792 4.91688L22.7534 2.1345C22.0745 2.08422 21.1178 2.03334 20.0181 2.03334C17.4729 2.03334 15.803 2.77078 14.7705 3.79888ZM14.2282 3.24297C15.4392 2.03722 17.3231 1.25285 20.0181 1.25285C21.3136 1.25285 22.4143 1.32199 23.1104 1.37967L23.1133 1.37991L23.5489 1.41928L23.5337 1.85186L23.5336 1.85512L23.4311 5.6995H22.9774C22.3255 5.69451 21.3124 5.68951 20.2459 5.68951C19.0196 5.68951 18.4225 6.02966 18.1109 6.43795C17.7828 6.86801 17.6929 7.46943 17.6929 8.16174V12.0958H23.5672L23.3342 16.6865H17.6929V30.7465H12.5303L12.5253 30.2899L12.5253 30.2856V16.6865H8.54064V12.0958H12.5245V7.53491C12.5245 6.02662 13.0196 4.44636 14.2282 3.24297Z"/>
+                                    </svg></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="bg-black-dark h-px w-[inherit] xl:w-[calc((100vw-1216px)/2+1216/12*9px)]"></div>
+            <div class="md:pl-8 py-6 sm:flex justify-between text-sm">
+                <div>
+                    <a class="pr-12 hover:underline hover:text-green transition-colors" href="https://www.lpt.si/gdpr" title="GDPR">GDPR</a>
+                    <a class="pr-12 hover:underline hover:text-green transition-colors" href="https://www.lpt.si/kazalo-vsebine" title="Kazalo vsebine">Kazalo vsebine</a>
+                    <a class="pr-12 hover:underline hover:text-green transition-colors" href="https://www.lpt.si/piskotki" title="Piškotki">Piškotki</a>
+                    <a class="pr-12 hover:underline hover:text-green transition-colors" href="https://www.lpt.si/dostopnost" title="Dostopnost">Dostopnost</a>
+                </div>
+                <div>
+                    CGP in spletna stran: <a class="hover:underline hover:text-green transition-colors" href="https://futura.si" title="Futura">Futura</a>
+                </div>
+            </div>
+        </div>
+</div>
+</footer>
+                <script>
+    function CookieNotice (name) {
+        this.name = name;
+        this.visible = true;
+        this.consent = false;
+        this.events = [];
+
+        var emit = function (self, eventName) {
+            if (self.events[eventName]) self.events[eventName](self);
+        };
+        var init = function (self) {
+            setTimeout(function () {
+                if (self.check()) {
+                    self.approve();
+                }
+                emit(self, 'init');
+            }.bind(self), 10);
+        };
+
+        this.write = function () {
+            document.cookie = this.name + "=true;path=/;domain="+location.host+"; expires=Fri, 31 Dec 9999 23:59:59 GMT";
+            return this;
+        };
+        this.remove = function () {
+            document.cookie = this.name + "=false; path=/; expires=Thu, 01 Jan 1970 00:00:00 GMT";
+            return this;
+        };
+        this.check = function () {
+            var cookie = document.cookie.split(';').filter(function (item) {
+                return item.indexOf(this.name + '=') >= 0
+            }.bind(this));
+            if (cookie.length > 0) {
+                return cookie[0].trim().replace(this.name + '=', '') === 'true';
+            } else {
+                return false;
+            }
+        };
+        this.approve = function () {
+            this.visible = false;
+            this.consent = true;
+            this.write();
+            emit(this, 'consent');
+            emit(this, 'hide');
+        };
+        this.hide = function () {
+            emit(this, 'hide');
+        };
+        this.consentSilent = function () {
+            this.visible = false;
+            this.consent = true;
+            this.write();
+        };
+        this.acceptAll = function () {
+            this.approve();
+            window.gdpr.add(['all_cookies', 'other', 'functional', 'analytics', 'advertising']);
+        };
+        this.cancel = function () {
+            this.visible = false;
+            this.consent = false;
+            emit(this, 'cancel');
+            emit(this, 'hide');
+        };
+        this.on = function (eventName, callback) {
+            this.events[eventName] = callback;
+        };
+
+        // init
+        init(this);
+    }
+    var cookieNotice = new CookieNotice('cookie_consent');
+    cookieNotice.on('consent', function () {
+        window.gdpr.add('functional');
+    });
+    cookieNotice.on('hide', function () {
+        var el = document.getElementById('cookies-notice');
+        if (window.cui) {
+            setTimeout(function () {
+                window.cui.initialized = true;
+            }, 250);
+        }
+        if (el) {
+            el.parentNode.removeChild(el);
+        }
+    });
+    cookieNotice.on('cancel', function () {
+        window.gdpr.add('functional');
+    });
+</script>
+    <div id="cookies-notice" class="fixed top-0 left-0 w-full h-screen z-50 bg-[rgba(0,0,0,0.6)] p-4 flex justify-center items-center">
+        <div class="mb-16 sm:mb-0 px-4 py-6 lg:p-14 bg-white shadow-lg rounded-xl">
+            <div class="md:max-w-[476px]">
+                <p class="text-lg lg:text-xl">
+                    Ta stran uporablja piškotke                </p>
+                <hr class="my-4 lg:my-5 text-[#E4E4E4]">
+                <p class="text-sm lg:text-base">
+                    Na našem spletnem mestu uporabljamo naslednje piškotke za zagotavljanje najboljše uporabniške izkušnje: nujno potrebni, analitični. <a title="Več informacij." class="text-green underline hover:text-green-dark" href="https://www.lpt.si/piskotki">Več informacij.</a>
+                    </p>
+                <div class="flex flex-wrap">
+                    <button class="h-12 md:h-14 flex justify-center items-center rounded-full px-8 mt-4 lg:mt-8 mr-6 border border-green text-14 font-bold" onclick="cookieNotice.approve()" title="Zavrni vse">
+                        Zavrni vse                    </button>
+                    <button class="h-12 md:h-14 flex justify-center items-center rounded-full mt-4 lg:mt-8 px-8 border border-green bg-green text-14 font-bold text-white" onclick="cookieNotice.acceptAll()" title="Sprejmi vse piškotke">
+                        Sprejmi vse piškotke                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+            <script>
+        const menu = () => {
+            return {
+                tree: [{"title":"Parkiri\u0161\u010da","route":"parking.index","url":"https:\/\/www.lpt.si\/parkirisca","translationRelationRoute":false,"children":[{"title":"Informacije za parkiranje","route":"parking.info.index","url":"https:\/\/www.lpt.si\/parkirisca\/informacije-za-parkiranje","translationRelationRoute":false,"children":[{"title":"Prikaz zasedenosti parkiri\u0161\u010d","route":"parking.info.availability.index","url":"https:\/\/www.lpt.si\/parkirisca\/informacije-za-parkiranje\/prikaz-zasedenosti-parkirisc","translationRelationRoute":false,"children":[]},{"title":"Pla\u010dilo parkirnine","route":"parking.info.payment.index","url":"https:\/\/www.lpt.si\/parkirisca\/informacije-za-parkiranje\/placilo-parkirnine","translationRelationRoute":false,"children":[]},{"title":"Nepla\u010dilo parkirnine","route":"parking.info.unpaid.index","url":"https:\/\/www.lpt.si\/parkirisca\/informacije-za-parkiranje\/neplacilo-parkirnine","translationRelationRoute":false,"children":[]},{"title":"Najem parkirnega mesta","route":"parking.info.rent.index","url":"https:\/\/www.lpt.si\/parkirisca\/informacije-za-parkiranje\/najem-parkirnega-mesta","translationRelationRoute":false,"children":[{"title":"Vloga poslana","route":"parking.info.rent.submitted.index","url":"https:\/\/www.lpt.si\/parkirisca\/informacije-za-parkiranje\/najem-parkirnega-mesta\/vloga-poslana","translationRelationRoute":false,"children":[]}]},{"title":"Cenik parkiranja","route":"documents.show","translationRelationRoute":"parking.info.price-list.index","children":[],"url":"https:\/\/www.lpt.si\/datoteke\/cenik-za-parkiranje"}]},{"title":"Lokacije in opis parkiri\u0161\u010d","route":"parking.presentation.index","url":"https:\/\/www.lpt.si\/parkirisca\/lokacije-in-opis-parkirisc","translationRelationRoute":false,"children":[{"title":"Parkiri\u0161\u010da za osebna vozila","route":"parking.presentation.personal.index","url":"https:\/\/www.lpt.si\/parkirisca\/lokacije-in-opis-parkirisc\/parkirisca-za-osebna-vozila","translationRelationRoute":false,"children":[]},{"title":"Parkiri\u0161\u010da za bivalna vozila","route":"parking.presentation.caravan.index","url":"https:\/\/www.lpt.si\/parkirisca\/lokacije-in-opis-parkirisc\/parkirisca-za-bivalna-vozila","translationRelationRoute":false,"children":[]},{"title":"Parkiri\u0161\u010da za avtobuse","route":"parking.presentation.coach.index","url":"https:\/\/www.lpt.si\/parkirisca\/lokacije-in-opis-parkirisc\/parkirisca-za-avtobuse","translationRelationRoute":false,"children":[]},{"title":"Parkiri\u0161\u010da za tovorna vozila","route":"parking.presentation.cargo.index","url":"https:\/\/www.lpt.si\/parkirisca\/lokacije-in-opis-parkirisc\/parkirisca-za-tovorna-vozila","translationRelationRoute":false,"children":[]}]},{"title":"Odvoz vozil","route":"parking.removal.index","url":"https:\/\/www.lpt.si\/parkirisca\/odvoz-vozil","translationRelationRoute":false,"children":[{"title":"Odvoz nepravilno parkiranih vozil","route":"parking.removal.incorrects.index","url":"https:\/\/www.lpt.si\/parkirisca\/odvoz-vozil\/odvoz-nepravilno-parkiranih-vozil","translationRelationRoute":false,"children":[]},{"title":"Odvoz zapu\u0161\u010denih vozil","route":"parking.removal.abandoned.index","url":"https:\/\/www.lpt.si\/parkirisca\/odvoz-vozil\/odvoz-zapuscenih-vozil","translationRelationRoute":false,"children":[]}]}],"alt":"categories"},{"title":"Tr\u017enice","route":"market.index","url":"https:\/\/www.lpt.si\/trznice","translationRelationRoute":false,"children":[{"title":"Opisi in delovni \u010dasi tr\u017enic","route":"market.presentation.index","url":"https:\/\/www.lpt.si\/trznice\/opisi-in-delovni-casi-trznic","translationRelationRoute":false,"children":[]},{"title":"Ponudniki in ponudba","route":"market.provider.index","url":"https:\/\/www.lpt.si\/trznice\/ponudniki-in-ponudba","translationRelationRoute":false,"children":[]},{"title":"Najem prodajnega prostora na tr\u017enicah","route":"market.rentspace.index","url":"https:\/\/www.lpt.si\/trznice\/najem-prodajnega-prostora-na-trznicah","translationRelationRoute":false,"children":[{"title":"Vloga poslana","route":"market.rentspace.submitted.index","url":"https:\/\/www.lpt.si\/trznice\/najem-prodajnega-prostora-na-trznicah\/vloga-poslana","translationRelationRoute":false,"children":[]}]},{"title":"Izposoja tr\u017enega inventarja izven tr\u017enih povr\u0161in","route":"market.rentinventory.index","url":"https:\/\/www.lpt.si\/trznice\/izposoja-trznega-inventarja-izven-trznih-povrsin","translationRelationRoute":false,"children":[{"title":"Vloga za izposojo lesenih zlo\u017eljivih stojnic, klopi in stojk izven tr\u017enih povr\u0161in","route":"market.rentinventory.form.index","url":"https:\/\/www.lpt.si\/trznice\/izposoja-trznega-inventarja-izven-trznih-povrsin\/vloga","translationRelationRoute":false,"children":[{"title":"Vloga oddana","route":"market.rentinventory.form.submitted.index","url":"https:\/\/www.lpt.si\/trznice\/izposoja-trznega-inventarja-izven-trznih-povrsin\/vloga\/oddano","translationRelationRoute":false,"children":[]}]}]},{"title":"Najem tr\u017enega prostora na Poga\u010darjevem trgu za namen prireditev","route":"market.rentevent.index","url":"https:\/\/www.lpt.si\/trznice\/najem-trznega-prostora-na-Pogacarjevem-trgu-za-namen-prireditev","translationRelationRoute":false,"children":[]}],"alt":false},{"title":"Oprema in signalizacija","route":"traffic.index","url":"https:\/\/www.lpt.si\/oprema-in-signalizacija","translationRelationRoute":false,"children":[{"title":"Oprema in signalizacija","route":"traffic.equipment.index","url":"https:\/\/www.lpt.si\/oprema-in-signalizacija\/oprema-in-signalizacija","translationRelationRoute":false,"children":[]},{"title":"Postopek izdaje dovoljenja za zapore javne povr\u0161ine","route":"traffic.permit.index","url":"https:\/\/www.lpt.si\/oprema-in-signalizacija\/postopek-izdaje-dovoljenja-za-zapore-javne-povrsine","translationRelationRoute":false,"children":[]},{"title":"Center za upravljanje prometa","route":"traffic.center.index","url":"https:\/\/www.lpt.si\/oprema-in-signalizacija\/center-za-upravljanje-prometa","translationRelationRoute":false,"children":[]},{"title":"Opti\u010dno omre\u017eje","route":"traffic.optic.index","url":"https:\/\/www.lpt.si\/oprema-in-signalizacija\/opticno-omrezje","translationRelationRoute":false,"children":[]},{"title":"Zapore na cestah","route":"traffic.roadblock.index","url":"https:\/\/www.lpt.si\/oprema-in-signalizacija\/zapore-na-cestah","translationRelationRoute":false,"children":[]},{"title":"Plovba","route":"sailing.index","url":"https:\/\/www.lpt.si\/plovba","translationRelationRoute":false,"children":[]}]},{"title":"Dovolilnice","route":"permit.index","url":"https:\/\/www.lpt.si\/dovolilnice","translationRelationRoute":false,"children":[],"alt":false},{"title":"Poligon","route":"rent.poligon.index","translationRelationRoute":"rent.poligon.index","children":[],"url":"https:\/\/www.lpt.si\/najem-povrsin\/vadbeni-poligon-za-motorna-vozila","alt":false},{"title":"Najem povr\u0161in","route":"rent.index","url":"https:\/\/www.lpt.si\/najem-povrsin","translationRelationRoute":false,"children":[{"title":"Poga\u010darjev trg","route":"rent.pogacar.index","url":"https:\/\/www.lpt.si\/najem-povrsin\/pogacarjev-trg","translationRelationRoute":false,"children":[]},{"title":"\u0160pica","route":"rent.spica.index","url":"https:\/\/www.lpt.si\/najem-povrsin\/spica","translationRelationRoute":false,"children":[]},{"title":"Po\u010ditni\u0161ke kapacitete","route":"rent.pocitnice.index","url":"https:\/\/www.lpt.si\/najem-povrsin\/pocitniske-kapacitete","translationRelationRoute":false,"children":[]},{"title":"Rezervacija povr\u0161in","route":"rent.reservation.index","url":"https:\/\/www.lpt.si\/najem-povrsin\/rezervacija-povrsin","translationRelationRoute":false,"children":[{"title":"Vloga poslana","route":"rent.reservation.submitted.index","url":"https:\/\/www.lpt.si\/najem-povrsin\/rezervacija-povrsin\/vloga-poslana","translationRelationRoute":false,"children":[]}]}],"alt":"columns_2","alt_data":{"column_1":{"title":"Opis lokacij","items":[{"url":"https:\/\/www.lpt.si\/najem-povrsin\/vadbeni-poligon-za-motorna-vozila","title":"Vadbeni poligon za motorna vozila"},{"url":"https:\/\/www.lpt.si\/najem-povrsin\/pogacarjev-trg","title":"Poga\u010darjev trg"},{"url":"https:\/\/www.lpt.si\/najem-povrsin\/spica","title":"\u0160pica"},{"url":"https:\/\/www.lpt.si\/najem-povrsin\/pocitniske-kapacitete","title":"Po\u010ditni\u0161ke kapacitete"}]},"column_2":{"title":"Rezervacija povr\u0161in","items":[{"url":"https:\/\/www.lpt.si\/najem-povrsin\/rezervacija-povrsin","title":"Po\u0161lji povpra\u0161evanje"}]}}},{"title":"Dogodki","route":"event.index","url":"https:\/\/www.lpt.si\/dogodki","translationRelationRoute":false,"children":[{"title":"Arhiv dogodkov","route":"event.archive.index","url":"https:\/\/www.lpt.si\/dogodki\/arhiv","translationRelationRoute":false,"children":[]}],"alt":false},{"title":"O podjetju","route":"about.index","url":"https:\/\/www.lpt.si\/o-podjetju","translationRelationRoute":false,"children":[{"title":"Predstavitev","route":"about.presentation.index","url":"https:\/\/www.lpt.si\/o-podjetju\/predstavitev","translationRelationRoute":false,"children":[]},{"title":"Storitve","route":"about.services.index","url":"https:\/\/www.lpt.si\/o-podjetju\/storitve","translationRelationRoute":false,"children":[]},{"title":"Vloge, ceniki in obrazci","route":"about.file.index","url":"https:\/\/www.lpt.si\/o-podjetju\/vloge-ceniki-in-obrazci","translationRelationRoute":false,"children":[]},{"title":"Osebna izkaznica","route":"about.id.index","url":"https:\/\/www.lpt.si\/o-podjetju\/osebna-izkaznica","translationRelationRoute":false,"children":[]},{"title":"Organi upravljanja","route":"about.management.index","url":"https:\/\/www.lpt.si\/o-podjetju\/organi-upravljanja","translationRelationRoute":false,"children":[]},{"title":"Poslanstvo, vizija, vrednote","route":"about.vision.index","url":"https:\/\/www.lpt.si\/o-podjetju\/poslanstvo-vizija-vrednote","translationRelationRoute":false,"children":[]},{"title":"Zgodovina","route":"about.history.index","url":"https:\/\/www.lpt.si\/o-podjetju\/zgodovina","translationRelationRoute":false,"children":[]},{"title":"Informacije javnega zna\u010daja","route":"about.public.index","url":"https:\/\/www.lpt.si\/o-podjetju\/informacije-javnega-znacaja","translationRelationRoute":false,"children":[]},{"title":"Javna naro\u010dila","route":"about.procurement.index","url":"https:\/\/www.lpt.si\/o-podjetju\/javna-narocila","translationRelationRoute":false,"children":[]},{"title":"Zaposlitev","route":"about.employment.index","url":"https:\/\/zaposlitev.jhl.si\/odprta-delovna-mesta\/?job_category=lpt","translationRelationRoute":false,"children":[]}],"alt":false}],
+                current: null,
+                selected: 'parking.index',
+                select(route) {
+                    if (this.current === route) {
+                        this.current = null;
+                    } else {
+                        this.current = route;
+                        this.selected = this.current;
+                    }
+                },
+                selectMobile(event, item) {
+                    if (item.children.length) {
+                        event.preventDefault();
+                        this.select(item.route);
+                    }
+                },
+                close() {
+                    this.current = null;
+                    this.selected = 'parking.index';
+                },
+                get parent() {
+                    let tree = this.tree;
+                    let path = this.current ? this.current.split('.') : [];
+                    if (path.length === 3) {
+                        tree = this.tree.find(x => x.route === path[0]+'.'+path[2]).children;
+                    }
+                    return tree.find(x => x.route === this.current);
+                },
+                get children() {
+                    if (!this.parent) {
+                        return null;
+                    }
+                    return this.parent.children;
+                }
+            };
+        };
+    </script>
+    </body>
+</html>
