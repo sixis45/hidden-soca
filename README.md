@@ -66,3 +66,9 @@ and `post` to a blog slug to link the popup to a guide.
 
 `.github/workflows/deploy.yml` builds and deploys on push to `main`.
 In the repo: **Settings → Pages → Source: GitHub Actions**.
+
+## Slovenia Visitor Intelligence (`visitor-intel/`)
+
+A separate open-data tourism dashboard lives in [`visitor-intel/`](visitor-intel/README.md). It is a
+static site with no build step. The Pages workflow copies it to `/intel/`, and
+`.github/workflows/visitor-intel-data.yml` refreshes its data daily.

@@ -12,17 +12,14 @@ const st = status?.sources ?? {};
 document.getElementById('status').innerHTML = status ? `<div class="table-scroll" style="max-height:360px"><table><thead><tr><th>Job</th><th>Result</th><th>Latest period in data</th><th>Fetched</th><th>Detail</th></tr></thead><tbody>${Object.values(st).sort((a, b) => a.id.localeCompare(b.id)).map(s => `<tr><td><code>${esc(s.id)}</code></td><td>${s.ok ? '✓ OK' : `${chip('stale', 'Failed')}`}</td><td>${esc(s.latestPeriod ?? '—')}</td><td class="small">${s.fetchedAt ? `${dateTimeLabel(s.fetchedAt)} <span class="faint">(${ageLabel(s.fetchedAt)})</span>` : '—'}</td><td class="small">${esc(s.error ?? (s.records ? `${s.records.toLocaleString('en-GB')} records` : ''))}</td></tr>`).join('')}</tbody></table></div>
   <p class="small muted" style="margin-top:.5rem">Pipeline run started ${dateTimeLabel(status.generatedAt)}. Statistical sources refresh daily; parking snapshots refresh on each scheduled run.</p>` : `${chip('unavailable')} No status file.`;
 
-document.getElementById('cat').innerHTML = `<thead><tr><th>Reliability</th><th>Source</th><th>Data type</th><th>Update frequency</th><th>Access method</th><th>Licence</th><th>Coverage</th><th>Accessible? (verified)</th></tr></thead><tbody>${cat.sources.map(s => {
+document.getElementById('cat').innerHTML = `<thead><tr><th>Reliability</th><th style="min-width:240px">Source and data</th><th style="min-width:200px">Update frequency and access method</th><th style="min-width:170px">Licence</th><th style="min-width:240px">Coverage and verified accessibility</th></tr></thead><tbody>${cat.sources.map(s => {
   const r = reliability(s, s.statusIds.map(id => st[id]));
   return `<tr id="${s.id}">
     <td><span class="grade grade-${r.grade}" title="${r.score != null ? `score ${r.score.toFixed(2)}: ${r.factors.map(f => `${f[0]} ${f[1].toFixed(2)}`).join(', ')}` : 'not integrated'}">${r.grade === 'X' ? '—' : r.grade}</span><div class="tiny faint">${esc(r.label)}</div></td>
-    <td><b>${esc(s.name)}</b><div class="tiny">${esc(s.publisher)}</div><div class="tiny"><a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.url.replace(/^https?:\/\//, '').slice(0, 60))}</a></div><div style="margin-top:.3rem">${chip(s.label)} ${s.integrated ? '<span class="tiny">integrated</span>' : '<span class="tiny faint">not integrated</span>'}</div></td>
-    <td class="small">${esc(s.dataType)}</td>
-    <td class="small">${esc(s.updateFrequency)}</td>
-    <td class="small">${esc(s.api)}</td>
+    <td><b>${esc(s.name)}</b><div class="tiny">${esc(s.publisher)}</div><div class="tiny"><a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.url.replace(/^https?:\/\//, '').slice(0, 60))}</a></div><div class="small muted" style="margin-top:.25rem">${esc(s.dataType)}</div><div style="margin-top:.3rem">${chip(s.label)} ${s.integrated ? '<span class="tiny">integrated</span>' : '<span class="tiny faint">not integrated</span>'}</div></td>
+    <td class="small"><b>${esc(s.updateFrequency)}</b><div class="faint" style="margin-top:.25rem">${esc(s.api)}</div></td>
     <td class="small">${esc(s.licence)}</td>
-    <td class="small">${esc(s.coverage)}</td>
-    <td class="small">${esc(s.verified)}<div class="faint" style="margin-top:.3rem">${esc(s.caveats ?? '')}</div></td>
+    <td class="small"><b>Coverage:</b> ${esc(s.coverage)}<div style="margin-top:.25rem"><b>Verified:</b> ${esc(s.verified)}</div><div class="faint" style="margin-top:.25rem">${esc(s.caveats ?? '')}</div></td>
   </tr>`;
 }).join('')}</tbody>`;
 

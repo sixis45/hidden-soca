@@ -14,7 +14,7 @@ KEYWORDS = {
     "postojna-karst": ["postojna", "divača", "divaca", "sežana", "sezana", "razdrto", "unec", "senožeče", "kozina", "predjama"],
     "ljubljana": ["ljubljana", "lj (", "lj(", "tomačevo", "malence", "kozarje", "zadobrova"],
     "bled": ["bled", "lesce", "zasip", "mlino", "spodnje gorje", "rečica", "vintgar"],
-    "bohinj": ["bohinj", "boh.", "soteska", "nomenj", "ribčev", "stara fužina", "ukanc"],
+    "bohinj": ["bohinj", "boh.", "nomenj", "ribčev", "stara fužina", "ukanc"],
     "kranjska-gora": ["kranjska gora", "podkoren", "rateče", "korensko", "mojstrana", "gozd martuljek", "vršič", "jasna"],
 }
 
