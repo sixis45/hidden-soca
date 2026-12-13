@@ -1,0 +1,210 @@
+{
+  "_note": "Source catalogue. 'verified' records what the automated probes (visitor-intel/data/probe/) actually observed from a GitHub Actions runner on 2026-12-13. 'statusIds' link to entries in site/data/status.json written by every pipeline run. Reliability factors are scored 0–1 and combined in site/js/reliability.js.",
+  "sources": [
+    {
+      "id": "surs-monthly", "name": "SURS — Tourist arrivals and overnight stays by municipality (monthly)",
+      "publisher": "Statistical Office of the Republic of Slovenia (SURS)", "official": true,
+      "url": "https://pxweb.stat.si/SiStatData/pxweb/en/Data/-/2164466S.px",
+      "api": "PxWeb REST API — POST https://pxweb.stat.si/SiStatData/api/v1/en/Data/2164466S.px (json-stat2)",
+      "dataType": "Arrivals and overnight stays in registered accommodation; total / domestic / foreign and 53 source countries",
+      "updateFrequency": "Monthly (about 5–6 weeks after the reference month)", "method": "api",
+      "licence": "SURS open data — free reuse with source attribution (\"Vir: SURS\")", "licenceClarity": 1,
+      "coverage": "All 212 municipalities, 2020-01 → latest month", "label": "historical",
+      "verified": "Accessible. 200 OK, JSON-stat returned; latest period 2026M10.",
+      "statusIds": ["surs-monthly", "surs-countries"], "integrated": true,
+      "caveats": "Counts registered overnight guests only. Day visitors (a large share at Bled, Vintgar, Postojna Cave, Soča gorges) are not included. Small municipalities can have confidential (suppressed) cells."
+    },
+    {
+      "id": "surs-daily", "name": "SURS — Arrivals and overnight stays by municipality (daily, experimental)",
+      "publisher": "SURS", "official": true,
+      "url": "https://pxweb.stat.si/SiStatData/pxweb/en/Data/-/2186103S.px",
+      "api": "PxWeb REST API — POST .../Data/2186103S.px (json-stat2)",
+      "dataType": "Daily arrivals and overnight stays (from the eTurizem guest-registration system)",
+      "updateFrequency": "Weekly; latest day is typically ~7 days old", "method": "api",
+      "licence": "SURS open data — attribution", "licenceClarity": 1,
+      "coverage": "48 tourism municipalities + Slovenia total, 2023-01-01 → latest week. Includes Bled, Bohinj, Bovec, Kobarid, Tolmin, Kranjska Gora, Ljubljana, Postojna, Sežana. Divača is NOT covered.",
+      "label": "historical",
+      "verified": "Accessible. 1,436 days (2023-01-01 → 2026-12-06) at the time of the probe.",
+      "statusIds": ["surs-daily"], "integrated": true,
+      "caveats": "Flagged by SURS as experimental statistics; values may be revised. Closest thing to a near-real-time visitor signal that is openly published — but it is still about a week behind and counts overnight guests only."
+    },
+    {
+      "id": "surs-capacity", "name": "SURS — Accommodation capacity (bedplaces) by municipality",
+      "publisher": "SURS", "official": true,
+      "url": "https://pxweb.stat.si/SiStatData/pxweb/en/Data/-/2164527S.px",
+      "api": "PxWeb REST API", "dataType": "Bedplaces (total, permanent) and accommodation units",
+      "updateFrequency": "Annual", "method": "api", "licence": "SURS open data — attribution", "licenceClarity": 1,
+      "coverage": "All municipalities, 2019 → latest year", "label": "historical",
+      "verified": "Accessible.", "statusIds": ["surs-capacity"], "integrated": true,
+      "caveats": "Used to compute a bed-utilisation ratio (overnight stays ÷ bedplace-days). Not the same as SURS's official occupancy rate."
+    },
+    {
+      "id": "surs-regions", "name": "SURS — Tourism by statistical region (monthly) and occupancy indicators",
+      "publisher": "SURS", "official": true,
+      "url": "https://pxweb.stat.si/SiStatData/pxweb/en/Data/-/2164439S.px",
+      "api": "PxWeb REST API (tables 2164439S, 2164445S)", "dataType": "Arrivals, overnight stays, net bed occupancy in hotels, average length of stay",
+      "updateFrequency": "Monthly", "method": "api", "licence": "SURS open data — attribution", "licenceClarity": 1,
+      "coverage": "12 statistical regions incl. Gorenjska, Goriška, Primorsko-notranjska, Osrednjeslovenska; 2019 → latest", "label": "historical",
+      "verified": "Accessible.", "statusIds": ["surs-regions"], "integrated": true, "caveats": "Region totals, not a sum of the destinations on this site."
+    },
+    {
+      "id": "surs-sentiment", "name": "SURS — Residents' opinion: too many tourists in their municipality (experimental)",
+      "publisher": "SURS", "official": true,
+      "url": "https://pxweb.stat.si/SiStatData/pxweb/en/Data/-/0307304S.px",
+      "api": "PxWeb REST API", "dataType": "Survey shares (%) by statistical region",
+      "updateFrequency": "Annual", "method": "api", "licence": "SURS open data — attribution", "licenceClarity": 1,
+      "coverage": "Statistical regions, 2025", "label": "historical",
+      "verified": "Accessible; one survey year (2025) published.", "statusIds": ["surs-sentiment"], "integrated": true,
+      "caveats": "Perceived crowding, at regional level only. A useful social-carrying-capacity signal, not a visitor count."
+    },
+    {
+      "id": "eurostat", "name": "Eurostat — Tourist accommodation occupancy (tour_occ_*)",
+      "publisher": "Eurostat (European Commission)", "official": true,
+      "url": "https://ec.europa.eu/eurostat/databrowser/view/tour_occ_nim/default/table",
+      "api": "Eurostat dissemination API — https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/{dataset}",
+      "dataType": "Monthly national arrivals/nights; annual nights by NUTS 3 region; cross-country comparison",
+      "updateFrequency": "Monthly (national), annual (NUTS 3)", "method": "api",
+      "licence": "CC BY 4.0 (Eurostat reuse policy)", "licenceClarity": 1,
+      "coverage": "Slovenia national; NUTS 3 SI038, SI041–SI044; AT/HR/IT for comparison", "label": "historical",
+      "verified": "Accessible. 200 OK, JSON-stat.", "statusIds": ["eurostat"], "integrated": true,
+      "caveats": "Same underlying source as SURS (SURS reports to Eurostat), so it is a consistency check and EU comparison, not independent evidence."
+    },
+    {
+      "id": "open-meteo", "name": "Open-Meteo — Current weather (forecast API) and historical archive (ERA5)",
+      "publisher": "Open-Meteo.com", "official": false,
+      "url": "https://open-meteo.com/",
+      "api": "Live: https://api.open-meteo.com/v1/forecast (called from the visitor's browser). History: https://archive-api.open-meteo.com/v1/archive (pipeline)",
+      "dataType": "Current temperature, weather code, precipitation, wind; daily mean/max temperature, precipitation, sunshine since 2020",
+      "updateFrequency": "Live: 15-minute model updates. Archive: daily, ~5-day lag", "method": "api",
+      "licence": "Data CC BY 4.0. Free API for non-commercial use only — a commercial (B2B) product needs an Open-Meteo API subscription or self-hosting", "licenceClarity": 0.8,
+      "coverage": "Global grid; one point per destination", "label": "live",
+      "verified": "Accessible from the runner. Browser calls are CORS-enabled.", "statusIds": ["weather-history"], "integrated": true,
+      "caveats": "Model/reanalysis values for a grid cell, not a station measurement. Mountain valleys can differ from the cell average."
+    },
+    {
+      "id": "arso", "name": "ARSO — Automatic weather station observations",
+      "publisher": "Slovenian Environment Agency (ARSO)", "official": true,
+      "url": "https://meteo.arso.gov.si/uploads/probase/www/observ/surface/text/sl/observationAms_si_latest.xml",
+      "api": "Public XML feed (documented at https://meteo.arso.gov.si/uploads/meteo/help/sl/xml_service.html)",
+      "dataType": "Latest temperature, humidity, wind, sky condition per station",
+      "updateFrequency": "Every 30 minutes at source; captured once per pipeline run on this site", "method": "feed",
+      "licence": "ARSO data may be reused with attribution (see ARSO copyright notice)", "licenceClarity": 0.8,
+      "coverage": "All automatic stations in Slovenia; nearest station per destination", "label": "snapshot",
+      "verified": "Accessible. 200 OK.", "statusIds": ["arso"], "integrated": true,
+      "caveats": "Shown as a timestamped snapshot because the feed is captured by the pipeline, not on page load."
+    },
+    {
+      "id": "osm-parking", "name": "OpenStreetMap — Mapped car parks (amenity=parking)",
+      "publisher": "OpenStreetMap contributors", "official": false,
+      "url": "https://www.openstreetmap.org/",
+      "api": "Overpass API (overpass-api.de, with mirror fallback)", "dataType": "Location, name, capacity tag, fee tag of car parks",
+      "updateFrequency": "Continuous at source; refreshed once per pipeline run", "method": "api",
+      "licence": "ODbL 1.0 — © OpenStreetMap contributors", "licenceClarity": 1,
+      "coverage": "Search radius around each destination", "label": "historical",
+      "verified": "Intermittent: the main Overpass server answered 502 'at capacity' during the first probe; a mirror fallback is built in and the last good copy is kept if all fail.",
+      "statusIds": ["osm-parking"], "integrated": true,
+      "caveats": "Supply, not occupancy. Many car parks have no capacity tag, so tagged capacity understates real supply."
+    },
+    {
+      "id": "lpt", "name": "JP LPT — Ljubljana car park occupancy page",
+      "publisher": "Javno podjetje Ljubljanska parkirišča in tržnice (City of Ljubljana)", "official": true,
+      "url": "https://www.lpt.si/parkirisca/informacije-za-parkiranje/prikaz-zasedenosti-parkirisc",
+      "api": "No API. Public HTML page (no login); robots.txt allows all crawling. Read once per pipeline run.",
+      "dataType": "Free spaces and capacity for daily users per car park/garage, status text",
+      "updateFrequency": "Near-real-time at source (page shows 'last refreshed' time)", "method": "page",
+      "licence": "No open-data licence stated. Used with attribution for a non-commercial public dashboard; ask LPT for a feed/permission before any commercial use", "licenceClarity": 0.3,
+      "coverage": "~30 LPT car parks and garages in Ljubljana", "label": "snapshot",
+      "verified": "Accessible. Values parsed successfully (e.g. 31 car parks).", "statusIds": ["live-lpt"], "integrated": true,
+      "caveats": "Snapshot age depends on the pipeline schedule. Page layout changes will break parsing (the pipeline then reports an error instead of guessing)."
+    },
+    {
+      "id": "tnp-parking", "name": "Triglav National Park — Free parking spots (Vrata, Mangart road, Lepena)",
+      "publisher": "Javni zavod Triglavski narodni park", "official": true,
+      "url": "https://www.tnp.si/en/visiting-park/latest/",
+      "api": "No API. Public HTML pages; read once per pipeline run.",
+      "dataType": "Number of free parking spots at three managed car parks; road closure notices",
+      "updateFrequency": "Near-real-time at source", "method": "page",
+      "licence": "No open-data licence stated; attribution given; ask TNP before commercial use", "licenceClarity": 0.3,
+      "coverage": "Vrata valley (Kranjska Gora), Mangart road and Lepena valley (Bovec / Soča Valley)", "label": "snapshot",
+      "verified": "Accessible. Counters present (e.g. Mangart 89, Vrata 0 with winter road closure).", "statusIds": ["live-tnp-vrata", "live-tnp-mangrt", "live-tnp-lepena"], "integrated": true,
+      "caveats": "Out of season the roads are closed and counters are not meaningful; the closure note is shown alongside."
+    },
+    {
+      "id": "pldp", "name": "DRSI — Annual average daily traffic (PLDP) at counting sites",
+      "publisher": "Slovenian Infrastructure Agency (DRSI), Ministry of Infrastructure", "official": true,
+      "url": "https://podatki.gov.si/dataset/pldp-karte-prometnih-obremenitev",
+      "api": "OPSI CKAN API (package_show) → yearly XLSX download", "dataType": "Average daily vehicles per counting site, by vehicle class",
+      "updateFrequency": "Annual", "method": "download",
+      "licence": "Published on the national open-data portal (OPSI); no specific licence field set — OPSI terms allow free reuse with attribution", "licenceClarity": 0.7,
+      "coverage": "State road network; ~1,000 counting sites", "label": "historical",
+      "verified": "Accessible. Latest file: 2025.", "statusIds": ["pldp"], "integrated": true,
+      "caveats": "Annual averages: show road load, not today's congestion. Motorway sites mostly carry transit traffic."
+    },
+    {
+      "id": "bled-obiskometer", "name": "Turizem Bled — ObiskoMeter (Lake Bled visitor indicator)",
+      "publisher": "Turizem Bled", "official": true,
+      "url": "https://www.bled.si/obiskometer/",
+      "api": "None published. The widget's source code states that copying or reuse without written permission of Turizem Bled is prohibited.",
+      "dataType": "Estimated visitors at Lake Bled in the last hour and today; forecast; stated carrying capacity ~12,000",
+      "updateFrequency": "Hourly (at source)", "method": "none",
+      "licence": "All rights reserved", "licenceClarity": 0,
+      "coverage": "Lake Bled", "label": "unavailable",
+      "verified": "Page is public, but no licensed data access. Not integrated; linked instead.", "statusIds": [], "integrated": false,
+      "caveats": "Best existing near-real-time visitor signal for Bled. Integration requires an agreement with Turizem Bled (natural first B2B partner)."
+    },
+    {
+      "id": "promet-si", "name": "promet.si / NCUP — National traffic information (DARS/DRSI)",
+      "publisher": "DARS / DRSI — National Traffic Management Centre", "official": true,
+      "url": "https://www.ncup.si/en",
+      "api": "DATEX II feeds via the National Access Point (NCUP) — free registration required",
+      "dataType": "Live traffic events, closures, counter data, travel times",
+      "updateFrequency": "Real-time", "method": "none",
+      "licence": "Terms accepted at NCUP registration", "licenceClarity": 0.5,
+      "coverage": "Slovenian motorways and state roads", "label": "unavailable",
+      "verified": "www.promet.si timed out from the (US-based) GitHub runner; b2b.promet.si and opendata.si do not resolve. NCUP site reachable; DATEX II access needs an account.",
+      "statusIds": [], "integrated": false,
+      "caveats": "Highest-value missing source for live congestion. Next step: register at NCUP, store credentials as a GitHub Actions secret, add a DATEX II adapter."
+    },
+    {
+      "id": "opsi-parking", "name": "OPSI — Municipal car park registers (e.g. Mestna občina Ljubljana)",
+      "publisher": "Municipalities via podatki.gov.si", "official": true,
+      "url": "https://podatki.gov.si/dataset?q=parkiri%C5%A1%C4%8Da",
+      "api": "CKAN API, CSV/SHP/ZIP downloads", "dataType": "Static car park lists",
+      "updateFrequency": "Irregular (Ljubljana dataset last modified 2021)", "method": "download",
+      "licence": "OPSI open data", "licenceClarity": 0.7,
+      "coverage": "32 municipalities — none of Bled, Bohinj, Bovec, Kobarid, Tolmin, Kranjska Gora or Postojna publish one", "label": "unavailable",
+      "verified": "Accessible, but no dataset covers the target destinations except Ljubljana; OSM is used instead.", "statusIds": [], "integrated": false,
+      "caveats": "No municipal occupancy feeds were found on OPSI (search 'parkirišča zasedenost' → 0 results)."
+    },
+    {
+      "id": "sto", "name": "Slovenian Tourist Board (STO) — research and analysis",
+      "publisher": "Slovenska turistična organizacija", "official": true,
+      "url": "https://www.slovenia.info/en/business/research-and-analysis",
+      "api": "None — PDF reports and SURS-derived summaries", "dataType": "Reports, surveys, SURS-based summaries",
+      "updateFrequency": "Irregular", "method": "none", "licence": "Not stated", "licenceClarity": 0.2,
+      "coverage": "National / macro-destinations", "label": "unavailable",
+      "verified": "Page accessible; no machine-readable data found.", "statusIds": [], "integrated": false,
+      "caveats": "Its statistics come from SURS, which is integrated directly."
+    },
+    {
+      "id": "tnp-monitoring", "name": "Triglav National Park — Visitor monitoring (automatic counters)",
+      "publisher": "Javni zavod Triglavski narodni park", "official": true,
+      "url": "https://www.tnp.si/en/visiting-park/latest/visitor-monitoring/",
+      "api": "None found", "dataType": "Visitor counter results (reports)",
+      "updateFrequency": "Irregular", "method": "none", "licence": "Not stated", "licenceClarity": 0.2,
+      "coverage": "Selected trails in the national park", "label": "unavailable",
+      "verified": "Page accessible; no machine-readable counter data found in the page.", "statusIds": [], "integrated": false,
+      "caveats": "Counter data exists at TNP; obtaining it would need a data-sharing agreement."
+    },
+    {
+      "id": "google", "name": "Google Maps Platform (Popular Times / traffic)",
+      "publisher": "Google", "official": false, "url": "https://developers.google.com/maps",
+      "api": "Places API has no 'popular times' field; live traffic is only available inside Google-rendered maps",
+      "dataType": "—", "updateFrequency": "—", "method": "none",
+      "licence": "Google Maps Platform Terms prohibit scraping, caching and extracting data for use outside Google Maps", "licenceClarity": 0,
+      "coverage": "—", "label": "unavailable",
+      "verified": "Not used: no permitted API returns visitor or busyness counts; paid usage would also break the zero-cost goal.", "statusIds": [], "integrated": false,
+      "caveats": "Map tiles are OpenStreetMap instead."
+    }
+  ]
+}

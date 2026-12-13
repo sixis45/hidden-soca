@@ -17,7 +17,7 @@ export async function fetchWeatherHistory(destinations) {
 
 const tag = (block, name) => { const m = block.match(new RegExp(`<${name}>([^<]*)</${name}>`)); return m ? m[1].trim() : null; };
 export async function fetchArso(destinations) {
-  const xml = await http('https://meteo.arso.gov.si/uploads/probase/www/observ/surface/text/en/observation_si_latest.xml', { as: 'text' });
+  const xml = await http('https://meteo.arso.gov.si/uploads/probase/www/observ/surface/text/sl/observationAms_si_latest.xml', { as: 'text' });
   const stations = [...xml.matchAll(/<metData>([\s\S]*?)<\/metData>/g)].map(([, b]) => ({
     id: tag(b, 'domain_meteosiId'), name: tag(b, 'domain_longTitle') ?? tag(b, 'domain_title'), lat: +tag(b, 'domain_lat'), lon: +tag(b, 'domain_lon'), alt: +tag(b, 'domain_altitude'),
     valid: tag(b, 'tsValid_issued_UTC') ?? tag(b, 'tsValid_issued'), t: num(tag(b, 't')), rh: num(tag(b, 'rh')), wind: num(tag(b, 'ff_val')),

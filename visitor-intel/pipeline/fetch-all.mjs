@@ -6,7 +6,7 @@ import { fetchSurs } from './sources/surs.mjs';
 import { fetchEurostat } from './sources/eurostat.mjs';
 import { fetchWeatherHistory, fetchArso } from './sources/weather.mjs';
 import { fetchOsmParking } from './sources/osm.mjs';
-import { fetchLiveParking, fetchTnpMonitoring } from './sources/live-parking.mjs';
+import { fetchLiveParking } from './sources/live-parking.mjs';
 import { join } from 'node:path';
 
 const only = process.argv[2]?.split(',');
@@ -18,7 +18,6 @@ const jobs = {
   arso: () => fetchArso(destinations),
   osm: () => fetchOsmParking(destinations),
   live: () => fetchLiveParking(),
-  tnp: () => fetchTnpMonitoring(),
 };
 const prev = await readJson(join(OUT_DIR, 'status.json'), { sources: {} });
 const status = { generatedAt: new Date().toISOString(), sources: { ...prev.sources } };

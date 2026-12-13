@@ -35,7 +35,7 @@ export async function fetchLiveParking() {
     if (!lots.length) throw new Error('page structure changed: no car parks parsed');
     const withNums = lots.filter(l => l.capacity);
     out.sources.lpt = { label: 'Ljubljana — LPT public car parks', url: LPT_URL, dest: 'ljubljana', publisherTime: updated, lots,
-      totals: { free: withNums.reduce((a, l) => a + l.free, 0), capacity: withNums.reduce((a, l) => a + l.capacity, 0), reporting: withNums.length, full: lots.filter(l => /Zasedeno|Polno/.test(l.status)).length } };
+      totals: { free: withNums.reduce((a, l) => a + l.free, 0), capacity: withNums.reduce((a, l) => a + l.capacity, 0), reporting: withNums.length, noNumbers: lots.filter(l => l.capacity == null).length } };
     status.push({ id: 'live-lpt', ok: true, records: lots.length });
   } catch (e) { out.sources.lpt = { error: String(e.message), url: LPT_URL, dest: 'ljubljana' }; status.push({ id: 'live-lpt', ok: false, error: String(e.message) }); }
 
@@ -43,7 +43,12 @@ export async function fetchLiveParking() {
     try {
       const text = stripTags(await http(cfg.url, { as: 'text' }));
       const free = text.match(/Free parking spots\s*(\d+)/i);
-      if (!free) throw new Error('no "Free parking spots" counter found');
+      if (!free) {
+        // Not an error: TNP only shows the counter for car parks it currently monitors (seasonal).
+        out.sources[id] = { label: `TNP — ${cfg.name}`, url: cfg.url, dest: cfg.dest, lat: cfg.lat, lon: cfg.lon, free: null, unavailable: true, note: 'TNP page currently shows no free-spots counter for this car park.' };
+        status.push({ id: `live-${id}`, ok: true, records: 0, detail: 'no counter published right now' });
+        continue;
+      }
       const after = text.slice(text.indexOf(free[0]) + free[0].length, text.indexOf(free[0]) + free[0].length + 260);
       const closure = after.match(/[^.]*\b(closed|closure)\b[^.]*\./i)?.[0]?.trim() ?? null;
       out.sources[id] = { label: `TNP — ${cfg.name}`, url: cfg.url, dest: cfg.dest, lat: cfg.lat, lon: cfg.lon, free: +free[1], note: closure };
@@ -52,24 +57,4 @@ export async function fetchLiveParking() {
   }
   await writeJson('live-parking.json', out);
   return status;
-}
-
-// TNP visitor-monitoring pages (automatic visitor counters in the national park).
-export async function fetchTnpMonitoring() {
-  const base = 'https://www.tnp.si/en/visiting-park/latest/visitor-monitoring/';
-  const html = await http(base, { as: 'text' });
-  const links = [...new Set([...html.matchAll(/href="([^"]*visitor-monitoring\/monitoring-details\/\d+\/?)"/g)].map(m => new URL(m[1], base).href))];
-  const pages = [];
-  for (const u of links.slice(0, 40)) {
-    try {
-      const h = await http(u, { as: 'text' });
-      const t = stripTags(h);
-      const title = h.match(/<h1[^>]*>([\s\S]*?)<\/h1>/)?.[1]?.replace(/<[^>]+>/g, '').trim();
-      const i = t.search(/visitor|counter|obisk|števec/i);
-      pages.push({ url: u, title, text: t.slice(Math.max(0, i - 200), i + 1500), images: [...h.matchAll(/<img[^>]*src="([^"]+)"/g)].map(m => m[1]).filter(s => !/logo|icon|t_parks/i.test(s)).slice(0, 6), iframes: [...h.matchAll(/<iframe[^>]*src="([^"]+)"/g)].map(m => m[1]) });
-    } catch (e) { pages.push({ url: u, error: String(e.message) }); }
-  }
-  const t = stripTags(html);
-  await writeJson('tnp-monitoring.json', { url: base, fetchedAt: new Date().toISOString(), intro: t.slice(t.search(/monitoring/i), t.search(/monitoring/i) + 2000), pages });
-  return [{ id: 'tnp-monitoring', ok: true, records: pages.length }];
 }

@@ -4,6 +4,10 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+  # Visitor Intel: redeploy every 30 min in daytime (CET) so the parking/ARSO
+  # snapshots stay fresh. Statistics are refreshed separately (visitor-intel-data.yml).
+  schedule:
+    - cron: '7,37 5-21 * * *'
 
 permissions:
   contents: read
@@ -27,6 +31,12 @@ jobs:
         env:
           BASE_PATH: /hidden-soca
           SITE_URL: https://sixis45.github.io
+      # Visitor Intel dashboard (static, no build step) -> /intel/
+      - name: Refresh live snapshots (parking, ARSO)
+        continue-on-error: true
+        run: node visitor-intel/pipeline/fetch-all.mjs live,arso
+      - name: Add Visitor Intel to the site
+        run: cp -r visitor-intel/site dist/intel
       - uses: actions/upload-pages-artifact@v3
         with:
           path: ./dist

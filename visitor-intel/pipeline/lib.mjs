@@ -35,7 +35,7 @@ export async function writeJson(name, data) {
   return p;
 }
 export async function loadDestinations() {
-  return (await readJson(join(ROOT, 'config', 'destinations.json'))).destinations;
+  return (await readJson(join(ROOT, 'site', 'config', 'destinations.json'))).destinations;
 }
 
 // Minimal JSON-stat 2.0 reader: returns get(coords) where coords maps dimension id -> category code.
