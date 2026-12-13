@@ -1,0 +1,45 @@
+name: Visitor Intel — data refresh
+
+on:
+  schedule:
+    - cron: '17 5 * * *'   # daily; statistical sources change monthly at most
+  workflow_dispatch:
+    inputs:
+      probe:
+        description: 'Also run the source-accessibility probe'
+        type: boolean
+        default: false
+  push:
+    branches: ['claude/**']
+    paths: ['visitor-intel/pipeline/**', '.github/workflows/visitor-intel-data.yml']
+
+permissions:
+  contents: write
+
+concurrency:
+  group: visitor-intel-data
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Probe sources
+        if: github.event_name == 'push' || inputs.probe
+        run: node visitor-intel/pipeline/probe.mjs
+      - name: Fetch datasets
+        run: |
+          if [ -f visitor-intel/pipeline/fetch-all.mjs ]; then node visitor-intel/pipeline/fetch-all.mjs; fi
+      - name: Commit refreshed data
+        run: |
+          git config user.name "visitor-intel-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add visitor-intel/data visitor-intel/site/data 2>/dev/null || true
+          if git diff --cached --quiet; then echo "No data changes"; exit 0; fi
+          git commit -m "data: refresh visitor-intel datasets [skip ci]"
+          for i in 1 2 3; do git pull --rebase && git push && break; sleep 5; done
