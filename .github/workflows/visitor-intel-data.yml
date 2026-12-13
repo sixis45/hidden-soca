@@ -29,12 +29,19 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
       - name: Probe sources
-        if: github.event_name == 'push' || inputs.probe
-        run: node visitor-intel/pipeline/probe3.mjs
+        if: inputs.probe
+        run: node visitor-intel/pipeline/probe.mjs
       - name: Fetch datasets
+        run: node visitor-intel/pipeline/fetch-all.mjs
+      - name: Traffic counts (PLDP spreadsheet)
+        continue-on-error: true
         run: |
-          if [ -f visitor-intel/pipeline/fetch-all.mjs ]; then node visitor-intel/pipeline/fetch-all.mjs; fi
+          pip install --quiet openpyxl
+          python3 -I visitor-intel/pipeline/sources/pldp.py visitor-intel/site/data
       - name: Commit refreshed data
         run: |
           git config user.name "visitor-intel-bot"
