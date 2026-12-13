@@ -9,9 +9,6 @@ on:
         description: 'Also run the source-accessibility probe'
         type: boolean
         default: false
-  push:
-    branches: ['claude/**']
-    paths: ['visitor-intel/pipeline/**', '.github/workflows/visitor-intel-data.yml']
 
 permissions:
   contents: write
