@@ -16,7 +16,7 @@ let weather = null, weatherErr = null;
 
 // ---------- map ----------
 const map = L.map('map', { scrollWheelZoom: false, zoomSnap: 0.25 }).fitBounds([[45.62, 13.45], [46.55, 14.65]]);
-L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 18, attribution: '© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors' }).addTo(map);
+L.tileLayer('https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png', { maxZoom: 19, subdomains: 'abcd', attribution: '© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors © <a href="https://carto.com/attributions">CARTO</a>' }).addTo(map);
 map.on('focus', () => map.scrollWheelZoom.enable());
 const destLayer = L.layerGroup().addTo(map);
 const parkingLayer = L.layerGroup();
@@ -39,11 +39,13 @@ function renderMap() {
     const it = intensityFor(d);
     const color = it?.intensity?.hex ?? '#cfccc3';
     const s = monthSummary(d, data);
-    const radius = d.regionLevel ? 34 : 12 + Math.min(16, Math.sqrt((s?.rolling12 ?? 0) / 4000));
+    const k = innerWidth < 700 ? 0.6 : 1;
+    const radius = d.regionLevel ? 34 : (8 + Math.min(14, Math.sqrt((s?.rolling12 ?? 0) / 5000))) * k;
     const m = d.regionLevel
       ? L.circle([d.lat, d.lon], { radius: 26000, color, weight: 1.5, dashArray: '6 6', fill: true, fillOpacity: 0.04 })
       : L.circleMarker([d.lat, d.lon], { radius, color: '#fff', weight: 2, fillColor: color, fillOpacity: 0.92 });
-    m.bindTooltip(d.short, { permanent: !d.regionLevel, direction: 'right', offset: [radius / 2 + 2, 0], className: 'dest-label' });
+    if (!d.regionLevel) L.circleMarker([d.lat, d.lon], { radius: radius + 7, stroke: false, fillColor: color, fillOpacity: 0.18, interactive: false }).addTo(destLayer);
+    m.bindTooltip(d.short, { permanent: !d.regionLevel, direction: 'right', offset: [radius + 4, 0], className: 'dest-label' });
     m.bindPopup(() => popupHtml(d, it, s), { maxWidth: 300 });
     m.addTo(destLayer);
   }
@@ -102,7 +104,7 @@ function renderList() {
     const live = Object.values(data.live?.sources ?? {}).filter(x => x.dest === d.id && !x.error);
     const wx = w ? `<span class="wx" title="Open-Meteo, fetched ${dateTimeLabel(w.fetchedAt)}">${wmo(w.weather_code).icon} <b>${fmt(w.temperature_2m, 1)}°C</b> ${chip('live')}</span>`
       : data.arso?.nearest?.[d.id]?.t != null ? `<span class="wx">${fmt(data.arso.nearest[d.id].t)}°C at ${esc(data.arso.nearest[d.id].name)} ${chip('snapshot')}</span>` : '';
-    return `<a class="card dest" href="destination.html?id=${d.id}">
+    return `<a class="card dest" style="--dest-color:${it?.intensity?.hex ?? '#cfccc3'}" href="destination.html?id=${d.id}">
       <div class="dest-name"><span class="swatch" style="background:${it?.intensity?.hex ?? '#cfccc3'}"></span>${esc(d.name)}</div>
       <div class="dest-int">${it?.intensity ? `<b>${it.intensity.label}</b>${it.kind === 'estimate' ? 'estimate' : it.regionMonthly ? monthLabel(it.month) : dateLabel(it.date)}` : '<b>—</b>no daily data'}</div>
       <div class="dest-meta">
@@ -110,9 +112,37 @@ function renderList() {
         ${wx}
         ${live.filter(x => !x.unavailable).map(x => x.free != null ? `<span>P ${esc(x.label.replace(/^TNP — /, ''))}: <b>${x.free}</b> free ${chip('snapshot')}</span>` : x.totals ? `<span>LPT: <b>${fmt(x.totals.free)}</b> / ${fmt(x.totals.capacity)} free ${chip('snapshot')}</span>` : '').join('')}
       </div>
+      ${sparkline(d)}
       ${it?.pct != null ? `<div class="bar" title="Percentile within own history: ${pct(it.pct)}"><i style="width:${Math.max(3, it.pct * 100)}%;background:${it.intensity.hex}"></i></div>` : ''}
     </a>`;
   }).join('');
+}
+
+function sparkline(d) {
+  const m = monthlyFor(d, data); if (!m) return '';
+  const e = lastIndex(m.nights.total), s0 = Math.max(0, e - 24);
+  const v = m.nights.total.slice(s0, e + 1);
+  const max = Math.max(...v.filter(x => x != null)), W = 300, H = 34;
+  const pts = v.map((y, i) => y == null ? null : [i / (v.length - 1) * W, H - 3 - (y / max) * (H - 6)]).filter(Boolean);
+  const path = pts.map((p, i) => `${i ? 'L' : 'M'}${p[0].toFixed(1)},${p[1].toFixed(1)}`).join('');
+  const last = pts.at(-1);
+  return `<div class="spark" aria-hidden="true"><svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="none"><path d="${path} L${W},${H} L0,${H} Z" fill="rgba(37,125,224,.10)"/><path d="${path}" fill="none" stroke="#257de0" stroke-width="1.6" vector-effect="non-scaling-stroke"/><circle cx="${last[0]}" cy="${last[1]}" r="2.6" fill="#f47230"/></svg><span class="tiny faint">${monthLabel(m.months[s0])} – ${monthLabel(m.months[e])}</span></div>`;
+}
+
+function renderHeroStats() {
+  const nat = data.monthly?.series?.['0'];
+  const i = nat ? lastIndex(nat.nights.total) : -1;
+  const yoy = i >= 12 && nat.nights.total[i - 12] ? nat.nights.total[i] / nat.nights.total[i - 12] - 1 : null;
+  const ranked = D.filter(d => !d.regionLevel).map(d => ({ d, it: latestDayIntensity(d, data) })).filter(x => x.it).sort((a, b) => b.it.pct - a.it.pct);
+  const top = ranked[0];
+  const lpt = data.live?.sources?.lpt;
+  const st = Object.values(data.status?.sources ?? {});
+  document.getElementById('hero-stats').innerHTML = [
+    nat ? `<div class="hstat"><div class="k"><span>Overnight stays in Slovenia, ${monthLabel(data.monthly.months[i])}</span>${chip('historical')}</div><div class="v">${fmtCompact(nat.nights.total[i])}</div><div class="s"><span class="${deltaClass(yoy)}">${signedPct(yoy)}</span> vs. a year earlier</div></div>` : '',
+    top ? `<div class="hstat"><div class="k"><span>Busiest vs. its own norm</span>${chip('historical')}</div><div class="v">${esc(top.d.name)}</div><div class="s">${top.it.intensity.label} on ${dateLabel(top.it.date)} · ${pct(top.it.pct)} percentile</div></div>` : '',
+    lpt?.totals ? `<div class="hstat"><div class="k"><span>Free spaces, Ljubljana LPT car parks</span>${chip('snapshot')}</div><div class="v">${fmt(lpt.totals.free)}</div><div class="s">of ${fmt(lpt.totals.capacity)} · captured ${ageLabel(data.live.fetchedAt)}</div></div>` : '',
+    `<div class="hstat"><div class="k"><span>Data sources online</span></div><div class="v">${st.filter(x => x.ok).length}<span style="font-size:1rem;opacity:.7"> / ${st.length}</span></div><div class="s"><a href="sources.html">Reliability and limitations →</a></div></div>`,
+  ].join('');
 }
 
 // ---------- live parking cards ----------
@@ -175,5 +205,5 @@ function renderNational() {
   document.getElementById('chart-season').closest('.card').insertAdjacentHTML('beforeend', tableView(['Destination', 'Jul–Aug share'], rows.map(r => [esc(r.name), pct(r.share, 1)])));
 }
 
-renderMap(); renderList(); renderLiveParking(); renderLiveLayer(); renderNational();
+renderHeroStats(); renderMap(); renderList(); renderLiveParking(); renderLiveLayer(); renderNational();
 liveWeather(D).then(w => { weather = w; renderList(); }).catch(e => { weatherErr = e; console.warn('Live weather unavailable', e); renderList(); });

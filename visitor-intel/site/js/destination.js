@@ -37,14 +37,19 @@ if (m && beds) {
 const kpi = (label, value, sub, kind) => `<div class="card kpi"><div class="label"><span>${label}</span>${chip(kind)}</div><div class="value">${value}</div><div class="sub">${sub}</div></div>`;
 const intensitySwatch = it => it?.intensity ? `<span class="swatch" style="background:${it.intensity.hex}"></span>` : '';
 
-main.innerHTML = `
+document.getElementById('dest-band').innerHTML = `
   <nav class="breadcrumb" aria-label="Breadcrumb"><a href="index.html">Map</a> / ${esc(d.name)}</nav>
-  <div class="hero">
-    <div style="max-width:760px"><h1>${esc(d.name)}</h1><p class="muted">${esc(d.blurb)}</p>
-      <p class="small faint">${d.regionLevel ? 'Statistical region (SURS)' : `Municipalities: ${d.municipalities.map(x => esc(x.name)).join(', ')}`}</p></div>
+  <div class="hero" style="margin:0">
+    <div style="max-width:780px"><div class="eyebrow">${d.regionLevel ? 'Statistical region' : 'Destination'}</div><h1>${esc(d.name)}</h1><p class="lede">${esc(d.blurb)}</p>
+      <p class="small" style="color:rgba(255,255,255,.6)">${d.regionLevel ? 'SURS statistical region' : `Municipalities: ${d.municipalities.map(x => esc(x.name)).join(', ')}`}</p>
+      <div class="kicker">
+        ${latest?.intensity ? `<span class="badge-int"><i style="background:${latest.intensity.hex}"></i>${latest.intensity.label} · ${d.regionLevel ? monthLabel(latest.month) : dateLabel(latest.date)}</span>${chip('historical')}` : ''}
+        ${typical?.intensity ? `<span class="badge-int"><i style="background:${typical.intensity.hex}"></i>Typically ${typical.intensity.label.toLowerCase()} today</span>${chip('estimate')}` : ''}
+      </div></div>
     <nav class="pill-nav" aria-label="Destinations">${data.destinations.map(x => `<a href="destination.html?id=${x.id}" ${x.id === d.id ? 'aria-current="page"' : ''}>${esc(x.short)}</a>`).join('')}</nav>
-  </div>
+  </div>`;
 
+main.innerHTML = `
   <div class="kpis">
     ${latest ? kpi(d.regionLevel ? 'Latest month vs. history' : 'Latest recorded day', `${intensitySwatch(latest)}${latest.intensity.label}`,
       d.regionLevel ? `${fmt(latest.nights)} overnight stays in ${monthLabel(latest.month)} · ${pct(latest.pct)} percentile of months`
@@ -291,7 +296,7 @@ if (data.sentiment) {
 // OSM mini map
 if (osm.length && document.getElementById('osm-map')) {
   const mm = L.map('osm-map', { scrollWheelZoom: false });
-  L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 18, attribution: '© OpenStreetMap contributors' }).addTo(mm);
+  L.tileLayer('https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png', { maxZoom: 19, subdomains: 'abcd', attribution: '© OpenStreetMap contributors © CARTO' }).addTo(mm);
   const pts = osm.map(p => L.circleMarker([p.lat, p.lon], { radius: p.capacity ? Math.min(10, 3 + Math.sqrt(p.capacity) / 3) : 3, color: '#0f4a96', weight: 1.5, fillColor: p.fee === 'yes' ? '#f47230' : '#ffffff', fillOpacity: .9 })
     .bindPopup(`<b>${esc(p.name ?? 'Car park')}</b><br>Capacity: ${p.capacity ?? 'not tagged'} · Fee: ${esc(p.fee ?? 'unknown')}`));
   const g = L.featureGroup(pts).addTo(mm);
