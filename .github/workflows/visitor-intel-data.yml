@@ -31,7 +31,7 @@ jobs:
           node-version: 22
       - name: Probe sources
         if: github.event_name == 'push' || inputs.probe
-        run: node visitor-intel/pipeline/probe2.mjs
+        run: node visitor-intel/pipeline/probe3.mjs
       - name: Fetch datasets
         run: |
           if [ -f visitor-intel/pipeline/fetch-all.mjs ]; then node visitor-intel/pipeline/fetch-all.mjs; fi
