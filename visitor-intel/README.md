@@ -45,7 +45,7 @@ GitHub Actions (cron)                         GitHub Pages (static)
  │    pipeline/fetch-all.mjs  (Node 22, no deps)
  │    pipeline/sources/pldp.py (openpyxl)
  └─ deploy.yml  every 30 min 06–22 CET ─────▶  /hidden-soca/intel/  (+ fresh parking/ARSO snapshot)
-Browser ──▶ api.open-meteo.com (live weather), basemaps.cartocdn.com (map tiles)
+Browser ──▶ api.open-meteo.com (live weather), tile.openstreetmap.org (map tiles)
 ```
 
 - No framework, no build step, no database, no accounts. Leaflet 1.9.4, Chart.js 4 and the Inter font are vendored in

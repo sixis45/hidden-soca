@@ -2,7 +2,7 @@ name: Visitor Intel — data refresh
 
 on:
   schedule:
-    - cron: '17 5 * * *'   # daily; statistical sources change monthly at most
+    - cron: '23 4 * * *'   # daily; statistical sources change monthly at most
   workflow_dispatch:
     inputs:
       probe:

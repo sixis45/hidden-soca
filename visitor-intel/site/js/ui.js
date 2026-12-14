@@ -48,7 +48,7 @@ export function setUpdated(status) {
 export const footer = () => `<footer class="footer">
   Data: <a href="https://www.stat.si/">SURS</a> (Vir: SURS) · <a href="https://ec.europa.eu/eurostat">Eurostat</a> (CC BY 4.0) · Weather <a href="https://open-meteo.com/">Open-Meteo</a> (CC BY 4.0) and <a href="https://meteo.arso.gov.si/">ARSO</a> ·
   Parking <a href="https://www.lpt.si/">JP LPT</a>, <a href="https://www.tnp.si/">Triglav National Park</a> · Traffic counts <a href="https://podatki.gov.si/dataset/pldp-karte-prometnih-obremenitev">DRSI via OPSI</a> ·
-  Map data © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a> (ODbL), basemap © <a href="https://carto.com/attributions">CARTO</a>, font Inter (OFL).
+  Map data © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a> (ODbL), font Inter (OFL).
   No visitor counts on this site are invented: every figure is labelled Live, Snapshot, Historical, Estimate or Unavailable. <a href="sources.html">Full source list and limitations →</a>
 </footer>`;
 const CHIP_SHORT = { live: 'fetched by your browser just now', snapshot: 'captured by the data pipeline at the time shown', historical: 'official statistics for a past period', estimate: 'calculated from history, not measured', unavailable: 'no open, permitted source exists' };

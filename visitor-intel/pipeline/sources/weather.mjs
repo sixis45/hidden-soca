@@ -16,21 +16,40 @@ export async function fetchWeatherHistory(destinations) {
 }
 
 const tag = (block, name) => { const m = block.match(new RegExp(`<${name}>([^<]*)</${name}>`)); return m ? m[1].trim() : null; };
+const ARSO_FEEDS = [
+  'https://meteo.arso.gov.si/uploads/probase/www/observ/surface/text/sl/observationAms_si_latest.xml', // all automatic stations
+  'https://meteo.arso.gov.si/uploads/probase/www/observ/surface/text/en/observation_si_latest.xml',   // main stations (hourly)
+];
+const MAX_KM = 25;     // beyond this a station does not describe the destination
+const MAX_ALT_DIFF = 500; // m — skips mountain-top stations (e.g. Kanin, Kredarica) for valley towns
+
 export async function fetchArso(destinations) {
-  const xml = await http('https://meteo.arso.gov.si/uploads/probase/www/observ/surface/text/sl/observationAms_si_latest.xml', { as: 'text' });
-  const stations = [...xml.matchAll(/<metData>([\s\S]*?)<\/metData>/g)].map(([, b]) => ({
-    id: tag(b, 'domain_meteosiId'), name: tag(b, 'domain_longTitle') ?? tag(b, 'domain_title'), lat: +tag(b, 'domain_lat'), lon: +tag(b, 'domain_lon'), alt: +tag(b, 'domain_altitude'),
-    valid: tag(b, 'tsValid_issued_UTC') ?? tag(b, 'tsValid_issued'), t: num(tag(b, 't')), rh: num(tag(b, 'rh')), wind: num(tag(b, 'ff_val')),
-    sky: tag(b, 'nn_shortText'), wx: tag(b, 'wwsyn_shortText'), rain: num(tag(b, 'rr_val')),
-  })).filter(s => Number.isFinite(s.lat));
+  const byName = new Map();
+  const errors = [];
+  for (const url of ARSO_FEEDS) {
+    let xml;
+    try { xml = await http(url, { as: 'text' }); } catch (e) { errors.push(String(e.message)); continue; }
+    for (const [, b] of xml.matchAll(/<metData>([\s\S]*?)<\/metData>/g)) {
+      const st = {
+        id: tag(b, 'domain_meteosiId'), name: tag(b, 'domain_longTitle') ?? tag(b, 'domain_title'), lat: +tag(b, 'domain_lat'), lon: +tag(b, 'domain_lon'), alt: +tag(b, 'domain_altitude'),
+        valid: tag(b, 'tsValid_issued_UTC') ?? tag(b, 'tsValid_issued'), t: num(tag(b, 't')), rh: num(tag(b, 'rh')), wind: num(tag(b, 'ff_val')),
+        sky: tag(b, 'nn_shortText'), wx: tag(b, 'wwsyn_shortText'), rain: num(tag(b, 'rr_val')),
+      };
+      if (!Number.isFinite(st.lat) || st.t == null) continue;
+      const key = `${st.lat.toFixed(2)},${st.lon.toFixed(2)}`;
+      if (!byName.has(key)) byName.set(key, st);
+    }
+  }
+  const stations = [...byName.values()];
+  if (!stations.length) throw new Error(`no ARSO observations: ${errors.join(' | ')}`);
   const nearest = {};
   for (const d of destinations) {
     const p = d.weatherPoint;
-    const best = stations.map(s => ({ s, km: haversine(p.lat, p.lon, s.lat, s.lon) })).sort((a, b) => a.km - b.km)[0];
+    const best = stations.map(s => ({ s, km: haversine(p.lat, p.lon, s.lat, s.lon) })).filter(x => x.km <= MAX_KM && (p.elev == null || !Number.isFinite(x.s.alt) || Math.abs(x.s.alt - p.elev) <= MAX_ALT_DIFF)).sort((a, b) => a.km - b.km)[0];
     if (best) nearest[d.id] = { ...best.s, distanceKm: round(best.km, 1) };
   }
-  await writeJson('arso-now.json', { source: 'ARSO — Slovenian Environment Agency, automatic station observations', fetchedAt: new Date().toISOString(), stationCount: stations.length, nearest, stations });
-  return [{ id: 'arso', ok: true, records: stations.length }];
+  await writeJson('arso-now.json', { source: 'ARSO — Slovenian Environment Agency, automatic station observations', fetchedAt: new Date().toISOString(), stationCount: stations.length, maxDistanceKm: MAX_KM, nearest, stations });
+  return [{ id: 'arso', ok: true, records: stations.length, detail: `${Object.keys(nearest).length}/${destinations.length} destinations have a station within ${MAX_KM} km` }];
 }
 const num = v => v == null || v === '' ? null : Number.isFinite(+v) ? +v : null;
 export function haversine(a1, o1, a2, o2) {

@@ -23,8 +23,9 @@ with the public site.
 ## Licence gates before charging money
 
 - **Open-Meteo**: free API is non-commercial only → buy an API plan or self-host the open-source server.
-- **Basemap tiles**: the dashboard uses CARTO Voyager raster tiles (free for non-commercial use within
-  CARTO's limits) → for a paid product, buy a CARTO/MapTiler plan or self-host vector tiles (e.g. Protomaps).
+- **Basemap tiles**: the dashboard uses the OpenStreetMap Foundation's standard tiles, which its tile usage
+  policy allows for light use only (CARTO's keyless basemaps now require an API key) → for a paid or
+  high-traffic product, buy a tile plan (MapTiler, Stadia, CARTO) or self-host vector tiles (e.g. Protomaps).
 - **LPT and TNP parking pages**: no open licence → obtain written permission or a feed.
 - **Bled ObiskoMeter**: all rights reserved → partnership with Turizem Bled.
 - **SURS, Eurostat, ARSO, DRSI/OPSI, OSM data (ODbL)**: commercial reuse allowed with attribution
