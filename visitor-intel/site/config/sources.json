@@ -141,18 +141,6 @@
       "caveats": "Annual averages: show road load, not today's congestion. Motorway sites mostly carry transit traffic."
     },
     {
-      "id": "bled-obiskometer", "name": "Turizem Bled — ObiskoMeter (Lake Bled visitor indicator)",
-      "publisher": "Turizem Bled", "official": true,
-      "url": "https://www.bled.si/obiskometer/",
-      "api": "None published. The widget's source code states that copying or reuse without written permission of Turizem Bled is prohibited.",
-      "dataType": "Estimated visitors at Lake Bled in the last hour and today; forecast; stated carrying capacity ~12,000",
-      "updateFrequency": "Hourly (at source)", "method": "none",
-      "licence": "All rights reserved", "licenceClarity": 0,
-      "coverage": "Lake Bled", "label": "unavailable",
-      "verified": "Page is public, but no licensed data access. Not integrated; linked instead.", "statusIds": [], "integrated": false,
-      "caveats": "Best existing near-real-time visitor signal for Bled. Integration requires an agreement with Turizem Bled (natural first B2B partner)."
-    },
-    {
       "id": "promet-si", "name": "promet.si / NCUP — National traffic information (DARS/DRSI)",
       "publisher": "DARS / DRSI — National Traffic Management Centre", "official": true,
       "url": "https://www.ncup.si/en",

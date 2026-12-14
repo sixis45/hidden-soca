@@ -32,7 +32,7 @@ pipeline at a stated time) · `Historical` (official statistics for a past perio
 | Triglav National Park pages | Free spots at Vrata, Mangart road (Lepena when shown) | Snapshot |
 | DRSI PLDP via OPSI | Annual average daily traffic at counting sites | Historical |
 
-**Not available / not integrated:** real-time visitor counts anywhere; day visitors; Bled ObiskoMeter
+**Not available / not integrated:** real-time visitor counts anywhere; day visitors
 (all rights reserved — linked only); live traffic (NCUP DATEX II needs registration; promet.si did not
 answer automated requests); parking occupancy for Bled, Bohinj, Kranjska Gora, Bovec, Kobarid, Tolmin,
 Postojna; attraction ticketing; Google Popular Times (no permitted API).

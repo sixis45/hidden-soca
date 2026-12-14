@@ -42,9 +42,8 @@
       "weatherPoint": {"lat": 46.3683, "lon": 14.1146, "label": "Bled", "elev": 480},
       "parkingSearch": [{"lat": 46.3640, "lon": 14.0990, "r": 2500}],
       "liveParking": [],
-      "external": [{"label": "Bled ObiskoMeter (Turizem Bled) — official visitor-level indicator", "url": "https://www.bled.si/obiskometer/"}],
       "region": "09",
-      "blurb": "Lake Bled is Slovenia's most-visited Alpine site. Turizem Bled runs its own visitor indicator (ObiskoMeter) with a stated carrying capacity of about 12,000 visitors."
+      "blurb": "Lake Bled is Slovenia's most-visited Alpine site, with heavy day-trip traffic that overnight statistics do not capture."
     },
     {
       "id": "bohinj", "name": "Bohinj", "short": "Bohinj",
