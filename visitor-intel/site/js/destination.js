@@ -296,7 +296,7 @@ if (data.sentiment) {
 // OSM mini map
 if (osm.length && document.getElementById('osm-map')) {
   const mm = L.map('osm-map', { scrollWheelZoom: false });
-  L.tileLayer('https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png', { maxZoom: 19, subdomains: 'abcd', attribution: '© OpenStreetMap contributors © CARTO' }).addTo(mm);
+  L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 19, attribution: '© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors' }).addTo(mm);
   const pts = osm.map(p => L.circleMarker([p.lat, p.lon], { radius: p.capacity ? Math.min(10, 3 + Math.sqrt(p.capacity) / 3) : 3, color: '#0f4a96', weight: 1.5, fillColor: p.fee === 'yes' ? '#f47230' : '#ffffff', fillOpacity: .9 })
     .bindPopup(`<b>${esc(p.name ?? 'Car park')}</b><br>Capacity: ${p.capacity ?? 'not tagged'} · Fee: ${esc(p.fee ?? 'unknown')}`));
   const g = L.featureGroup(pts).addTo(mm);

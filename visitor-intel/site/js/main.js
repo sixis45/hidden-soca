@@ -16,7 +16,7 @@ let weather = null, weatherErr = null;
 
 // ---------- map ----------
 const map = L.map('map', { scrollWheelZoom: false, zoomSnap: 0.25 }).fitBounds([[45.62, 13.45], [46.55, 14.65]]);
-L.tileLayer('https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png', { maxZoom: 19, subdomains: 'abcd', attribution: '© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors © <a href="https://carto.com/attributions">CARTO</a>' }).addTo(map);
+L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 19, attribution: '© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors' }).addTo(map);
 map.on('focus', () => map.scrollWheelZoom.enable());
 const destLayer = L.layerGroup().addTo(map);
 const parkingLayer = L.layerGroup();

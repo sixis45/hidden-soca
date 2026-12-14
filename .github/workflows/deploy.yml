@@ -7,7 +7,7 @@ on:
   # Visitor Intel: redeploy every 30 min in daytime (CET) so the parking/ARSO
   # snapshots stay fresh. Statistics are refreshed separately (visitor-intel-data.yml).
   schedule:
-    - cron: '7,37 5-21 * * *'
+    - cron: '11,41 5-21 * * *'
 
 permissions:
   contents: read
