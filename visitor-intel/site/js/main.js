@@ -165,7 +165,7 @@ function renderLiveParking() {
     <table><tbody>${tnp.map(([, s]) => `<tr><td>${esc(s.label.replace('TNP — ', ''))}<div class="tiny faint">${esc(s.note ?? s.error ?? '')}</div></td><td class="r num">${s.free != null ? `<b>${s.free}</b> free` : chip('unavailable', 'No counter')}</td></tr>`).join('')}</tbody></table>
     <p class="tiny faint"><a href="https://www.tnp.si/en/visiting-park/latest/" target="_blank" rel="noopener">Source: TNP</a></p></div>`);
   cards.push(`<div class="card"><div class="card-head"><div><h3>Bled, Bohinj, Postojna, Kobarid, Tolmin</h3></div>${chip('unavailable')}</div>
-    <p class="small">No open, machine-readable car-park occupancy feed exists for these destinations. Bled publishes its own visitor indicator, the <a href="https://www.bled.si/obiskometer/" target="_blank" rel="noopener">ObiskoMeter</a>, but its terms do not allow reuse, so it is linked rather than copied.</p>
+    <p class="small">No open, machine-readable car-park occupancy feed exists for these destinations.</p>
     <p class="small muted">Mapped car parks (supply, not occupancy) are shown on each destination page from OpenStreetMap.</p></div>`);
   el.innerHTML = cards.join('');
 }

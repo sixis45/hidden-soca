@@ -200,22 +200,6 @@ Accessibility was verified by automated probes run from a GitHub Actions runner 
 
 ## Investigated, not integrated
 
-### Turizem Bled — ObiskoMeter (Lake Bled visitor indicator)
-
-| | |
-|---|---|
-| **Publisher** | Turizem Bled |
-| **URL** | https://www.bled.si/obiskometer/ |
-| **Data type** | Estimated visitors at Lake Bled in the last hour and today; forecast; stated carrying capacity ~12,000 |
-| **Update frequency** | Hourly (at source) |
-| **API / download method** | None published. The widget's source code states that copying or reuse without written permission of Turizem Bled is prohibited. |
-| **Licence** | All rights reserved |
-| **Geographic coverage** | Lake Bled |
-| **Actually accessible? (verified)** | Page is public, but no licensed data access. Not integrated; linked instead. |
-| **Shown as** | unavailable |
-| **Integrated** | No |
-| **Caveats** | Best existing near-real-time visitor signal for Bled. Integration requires an agreement with Turizem Bled (natural first B2B partner). |
-
 ### promet.si / NCUP — National traffic information (DARS/DRSI)
 
 | | |

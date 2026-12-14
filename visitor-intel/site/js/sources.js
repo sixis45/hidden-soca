@@ -24,7 +24,7 @@ document.getElementById('cat').innerHTML = `<thead><tr><th>Reliability</th><th s
 }).join('')}</tbody>`;
 
 document.getElementById('missing').innerHTML = [
-  '<b>Real-time visitor counts</b> at any destination. None are published under an open licence. Bled\'s ObiskoMeter exists but its terms forbid reuse; Triglav National Park\'s trail counters are not published as data.',
+  '<b>Real-time visitor counts</b> at any destination. None are published under an open licence. Triglav National Park\'s trail counters are not published as data.',
   '<b>Day visitors.</b> Official statistics count overnight guests only. Day trips (Bled, Vintgar, Postojna Cave, Škocjan, Soča gorges, Ljubljana old town) are the largest blind spot.',
   '<b>Live road traffic and congestion.</b> DATEX II feeds via NCUP need registration; promet.si did not answer automated requests from the build server.',
   '<b>Parking occupancy outside Ljubljana and three Triglav National Park car parks.</b> No feeds for Bled, Bohinj (Ukanc, Savica, Vogel), Kranjska Gora, Bovec, Kobarid, Tolmin or Postojna Cave.',

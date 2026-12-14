@@ -141,7 +141,7 @@ function availabilityRows() {
     ['Overnight guests per month', m ? 'historical' : 'unavailable', m ? 'SURS, monthly, about 6 weeks behind' : '—'],
     ['Overnight guests per day', ds ? 'historical' : 'unavailable', ds ? 'SURS experimental daily table, about 1 week behind' : d.regionLevel ? 'SURS publishes daily data by municipality, not by region' : 'Not covered by the daily table'],
     ['Day visitors (not staying overnight)', 'unavailable', 'No open source. Would need counters, ticketing or mobile-network data under licence.'],
-    ['People on site right now', 'unavailable', d.id === 'bled' ? 'Turizem Bled ObiskoMeter exists but its terms do not allow reuse' : 'No public real-time counter'],
+    ['People on site right now', 'unavailable', 'No public real-time counter'],
     ['Typical crowding for today', typical ? 'estimate' : 'unavailable', typical ? 'Average of the same dates in previous years (SURS daily)' : '—'],
     ['Parking occupancy', live.some(([, s]) => !s.error && (s.free != null || s.totals)) ? 'snapshot' : 'unavailable', live.length ? live.map(([, s]) => esc(s.label)).join('; ') : 'No open feed'],
     ['Parking supply', osmSum?.lots ? 'historical' : 'unavailable', osmSum?.lots ? 'OpenStreetMap (capacity often missing)' : '—'],
